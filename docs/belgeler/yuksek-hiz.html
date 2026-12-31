@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Yüksek hızlı tasarım – Bersy EDA Studio</title>
+<meta name="description" content="USB, Ethernet, HDMI ya da DDR bellek varsa yolun yalnız bağlı olması yetmez; empedansı ve uzunluğu da doğru olmalıdır.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/yuksek-hiz.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/yuksek-hiz.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/high-speed.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Yüksek hızlı tasarım – Bersy EDA Studio">
+<meta property="og:description" content="USB, Ethernet, HDMI ya da DDR bellek varsa yolun yalnız bağlı olması yetmez; empedansı ve uzunluğu da doğru olmalıdır.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/yuksek-hiz.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/high-speed.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html" aria-current="page">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Tasarım</p><h1>Yüksek hızlı tasarım</h1><p class="lead">USB, Ethernet, HDMI ya da DDR bellek varsa yolun yalnız bağlı olması yetmez; empedansı ve uzunluğu da doğru olmalıdır.</p>
+<h2 id="1-empedansi-hesaplayin"><a class="mark" href="#1-empedansi-hesaplayin">1. Empedansı hesaplayın</a></h2>
+<p><span class="keys"><kbd>D</kbd> <kbd>K</kbd></span> ile <strong>Layer Stack Manager</strong>'ı açın. Önce katman kalınlıklarını ve malzemelerin Dk değerini üreticinizin verdiği gibi girin.</p>
+<ol><li><strong>Impedance</strong> sekmesinde <strong>Add Impedance Profile</strong> deyin.</li><li>Türü seçin: <strong>Single</strong> (tek hat), <strong>Differential</strong> (çift) ya da yanında toprak olan <strong>Coplanar</strong> türleri.</li><li>Hedefi ve toleransı yazın, örneğin 90 Ω, %10.</li></ol>
+<p>Program gereken yol genişliğini ve aralığı her katman için hesaplar. Hesap, kesiti gerçekten çözen bir 2D alan çözücüyle yapılır; lehim maskesi, yüzey kaplaması ve yolun yamuk kesiti de hesaba katılır.</p>
+<figure><a class="zoom" href="/img/impedance.png"><img src="/img/impedance.png" width="1299" height="820" alt="Empedans profili ve hattın kesiti" loading="lazy"></a><figcaption>Empedans profili ve hattın kesiti</figcaption></figure>
+<h2 id="2-kurala-baglayin"><a class="mark" href="#2-kurala-baglayin">2. Kurala bağlayın</a></h2>
+<p><span class="keys"><kbd>D</kbd> <kbd>R</kbd></span> ile <strong>Width</strong> ya da <strong>Differential Pairs Routing</strong> kuralını açın, <strong>Use Impedance Profile</strong> kutusunu işaretleyip profili seçin. Artık yol çizerken genişlik katmana göre kendiliğinden gelir.</p>
+<h2 id="3-diferansiyel-cift"><a class="mark" href="#3-diferansiyel-cift">3. Diferansiyel çift</a></h2>
+<p>Netlerin adı <code>_P</code> ve <code>_N</code> ile bitsin: <code>USB_D_P</code>, <code>USB_D_N</code>. Çifti şematikte <span class="keys"><kbd>P</kbd> <kbd>V</kbd> <kbd>F</kbd></span> ile işaretleyin ya da <strong>PCB</strong> panelinin <strong>Differential Pairs Editor</strong> görünümünde kurun.</p>
+<p><span class="keys"><kbd>P</kbd> <kbd>I</kbd></span> iki yolu birlikte çeker. Via koyduğunuzda iki via birden gelir. Aralarındaki fark <strong>Differential Pairs Routing</strong> kuralının sınırını aşarsa, geride kalan hattı <span class="menu">Route › Interactive Diff Pair Length Tuning</span> ile uzatın.</p>
+<h2 id="4-uzunluklari-esitleyin"><a class="mark" href="#4-uzunluklari-esitleyin">4. Uzunlukları eşitleyin</a></h2>
+<p>Bellek veri yolu gibi gruplarda bütün hatların uzunluğu yakın olmalıdır. <strong>Matched Lengths</strong> kuralıyla grubu ve toleransı yazın.</p>
+<figure><a class="zoom" href="/img/length-tuning.png"><img src="/img/length-tuning.png" width="1300" height="1000" alt="Uzunluk ayarı desenleri" loading="lazy"></a><figcaption>Uzunluk ayarı desenleri</figcaption></figure>
+<ul><li><span class="keys"><kbd>T</kbd> <kbd>R</kbd></span> ile bir yola tıklayıp ilerleyin; program kıvrım ekler. İmlecin yanındaki gösterge yeşile döndüğünde uzunluk tamamdır.</li><li>Kıvrımken <span class="keys"><kbd>Space</kbd></span> deseni değiştirir: <strong>Accordion</strong>, <strong>Trombone</strong>, <strong>Sawtooth</strong>. <span class="keys"><kbd>1</kbd></span> ve <span class="keys"><kbd>2</kbd></span> köşeleri, <span class="keys"><kbd>3</kbd></span> ve <span class="keys"><kbd>4</kbd></span> sıklığı, <kbd>,</kbd> ve <span class="keys"><kbd>.</kbd></span> yüksekliği ayarlar.</li><li><span class="keys"><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd></span> seçili netleri kuralın istediği uzunluğa kendisi getirir.</li><li><span class="menu">Tools › Equalize Net Lengths</span> bütün <strong>Matched Lengths</strong> gruplarını eşitler ve bir rapor açar.</li></ul>
+<h2 id="5-uctan-uca-yol-xsignals"><a class="mark" href="#5-uctan-uca-yol-xsignals">5. Uçtan uca yol: xSignals</a></h2>
+<p>Bir hat dirençten geçiyorsa iki ayrı nettir; ama uzunluğu bir bütün olarak önemlidir. <strong>xSignal</strong> böyle bir yolu tek hat sayar. <span class="menu">Design › xSignals › Run xSignals Wizard</span> DDR3, DDR4 ve USB 3.0 için hatları kendisi bulur ve kurallarını yazar. Entegrenin içindeki hat uzunluğu (<strong>Pin/Pkg Length</strong>) da toplama katılabilir.</p>
+<h2 id="6-via-artigi-ve-donus-yolu"><a class="mark" href="#6-via-artigi-ve-donus-yolu">6. Via artığı ve dönüş yolu</a></h2>
+<ul><li><strong>Max Via Stub Length</strong> kuralı, via'nın kullanılmayan ucunu sınırlar. <strong>Layer Stack Manager</strong>'ın <strong>Back Drills</strong> sekmesindeki katman çiftleri bu ucu geri deler; delik dosyaları da ona göre çıkar.</li><li><strong>Return Path</strong> kuralı, hattın altındaki toprağın kesildiği yeri bulur ve taralı gösterir.</li></ul>
+<p>Yolları çektikten sonra gerçek empedansı ve kaybı <a href="/belgeler/sinyal-butunlugu.html">sinyal bütünlüğü</a> araçlarıyla ölçün.</p>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/kurallar.html"><span>Önceki</span>Tasarım kuralları ve denetim</a><a class="next" href="/belgeler/3d-rigid-flex.html"><span>Sonraki</span>3D görünüm ve özel kartlar</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#1-empedansi-hesaplayin">1. Empedansı hesaplayın</a></li><li><a href="#2-kurala-baglayin">2. Kurala bağlayın</a></li><li><a href="#3-diferansiyel-cift">3. Diferansiyel çift</a></li><li><a href="#4-uzunluklari-esitleyin">4. Uzunlukları eşitleyin</a></li><li><a href="#5-uctan-uca-yol-xsignals">5. Uçtan uca yol: xSignals</a></li><li><a href="#6-via-artigi-ve-donus-yolu">6. Via artığı ve dönüş yolu</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

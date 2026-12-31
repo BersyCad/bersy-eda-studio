@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Güç analizi – Bersy EDA Studio</title>
+<meta name="description" content="Beslemeden çıkan 3,3 V işlemciye kaç volt olarak ulaşıyor, akım nerede sıkışıyor, hangi via zorlanıyor? İki araç bunu kartın kendi bakırından hesaplar.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/guc-analizi.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/guc-analizi.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/power-analysis.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Güç analizi – Bersy EDA Studio">
+<meta property="og:description" content="Beslemeden çıkan 3,3 V işlemciye kaç volt olarak ulaşıyor, akım nerede sıkışıyor, hangi via zorlanıyor? İki araç bunu kartın kendi bakırından hesaplar.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/guc-analizi.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/power-analysis.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html" aria-current="page">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Analiz</p><h1>Güç analizi</h1><p class="lead">Beslemeden çıkan 3,3 V işlemciye kaç volt olarak ulaşıyor, akım nerede sıkışıyor, hangi via zorlanıyor? İki araç bunu kartın kendi bakırından hesaplar.</p>
+<h2 id="hangisini-kullanmali"><a class="mark" href="#hangisini-kullanmali">Hangisini kullanmalı?</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col"></th><th scope="col">Power Analyzer</th><th scope="col">PDN Analyzer</th></tr></thead><tbody><tr><td>Ne zaman</td><td>Bütün güç hatlarına hızlı bakış</td><td>Bir hattı ayrıntılı kurmak</td></tr><tr><td>Kurulum</td><td>Kaynak ve yükleri kendisi bulur</td><td>Ağı bir çizimle siz kurarsınız</td></tr><tr><td>Regülatör zinciri</td><td>Var</td><td>Var; SMPS ve uzaktan algılama dâhil</td></tr><tr><td>Sonuç</td><td>Isı haritası, ihlal listesi, rapor</td><td>Gerilim ve akım haritası 2D ve 3D, eşgerilim çizgileri, tablolar, rapor</td></tr></tbody></table></div>
+<p>İkisi de doğru akımı (DC) hesaplar. Kondansatörlerin ve anahtarlamanın etkisi, yani AC empedans hesaba katılmaz.</p>
+<h2 id="power-analyzer-ile-ilk-hesap"><a class="mark" href="#power-analyzer-ile-ilk-hesap">Power Analyzer ile ilk hesap</a></h2>
+<figure><a class="zoom" href="/img/power-analyzer.png"><img src="/img/power-analyzer.png" width="1600" height="745" alt="Güç ağları ve sonuçları" loading="lazy"></a><figcaption>Güç ağları ve sonuçları</figcaption></figure>
+<ol><li>Kartı açın, <span class="menu">Tools › Power Analyzer</span>.</li><li><strong>Define Automatically</strong> güç ağlarını, konnektörleri, regülatörleri ve yükleri bulur. Yüklerin akımını kontrol edip düzeltin.</li><li><strong>Analyze All Nets</strong>. Her ağ <strong>Passed</strong> ya da <strong>Failed</strong> olur.</li><li>Kalan bir ağda <strong>Show on PCB</strong>. Isı haritası kartın üstünde görünür; <strong>Violations</strong> listesinde bir satıra tıklayınca program o yere gider.</li></ol>
+<p>Yük akımlarını her seferinde yazmamak için parçaya <strong>Current Consumption</strong> adlı bir parametre ekleyin, örneğin <code>0.35</code> (amper).</p>
+<h2 id="pdn-analyzer-ile-ayrintili-hesap"><a class="mark" href="#pdn-analyzer-ile-ayrintili-hesap">PDN Analyzer ile ayrıntılı hesap</a></h2>
+<ol><li><span class="menu">Tools › PDN Analyzer</span> paneli açar. <span class="menu">File › New Simulation</span> ile başlayın (panelin kendi menüsü).</li><li><code>&lt;Power Net&gt;</code> ve <code>&lt;Ground Net&gt;</code> çubuklarına çift tıklayıp netleri seçin.</li><li>Boş yere sağ tıklayın: <strong>Add Source</strong> ile gerilim kaynağını, <strong>Add Load</strong> ile yükü koyun. Yük akımını ve kabul ettiğiniz en düşük gerilimi yazın.</li><li>Dört koşul yeşil olunca <strong>Analyze</strong> açılır.</li></ol>
+<figure><a class="zoom" href="/img/pdn-voltage.png"><img src="/img/pdn-voltage.png" width="1600" height="745" alt="Gerilim düşümü: kırmızıdan maviye" loading="lazy"></a><figcaption>Gerilim düşümü: kırmızıdan maviye</figcaption></figure>
+<figure><a class="zoom" href="/img/pdn-density.png"><img src="/img/pdn-density.png" width="1600" height="745" alt="Akım yoğunluğu: dar yerler hemen belli olur" loading="lazy"></a><figcaption>Akım yoğunluğu: dar yerler hemen belli olur</figcaption></figure>
+<ul><li><strong>2D</strong> ve <strong>3D</strong> düğmeleri haritayı kartın üstünde gösterir. <strong>Overlay</strong> yolları haritanın üstünde bırakır.</li><li><strong>Probe</strong> iki nokta arasındaki gerilim farkını ölçer.</li><li><strong>Vias</strong> sekmesi her via'nın akımını listeler; çift tıklayınca yerini gösterir.</li><li><strong>Report</strong> seçtiğiniz bölümlerle bir HTML rapor yazar.</li></ul>
+<figure><a class="zoom" href="/img/pdn-3d.png"><img src="/img/pdn-3d.png" width="1600" height="745" alt="Aynı sonuç 3D&#x27;de, katmanlar ayrı ayrı" loading="lazy"></a><figcaption>Aynı sonuç 3D'de, katmanlar ayrı ayrı</figcaption></figure>
+<h2 id="sonucu-okuma-ve-duzeltme"><a class="mark" href="#sonucu-okuma-ve-duzeltme">Sonucu okuma ve düzeltme</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Gördüğünüz</th><th scope="col">Ne yapmalı</th></tr></thead><tbody><tr><td>Yük, istediğinden düşük gerilim alıyor</td><td>Yolu genişletin ya da polygon yapın; kaynakla yük arasını kısaltın</td></tr><tr><td>Dar bir yerde yüksek akım yoğunluğu</td><td>O boğazı genişletin, başka katmanda paralel bir yol açın</td></tr><tr><td>Tek via'da yüksek akım</td><td>Yanına via ekleyin</td></tr><tr><td>Toprakta da gerilim düşümü var</td><td>Dönüş yolu dar; toprak alanının kesildiği yeri bulun</td></tr></tbody></table></div>
+<p>Kartı değiştirdikten sonra yeniden <strong>Analyze</strong> deyin. Sıcaklık, bakır iletkenliği ve sınırlar <strong>Settings</strong> içindedir.</p>
+<div class="note"><b>Sonuç neye dayanır</b><p>Çözücü bakırın direncini kartınızdaki geometriden ve katman kalınlıklarından hesaplar. Yük akımları sizin yazdığınız değerlerdir; onlar yanlışsa sonuç da yanlış olur. Kritik kartlarda ilk örnekte ölçerek doğrulayın.</p></div>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/projeler.html"><span>Önceki</span>Projeler, gruplar, varyantlar</a><a class="next" href="/belgeler/sinyal-butunlugu.html"><span>Sonraki</span>Sinyal bütünlüğü</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#hangisini-kullanmali">Hangisini kullanmalı?</a></li><li><a href="#power-analyzer-ile-ilk-hesap">Power Analyzer ile ilk hesap</a></li><li><a href="#pdn-analyzer-ile-ayrintili-hesap">PDN Analyzer ile ayrıntılı hesap</a></li><li><a href="#sonucu-okuma-ve-duzeltme">Sonucu okuma ve düzeltme</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

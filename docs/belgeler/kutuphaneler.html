@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Kütüphaneler ve parçalar – Bersy EDA Studio</title>
+<meta name="description" content="Bir parça üç şeyden oluşur: şematikteki sembolü, karttaki footprint&#x27;i ve üç boyutlu gövdesi. Hazırını alabilir ya da kendiniz yapabilirsiniz.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/kutuphaneler.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/kutuphaneler.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/libraries.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Kütüphaneler ve parçalar – Bersy EDA Studio">
+<meta property="og:description" content="Bir parça üç şeyden oluşur: şematikteki sembolü, karttaki footprint&#x27;i ve üç boyutlu gövdesi. Hazırını alabilir ya da kendiniz yapabilirsiniz.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/kutuphaneler.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/libraries.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html" aria-current="page">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Tasarım</p><h1>Kütüphaneler ve parçalar</h1><p class="lead">Bir parça üç şeyden oluşur: şematikteki sembolü, karttaki footprint'i ve üç boyutlu gövdesi. Hazırını alabilir ya da kendiniz yapabilirsiniz.</p>
+<h2 id="hazir-parca-alma"><a class="mark" href="#hazir-parca-alma">Hazır parça alma</a></h2>
+<h3 id="lcsc-ve-easyeda"><a class="mark" href="#lcsc-ve-easyeda">LCSC ve EasyEDA</a></h3>
+<p><span class="menu">Place › Part from LCSC / EasyEDA</span> penceresine LCSC numarasını yazın, örneğin <code>C8734</code>. Sembol, footprint ve varsa 3D model birlikte gelir. Önizledikten sonra <strong>Add to Library</strong> ya da <strong>Add and Place</strong>.</p>
+<h3 id="snapeda-ve-ultra-librarian"><a class="mark" href="#snapeda-ve-ultra-librarian">SnapEDA ve Ultra Librarian</a></h3>
+<p><span class="menu">Place › Part from SnapEDA / SnapMagic</span> ya da <span class="menu">Place › Part from Ultra Librarian</span>. Arama kendi tarayıcınızda açılır; sitede siz oturum açar, parçayı <strong>KiCad</strong> biçiminde indirirsiniz. Program İndirilenler klasörünü izler, dosya gelince sembolü ve footprint'i önizler. Bu sitelere program bağlanmaz ve parolanızı istemez.</p>
+<h3 id="kicad-ve-eagle"><a class="mark" href="#kicad-ve-eagle">KiCad ve EAGLE</a></h3>
+<p><span class="menu">File › Library Importer</span> <code>.kicad_sym</code>, <code>.lib</code> ve <code>.kicad_mod</code> dosyalarını alır; siteden indirdiğiniz zip dosyasını da açar. EAGLE <code>.lbr</code> dosyalarından yalnız semboller gelir.</p>
+<div class="note"><b>Aldığınız her parçayı kontrol edin</b><p>İnternetteki parçaları başka kişiler çizmiştir. Kartı sipariş etmeden önce footprint'in ölçülerini ve pin sırasını parçanın veri sayfasıyla karşılaştırın.</p></div>
+<h2 id="kendi-kutuphaneniz"><a class="mark" href="#kendi-kutuphaneniz">Kendi kütüphaneniz</a></h2>
+<p><span class="menu">File › New › Library</span> komutu şunlardan birini açar:</p>
+<ul><li><strong>Schematic Library</strong>: semboller</li><li><strong>PCB Library</strong>: footprint'ler</li><li><strong>Integrated Library</strong>: ikisini tek dosyada toplayan paket</li></ul>
+<h2 id="sembol-yapma"><a class="mark" href="#sembol-yapma">Sembol yapma</a></h2>
+<figure><a class="zoom" href="/img/symbol.png"><img src="/img/symbol.png" width="1600" height="812" alt="Şematik kütüphane düzenleyicisi" loading="lazy"></a><figcaption>Şematik kütüphane düzenleyicisi</figcaption></figure>
+<ol><li><strong>SCH Library</strong> panelinde <strong>Add</strong> deyip parçaya bir ad verin.</li><li>Gövdeyi dikdörtgenle, pinleri <span class="keys"><kbd>P</kbd> <kbd>P</kbd></span> ile çizin. Pini bırakmadan önce <span class="keys"><kbd>Tab</kbd></span> ile numarasını, adını ve elektriksel türünü yazın.</li><li>Çok pinli bir parçada <span class="menu">Tools › Symbol Wizard</span> daha hızlıdır: pin listesini tabloya yapıştırın, yerleşimi seçin.</li><li>Bir işlemsel yükselteç dörtlüsü gibi parçalarda <span class="keys"><kbd>T</kbd> <kbd>W</kbd></span> yeni bir bölüm ekler.</li><li>Alttaki model alanında <strong>Add Footprint</strong> ile footprint'ini bağlayın.</li></ol>
+<figure><a class="zoom" href="/img/symbol-wizard.png"><img src="/img/symbol-wizard.png" width="1120" height="640" alt="Symbol Wizard: pinler tabloda, sonucu yanda" loading="lazy"></a><figcaption>Symbol Wizard: pinler tabloda, sonucu yanda</figcaption></figure>
+<h2 id="footprint-yapma"><a class="mark" href="#footprint-yapma">Footprint yapma</a></h2>
+<p><span class="menu">Tools › IPC Compliant Footprint Wizard</span> veri sayfasındaki ölçülerden footprint'i kendisi hesaplar. Paket türünü seçin (SOIC, QFN, BGA, SOT, chip ve diğerleri), ölçüleri yazın; pedler, serigrafi ve 3D gövde hazır gelir.</p>
+<figure><a class="zoom" href="/img/ipc-wizard.png"><img src="/img/ipc-wizard.png" width="1010" height="650" alt="IPC sihirbazı: veri sayfasındaki ölçüler ve sonucu" loading="lazy"></a><figcaption>IPC sihirbazı: veri sayfasındaki ölçüler ve sonucu</figcaption></figure>
+<p>Birçok paketi bir çizelgeden üretmek için <span class="menu">Tools › IPC Compliant Footprints Batch Generator</span>. Sihirbazın kapsamadığı bir parçada <strong>Add</strong> deyip pedleri <span class="keys"><kbd>P</kbd> <kbd>P</kbd></span> ile kendiniz koyun.</p>
+<figure><a class="zoom" href="/img/footprint.png"><img src="/img/footprint.png" width="1600" height="812" alt="PCB kütüphane düzenleyicisi" loading="lazy"></a><figcaption>PCB kütüphane düzenleyicisi</figcaption></figure>
+<h2 id="3d-govde"><a class="mark" href="#3d-govde">3D gövde</a></h2>
+<p><span class="menu">Place › 3D Body</span> ile üreticinin <strong>STEP</strong> dosyasını seçin, pedlerin üstüne oturtun. <span class="keys"><kbd>3</kbd></span> ile üç boyutlu görünümde bakın. Model kütüphanenin içine gömülür; dosyayı ayrıca taşımanız gerekmez.</p>
+<figure><a class="zoom" href="/img/footprint-3d.png"><img src="/img/footprint-3d.png" width="1500" height="710" alt="Aynı footprint, 3D gövdesiyle" loading="lazy"></a><figcaption>Aynı footprint, 3D gövdesiyle</figcaption></figure>
+<h2 id="denetleme-ve-derleme"><a class="mark" href="#denetleme-ve-derleme">Denetleme ve derleme</a></h2>
+<ul><li><span class="keys"><kbd>R</kbd> <kbd>R</kbd></span> kütüphaneyi denetler: yinelenen pin numarası, eksik footprint, eksik ped.</li><li><span class="menu">Project › Compile Integrated Library</span> sembol ve footprint kütüphanelerini tek bir dosyada birleştirir. Başkalarına vereceğiniz dosya budur.</li></ul>
+<h2 id="kutuphaneyi-kullanma"><a class="mark" href="#kutuphaneyi-kullanma">Kütüphaneyi kullanma</a></h2>
+<p><strong>Components</strong> panelinin <strong>≡</strong> menüsünde <span class="menu">File-based Libraries Preferences</span> ile kütüphaneyi ekleyin. <span class="menu">File-based Libraries Search</span> bir klasördeki bütün kütüphanelerde arar.</p>
+<p>Projeye konan parça kütüphaneden bağımsız bir kopyadır. Kütüphanede bir şey değiştirdiğinizde projeye <span class="menu">Tools › Update Schematics</span> ve <span class="menu">Tools › Update PCB With Current Footprint</span> ile taşırsınız.</p>
+<p>Bitmiş bir projeden kütüphane çıkarmak da mümkün: <span class="menu">Design › Make Schematic Library</span>, <span class="menu">Design › Make PCB Library</span>.</p>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/sematik.html"><span>Önceki</span>Şematik</a><a class="next" href="/belgeler/pcb.html"><span>Sonraki</span>PCB: kart, yerleşim, bakır</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#hazir-parca-alma">Hazır parça alma</a></li><li><a href="#kendi-kutuphaneniz">Kendi kütüphaneniz</a></li><li><a href="#sembol-yapma">Sembol yapma</a></li><li><a href="#footprint-yapma">Footprint yapma</a></li><li><a href="#3d-govde">3D gövde</a></li><li><a href="#denetleme-ve-derleme">Denetleme ve derleme</a></li><li><a href="#kutuphaneyi-kullanma">Kütüphaneyi kullanma</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

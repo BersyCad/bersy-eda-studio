@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Design rules and checking – Bersy EDA Studio</title>
+<meta name="description" content="You write down once the thinnest track, the smallest hole and the narrowest gap your manufacturer can make; the program checks the whole board against them.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/design-rules.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/kurallar.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/design-rules.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Design rules and checking – Bersy EDA Studio">
+<meta property="og:description" content="You write down once the thinnest track, the smallest hole and the narrowest gap your manufacturer can make; the program checks the whole board against them.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/design-rules.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/kurallar.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html" aria-current="page">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Design</p><h1>Design rules and checking</h1><p class="lead">You write down once the thinnest track, the smallest hole and the narrowest gap your manufacturer can make; the program checks the whole board against them.</p>
+<figure><a class="zoom" href="/img/rules.png"><img src="/img/rules.png" width="1336" height="777" alt="PCB Rules and Constraints Editor" loading="lazy"></a><figcaption>PCB Rules and Constraints Editor</figcaption></figure>
+<h2 id="writing-rules"><a class="mark" href="#writing-rules">Writing rules</a></h2>
+<p><span class="keys"><kbd>D</kbd> <kbd>R</kbd></span> opens the rules editor. The kinds of rules are on the left, the scope and the values of the chosen rule on the right. For a new rule right-click its kind and choose <strong>Add Rule</strong>. <span class="menu">Design › Rule Wizard</span> does the same by asking questions.</p>
+<p>For a new board, first fill in these with the values from your manufacturer's page:</p>
+<div class="scroll"><table><thead><tr><th scope="col">Rule</th><th scope="col">What it says</th></tr></thead><tbody><tr><td>Clearance</td><td>Smallest gap between copper of different nets</td></tr><tr><td>Width</td><td>Thinnest, preferred and widest track</td></tr><tr><td>Routing Via Style</td><td>Hole and diameter of vias</td></tr><tr><td>Hole Size</td><td>Smallest and largest hole</td></tr><tr><td>Minimum Annular Ring</td><td>Copper left around a hole</td></tr><tr><td>Silk To Solder Mask Clearance</td><td>Distance of the silkscreen from pads</td></tr><tr><td>Board Outline Clearance</td><td>Distance of copper from the edge of the board</td></tr></tbody></table></div>
+<figure><a class="zoom" href="/img/clearance.png"><img src="/img/clearance.png" width="1336" height="777" alt="The clearance can be set separately for each kind of object" loading="lazy"></a><figcaption>The clearance can be set separately for each kind of object</figcaption></figure>
+<h2 id="which-rule-counts"><a class="mark" href="#which-rule-counts">Which rule counts?</a></h2>
+<p>There can be several rules of one kind. For each object the program reads the list from the top and uses the <strong>first</strong> rule that fits. So special rules stand above and the general one below. The <strong>Priorities</strong> button changes the order.</p>
+<p>If you want wide power tracks: a new <strong>Width</strong> rule with the scope <strong>Net Class</strong> and <code>Power</code>, 0.5 mm, above the general rule.</p>
+<h2 id="scope-by-query"><a class="mark" href="#scope-by-query">Scope by query</a></h2>
+<p>If the ready-made choices are not enough, write a <strong>Custom Query</strong>:</p>
+<div class="scroll"><table><thead><tr><th scope="col">Query</th><th scope="col">What it selects</th></tr></thead><tbody><tr><td><code>InNet('GND')</code></td><td>Objects of the net GND</td></tr><tr><td><code>InNetClass('Power')</code></td><td>Nets of the class Power</td></tr><tr><td><code>InComponent('U1')</code></td><td>Everything that belongs to U1</td></tr><tr><td><code>OnLayer('Top Layer')</code></td><td>Objects on the top layer</td></tr><tr><td><code>IsVia And (AsMM(HoleSize) &lt; 0.2)</code></td><td>Vias with a hole smaller than 0.2 mm</td></tr><tr><td><code>InComponentClass('Conn') Or InPolygon</code></td><td>Either of the two</td></tr></tbody></table></div>
+<p>The <strong>Query Helper</strong> lists all functions with an explanation. The same queries find objects in the <strong>PCB Filter</strong> panel.</p>
+<h2 id="checking"><a class="mark" href="#checking">Checking</a></h2>
+<p>The rules are checked while you draw. At the end press <span class="keys"><kbd>T</kbd> <kbd>D</kbd></span>, then <strong>Run Design Rule Check</strong>; it checks the whole board once more and opens a report (HTML, text or XML).</p>
+<figure><a class="zoom" href="/img/drc-report.png"><img src="/img/drc-report.png" width="1600" height="880" alt="The report: violations counted rule by rule" loading="lazy"></a><figcaption>The report: violations counted rule by rule</figcaption></figure>
+<h2 id="finding-and-fixing-a-violation"><a class="mark" href="#finding-and-fixing-a-violation">Finding and fixing a violation</a></h2>
+<ol><li>Click a line in the report, in the <strong>Messages</strong> panel or in the <strong>PCB Rules And Violations</strong> panel; the board goes there.</li><li>Right-click the violation on the board and open <strong>Violations</strong>: the measured value stands beside the required one.</li><li>Move the track or the part. The mark disappears by itself.</li></ol>
+<p>A violation you leave on purpose can be accepted with <strong>Waive Violation</strong> and a reason. It stays in a separate list in the report.</p>
+<h2 id="taking-rules-to-another-project"><a class="mark" href="#taking-rules-to-another-project">Taking rules to another project</a></h2>
+<p>Right-click the tree of rules, write them to a file with <strong>Export Rules</strong> and read it in the other project with <strong>Import Rules</strong>. It pays to keep one file per manufacturer.</p>
+<h2 id="health-check"><a class="mark" href="#health-check">Health check</a></h2>
+<p>The <strong>Health Check</strong> tab of the <strong>Properties</strong> panel looks for things that break no rule but can cause trouble: objects on top of each other, damaged polygons, small loose pieces. It repairs many of them itself.</p>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/routing.html"><span>Previous</span>Routing</a><a class="next" href="/en/docs/high-speed.html"><span>Next</span>High-speed design</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#writing-rules">Writing rules</a></li><li><a href="#which-rule-counts">Which rule counts?</a></li><li><a href="#scope-by-query">Scope by query</a></li><li><a href="#checking">Checking</a></li><li><a href="#finding-and-fixing-a-violation">Finding and fixing a violation</a></li><li><a href="#taking-rules-to-another-project">Taking rules to another project</a></li><li><a href="#health-check">Health check</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Tasarım kuralları ve denetim – Bersy EDA Studio</title>
+<meta name="description" content="Üreticinizin yapabildiği en ince yolu, en küçük deliği ve en dar boşluğu bir kez yazarsınız; program bütün kartı bunlara göre denetler.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/kurallar.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/kurallar.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/design-rules.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Tasarım kuralları ve denetim – Bersy EDA Studio">
+<meta property="og:description" content="Üreticinizin yapabildiği en ince yolu, en küçük deliği ve en dar boşluğu bir kez yazarsınız; program bütün kartı bunlara göre denetler.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/kurallar.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/design-rules.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html" aria-current="page">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Tasarım</p><h1>Tasarım kuralları ve denetim</h1><p class="lead">Üreticinizin yapabildiği en ince yolu, en küçük deliği ve en dar boşluğu bir kez yazarsınız; program bütün kartı bunlara göre denetler.</p>
+<figure><a class="zoom" href="/img/rules.png"><img src="/img/rules.png" width="1336" height="777" alt="PCB Rules and Constraints Editor" loading="lazy"></a><figcaption>PCB Rules and Constraints Editor</figcaption></figure>
+<h2 id="kurallari-yazma"><a class="mark" href="#kurallari-yazma">Kuralları yazma</a></h2>
+<p><span class="keys"><kbd>D</kbd> <kbd>R</kbd></span> kural düzenleyicisini açar. Solda kural türleri, sağda seçili kuralın kapsamı ve değerleri durur. Yeni kural için türe sağ tıklayıp <strong>Add Rule</strong> deyin. <span class="menu">Design › Rule Wizard</span> aynı işi soru sorarak yapar.</p>
+<p>Yeni bir kartta önce şunları üreticinizin sayfasındaki değerlerle doldurun:</p>
+<div class="scroll"><table><thead><tr><th scope="col">Kural</th><th scope="col">Ne söyler</th></tr></thead><tbody><tr><td>Clearance</td><td>Farklı netlerin bakırları arasındaki en küçük boşluk</td></tr><tr><td>Width</td><td>Yolun en ince, tercih edilen ve en kalın hali</td></tr><tr><td>Routing Via Style</td><td>Via deliği ve çapı</td></tr><tr><td>Hole Size</td><td>En küçük ve en büyük delik</td></tr><tr><td>Minimum Annular Ring</td><td>Deliğin çevresinde kalan bakır</td></tr><tr><td>Silk To Solder Mask Clearance</td><td>Serigrafinin pedlere uzaklığı</td></tr><tr><td>Board Outline Clearance</td><td>Bakırın kart kenarına uzaklığı</td></tr></tbody></table></div>
+<figure><a class="zoom" href="/img/clearance.png"><img src="/img/clearance.png" width="1336" height="777" alt="Boşluk kuralı nesne türlerine göre ayrı ayrı yazılabilir" loading="lazy"></a><figcaption>Boşluk kuralı nesne türlerine göre ayrı ayrı yazılabilir</figcaption></figure>
+<h2 id="hangi-kural-gecerli"><a class="mark" href="#hangi-kural-gecerli">Hangi kural geçerli?</a></h2>
+<p>Aynı türden birden çok kural olabilir. Program her nesne için listeye yukarıdan bakar ve ona uyan <strong>ilk</strong> kuralı kullanır. Bu yüzden özel kurallar üstte, genel kural altta durur. Sırayı <strong>Priorities</strong> düğmesi değiştirir.</p>
+<p>Güç hatlarının kalın olmasını istiyorsanız: yeni bir <strong>Width</strong> kuralı, kapsam <strong>Net Class</strong> ve <code>Power</code>, değer 0,5 mm; genel kuralın üstünde.</p>
+<h2 id="sorguyla-kapsam"><a class="mark" href="#sorguyla-kapsam">Sorguyla kapsam</a></h2>
+<p>Hazır seçenekler yetmezse <strong>Custom Query</strong> yazın:</p>
+<div class="scroll"><table><thead><tr><th scope="col">Sorgu</th><th scope="col">Neyi seçer</th></tr></thead><tbody><tr><td><code>InNet('GND')</code></td><td>GND netinin nesneleri</td></tr><tr><td><code>InNetClass('Power')</code></td><td>Power sınıfındaki netler</td></tr><tr><td><code>InComponent('U1')</code></td><td>U1'in parçaları</td></tr><tr><td><code>OnLayer('Top Layer')</code></td><td>Üst katmandakiler</td></tr><tr><td><code>IsVia And (AsMM(HoleSize) &lt; 0.2)</code></td><td>0,2 mm'den küçük delikli vialar</td></tr><tr><td><code>InComponentClass('Conn') Or InPolygon</code></td><td>İkisinden biri</td></tr></tbody></table></div>
+<p><strong>Query Helper</strong> bütün işlevleri açıklamalarıyla listeler. Aynı sorgular <strong>PCB Filter</strong> panelinde nesneleri bulmaya da yarar.</p>
+<h2 id="denetim"><a class="mark" href="#denetim">Denetim</a></h2>
+<p>Yazdığınız kurallar siz çizerken denetlenir. Bitince <span class="keys"><kbd>T</kbd> <kbd>D</kbd></span>, sonra <strong>Run Design Rule Check</strong> bütün kartı bir kez daha denetler ve bir rapor açar (HTML, metin ya da XML).</p>
+<figure><a class="zoom" href="/img/drc-report.png"><img src="/img/drc-report.png" width="1600" height="880" alt="Rapor: kural kural ihlal sayıları" loading="lazy"></a><figcaption>Rapor: kural kural ihlal sayıları</figcaption></figure>
+<h2 id="ihlali-bulma-ve-giderme"><a class="mark" href="#ihlali-bulma-ve-giderme">İhlali bulma ve giderme</a></h2>
+<ol><li>Raporda, <strong>Messages</strong> panelinde ya da <strong>PCB Rules And Violations</strong> panelinde satıra tıklayın; kart oraya gider.</li><li>Kartta ihlale sağ tıklayın, <strong>Violations</strong>: ölçülen ve istenen değer yan yana yazar.</li><li>Yolu ya da parçayı kaydırın. İşaret kendiliğinden kaybolur.</li></ol>
+<p>Bilerek bıraktığınız bir ihlali <strong>Waive Violation</strong> ile, nedenini yazarak onaylayabilirsiniz. Raporda ayrı bir listede kalır.</p>
+<h2 id="kurallari-tasima"><a class="mark" href="#kurallari-tasima">Kuralları taşıma</a></h2>
+<p>Kural ağacına sağ tıklayıp <strong>Export Rules</strong> ile dosyaya yazın, öbür projede <strong>Import Rules</strong> ile alın. Üretici başına bir dosya saklamak işinizi kolaylaştırır.</p>
+<h2 id="saglik-denetimi"><a class="mark" href="#saglik-denetimi">Sağlık denetimi</a></h2>
+<p><strong>Properties</strong> panelinin <strong>Health Check</strong> sekmesi kural ihlali olmayan ama sorun çıkarabilecek şeyleri arar: üst üste binmiş nesneler, bozuk polygonlar, kopuk küçük parçalar. Birçoğunu kendisi düzeltir.</p>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/yonlendirme.html"><span>Önceki</span>Yol çizme</a><a class="next" href="/belgeler/yuksek-hiz.html"><span>Sonraki</span>Yüksek hızlı tasarım</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#kurallari-yazma">Kuralları yazma</a></li><li><a href="#hangi-kural-gecerli">Hangi kural geçerli?</a></li><li><a href="#sorguyla-kapsam">Sorguyla kapsam</a></li><li><a href="#denetim">Denetim</a></li><li><a href="#ihlali-bulma-ve-giderme">İhlali bulma ve giderme</a></li><li><a href="#kurallari-tasima">Kuralları taşıma</a></li><li><a href="#saglik-denetimi">Sağlık denetimi</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

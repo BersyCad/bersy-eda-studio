@@ -3,142 +3,151 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Bersy EDA Studio: şematik, PCB, 3D ve analiz için masaüstü programı. Windows kurulum dosyası.">
-<title>Bersy EDA Studio – İndir</title>
-<link rel="icon" href="favicon.ico">
-<style>
-:root{--board:#0c1b33;--mask:#12284b;--trace:#26477c;--copper:#f0a63c;--copper-light:#ffd884;--text:#e9eef7;--quiet:#a9b8d0;--ground:#0a1528}
-*{box-sizing:border-box}
-html{color-scheme:dark}
-body{margin:0;background:var(--ground);color:var(--text);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
-a{color:var(--copper-light)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--copper-light);outline-offset:3px}
-.wrap{max-width:920px;margin:0 auto;padding:0 24px}
-header{display:flex;align-items:center;gap:12px;padding:20px 0}
-header img{width:36px;height:36px}
-header b{font-weight:600}
-.lang{margin-left:auto;display:flex;gap:4px}
-.lang button{background:none;border:1px solid transparent;border-radius:4px;color:var(--quiet);font:inherit;font-size:14px;padding:4px 10px;cursor:pointer}
-.lang button[aria-pressed=true]{border-color:var(--trace);color:var(--text)}
-.hero{background:var(--board);border:1px solid var(--trace);border-radius:10px;padding:48px 40px;position:relative;overflow:hidden}
-.hero svg{position:absolute;right:-20px;top:0;height:100%;opacity:.55;pointer-events:none}
-.hero>*:not(svg){position:relative}
-h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 14px;font-weight:600;max-width:15em;text-wrap:balance}
-.hero p{max-width:34em;margin:0 0 28px;color:var(--quiet)}
-.get{display:inline-block;background:var(--copper);color:#1b1204;font-weight:600;font-size:18px;text-decoration:none;padding:14px 28px;border-radius:6px}
-.get:hover{background:var(--copper-light)}
-.facts{margin:14px 0 0;color:var(--quiet);font-size:14px;min-height:1.6em;font-variant-numeric:tabular-nums}
-main section{padding:36px 0 0}
-h2{font-size:20px;font-weight:600;margin:0 0 12px}
-ol{padding-left:1.3em;margin:0}
-li{margin:0 0 8px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px}
-#notes{margin:0;padding-left:1.2em}
-code{font-family:Consolas,ui-monospace,monospace;font-size:13px;overflow-wrap:anywhere;background:var(--mask);padding:2px 6px;border-radius:4px}
-footer{color:var(--quiet);font-size:14px;padding:44px 0 32px}
-[hidden]{display:none!important}
-@media(max-width:640px){.hero{padding:32px 22px}.hero svg{opacity:.2}}
-</style>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Bersy EDA Studio – Şematik ve PCB tasarım programı</title>
+<meta name="description" content="Windows için şematik, PCB, 3D, güç ve sinyal analizi ve üretim çıktıları. İndirin, belgelerini okuyun.">
+<link rel="canonical" href="https://download.bersyelectronics.com/">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Bersy EDA Studio – Şematik ve PCB tasarım programı">
+<meta property="og:description" content="Windows için şematik, PCB, 3D, güç ve sinyal analizi ve üretim çıktıları. İndirin, belgelerini okuyun.">
+<meta property="og:url" content="https://download.bersyelectronics.com/">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
-<body>
-<div class="wrap">
-<header>
-  <img src="logo.svg" alt="">
-  <b>Bersy EDA Studio</b>
-  <div class="lang" role="group" aria-label="Dil / Language">
-    <button type="button" data-lang="tr" aria-pressed="true">Türkçe</button>
-    <button type="button" data-lang="en" aria-pressed="false">English</button>
-  </div>
+<body class="home">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
 </header>
-<main>
-  <div class="hero">
-    <svg viewBox="0 0 320 320" aria-hidden="true" fill="none" stroke="#26477c" stroke-width="6">
-      <path d="M320 40H230L190 80V150L150 190H60"/><path d="M320 80H250L220 110V170L170 220H90"/><path d="M320 120H270L250 140V190L190 250H40"/><path d="M320 280H240L210 250"/>
-      <g fill="#0c1b33"><circle cx="60" cy="190" r="10"/><circle cx="90" cy="220" r="10"/><circle cx="40" cy="250" r="10"/><circle cx="210" cy="250" r="10"/></g>
-    </svg>
-    <h1 data-tr="Şematikten karta, tek programda" data-en="From schematic to board in one program">Şematikten karta, tek programda</h1>
-    <p data-tr="Şematik ve PCB tasarımı, kendi kütüphaneleriniz, 3D görünüm, güç ve sinyal bütünlüğü analizi. Windows için."
-       data-en="Schematic and PCB design, libraries of your own, 3D view, power and signal integrity analysis. For Windows.">Şematik ve PCB tasarımı, kendi kütüphaneleriniz, 3D görünüm, güç ve sinyal bütünlüğü analizi. Windows için.</p>
-    <a class="get" id="get" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe" data-tr="Windows için indir" data-en="Download for Windows">Windows için indir</a>
-    <div class="facts" id="facts" aria-live="polite"></div>
+<main id="main">
+<section class="hero"><div class="in">
+  <div class="words">
+    <p class="tag">Windows için şematik ve PCB programı</p>
+    <h1>Şematikten üretim dosyasına, tek programda</h1>
+    <p>Devreyi çizin, kartı yerleştirin, yollarını çekin. Güç ve sinyal davranışını hesaplayın, üreticinize gidecek dosyaları tek düğmeyle alın.</p>
+    <p class="go"><a class="button" data-get href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Windows için indir</a>
+    <a class="more" href="/belgeler/ilk-proje.html">İlk projeyi adım adım yapın</a></p>
+    <p class="facts" data-facts>Windows 10 ve 11, 64 bit</p>
   </div>
-  <div class="two">
-    <section>
-      <h2 data-tr="Kurulum" data-en="Installation">Kurulum</h2>
-      <ol>
-        <li data-tr="İndirilen BersyEDAStudio-Setup.exe dosyasını açın." data-en="Open the downloaded BersyEDAStudio-Setup.exe.">İndirilen BersyEDAStudio-Setup.exe dosyasını açın.</li>
-        <li data-tr="Dosya henüz bir yayımcı sertifikasıyla imzalı değil; Windows bu yüzden uyarabilir. Ek bilgi’ye, sonra Yine de çalıştır’a basın." data-en="The file is not signed with a publisher certificate yet, so Windows may warn you. Choose More info, then Run anyway.">Dosya henüz bir yayımcı sertifikasıyla imzalı değil; Windows bu yüzden uyarabilir. Ek bilgi’ye, sonra Yine de çalıştır’a basın.</li>
-        <li data-tr="Klasörü seçip Kur’a basın. Yönetici hakkı gerekmez." data-en="Choose the folder and press Install. No administrator rights are needed.">Klasörü seçip Kur’a basın. Yönetici hakkı gerekmez.</li>
-      </ol>
-    </section>
-    <section>
-      <h2 data-tr="Gerekenler" data-en="Requirements">Gerekenler</h2>
-      <p data-tr="64 bit Windows 10 ya da 11, 8 GB bellek, 1 GB boş disk alanı." data-en="64-bit Windows 10 or 11, 8 GB of memory, 1 GB of free disk space.">64 bit Windows 10 ya da 11, 8 GB bellek, 1 GB boş disk alanı.</p>
-      <h2 data-tr="Güncellemeler" data-en="Updates">Güncellemeler</h2>
-      <p data-tr="Yeni sürüm çıktığında program size haber verir ve isterseniz kendini günceller. Yeniden indirmeniz gerekmez." data-en="The program tells you when a new version is out and updates itself if you want. There is no need to download it again.">Yeni sürüm çıktığında program size haber verir ve isterseniz kendini günceller. Yeniden indirmeniz gerekmez.</p>
-    </section>
+  <a class="zoom peek" href="/img/hero.png"><img src="/img/hero.png" width="1116" height="712" alt="Bersy EDA Studio'da yolları çekilmiş bir kart"></a>
+</div></section>
+
+<section class="light"><div class="in">
+  <h2>Bir kartın yolu</h2>
+  <p class="lead">Dört durak, tek proje. Şematikte yaptığınız değişiklik karta, karttaki değişiklik şematiğe aktarılır.</p>
+  <div class="route" data-tabs>
+    <div class="stops" role="tablist" aria-label="Bir kartın yolu">
+      <button type="button" role="tab" id="t1" aria-controls="s1" aria-selected="true">Şematik</button>
+      <button type="button" role="tab" id="t2" aria-controls="s2" aria-selected="false">Kart</button>
+      <button type="button" role="tab" id="t3" aria-controls="s3" aria-selected="false">Analiz</button>
+      <button type="button" role="tab" id="t4" aria-controls="s4" aria-selected="false">Üretim</button>
+    </div>
+    <div class="stop" id="s1" role="tabpanel" aria-labelledby="t1">
+      <div><h3>Devreyi çizin</h3><p>Parçaları Components panelinden koyun, telleri çekin, netleri adlandırın. Validate PCB Project açık kalan uçları, çakışan çıkışları ve eksik güç bağlantılarını listeler; satıra tıklayınca yerini gösterir.</p><p><a class="more" href="/belgeler/sematik.html">Şematik belgesi</a></p></div>
+      <figure><a class="zoom" href="/img/home-schematic.png"><img src="/img/home-schematic.png" width="1300" height="610" alt="5 V girişi 3,3 V&#x27;a düşüren küçük bir besleme" loading="lazy"></a><figcaption>5 V girişi 3,3 V'a düşüren küçük bir besleme</figcaption></figure>
+    </div>
+    <div class="stop" id="s2" role="tabpanel" aria-labelledby="t2">
+      <div><h3>Kartı yerleştirin</h3><p>Update PCB Document parçaları ve netleri karta taşır. Yol çizerken çevredeki izler itilir ya da çevresinden dolaşılır; bir kural bozulursa yeri hemen işaretlenir.</p><p><a class="more" href="/belgeler/pcb.html">PCB belgesi</a></p></div>
+      <figure><a class="zoom" href="/img/home-board.png"><img src="/img/home-board.png" width="800" height="470" alt="Denetleyici ile bellek arasındaki hatlar; kıvrım, uzunluğu eşitler" loading="lazy"></a><figcaption>Denetleyici ile bellek arasındaki hatlar; kıvrım, uzunluğu eşitler</figcaption></figure>
+    </div>
+    <div class="stop" id="s3" role="tabpanel" aria-labelledby="t3">
+      <div><h3>Davranışını hesaplayın</h3><p>Bakırda ne kadar gerilim kayboluyor, akım nerede sıkışıyor, izlerin empedansı kaç ohm? Program bunları kendi çözücüleriyle bulur ve kartın üzerinde renkle gösterir.</p><p><a class="more" href="/belgeler/guc-analizi.html">Güç analizi</a></p></div>
+      <figure><a class="zoom" href="/img/home-power.png"><img src="/img/home-power.png" width="920" height="640" alt="5 V hattı boyunca gerilim: girişte kırmızı, en uzak yükte mavi" loading="lazy"></a><figcaption>5 V hattı boyunca gerilim: girişte kırmızı, en uzak yükte mavi</figcaption></figure>
+    </div>
+    <div class="stop" id="s4" role="tabpanel" aria-labelledby="t4">
+      <div><h3>Dosyaları alın</h3><p>Gerber, delik, ODB++, IPC-2581, montaj çizimi ve malzeme listesi bir Output Job belgesinde durur. Generate content hepsini üretir; ayarlar bir sonraki kart için saklanır.</p><p><a class="more" href="/belgeler/uretim.html">Üretim belgesi</a></p></div>
+      <figure><a class="zoom" href="/img/output-job.png"><img src="/img/output-job.png" width="1214" height="626" alt="Üretim çıktıları ve gidecekleri klasör bir belgede" loading="lazy"></a><figcaption>Üretim çıktıları ve gidecekleri klasör bir belgede</figcaption></figure>
+    </div>
   </div>
-  <section id="news" hidden>
-    <h2 id="newsTitle"></h2>
-    <ul id="notes"></ul>
-  </section>
-  <section id="check" hidden>
-    <h2 data-tr="Dosyayı doğrulamak" data-en="Checking the file">Dosyayı doğrulamak</h2>
-    <p>SHA-256: <code id="sum"></code></p>
-  </section>
+</div></section>
+
+<section class="light rows" id="ozellikler"><div class="in">
+  <div class="row"><div><h2>Eksik parçayı kendiniz yapın</h2>
+    <p>Veri sayfasındaki ölçüleri IPC sihirbazına yazın, footprint hazır olsun. STEP modelini ekleyip üç boyutlu görün. LCSC, SnapEDA ve Ultra Librarian'dan da parça alabilir, KiCad kütüphanelerini açabilirsiniz.</p>
+    <p><a class="more" href="/belgeler/kutuphaneler.html">Kütüphaneler</a></p></div>
+    <figure><a class="zoom" href="/img/home-footprint.png"><img src="/img/home-footprint.png" width="804" height="600" alt="Kütüphanede 3D gövdesiyle bir SOIC-8" loading="lazy"></a><figcaption>Kütüphanede 3D gövdesiyle bir SOIC-8</figcaption></figure></div>
+  <div class="row"><div><h2>Esnek kartı ekranda katlayın</h2>
+    <p>Sert ve esnek bölgeleri, bükme çizgilerini siz tanımlarsınız; 3D görünüm kartı katlar, parçaların birbirine değip değmediğini görürsünüz. Hareketi 4K video olarak kaydedebilirsiniz.</p>
+    <p><a class="more" href="/belgeler/3d-rigid-flex.html">3D ve rigid-flex</a></p></div>
+    <figure><a class="zoom" href="/img/rigid-flex.jpg"><img src="/img/rigid-flex.jpg" width="915" height="600" alt="Katlanmış bir rigid-flex kart" loading="lazy"></a><figcaption>Katlanmış bir rigid-flex kart</figcaption></figure></div>
+  <div class="row"><div><h2>Hızlı sinyalleri üretimden önce sınayın</h2>
+    <p>SI Analyzer her netin empedansını, gecikmesini ve kaybını hesaplar, verdiğiniz sınırla karşılaştırır. Sınırın dışındaki yer kartın üzerinde kırmızı görünür.</p>
+    <p><a class="more" href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></p></div>
+    <figure><a class="zoom" href="/img/si-results.png"><img src="/img/si-results.png" width="915" height="690" alt="A6 ve A7 hatları 50 Ω olması gerekirken 62 Ω" loading="lazy"></a><figcaption>A6 ve A7 hatları 50 Ω olması gerekirken 62 Ω</figcaption></figure></div>
+</div></section>
+
+<section class="dark"><div class="in">
+  <h2>Programda neler var</h2>
+  <div class="spec">
+    <div><h3><a href="/belgeler/sematik.html">Şematik</a></h3><ul><li>Çok sayfalı ve hiyerarşik projeler</li><li>Bus, harness ve direktifler</li><li>Kendiliğinden numaralandırma</li><li>Bağlantı denetimi</li><li>Varyantlar</li></ul></div>
+    <div><h3><a href="/belgeler/pcb.html">PCB</a></h3><ul><li>İten ve dolaşan yol çizme</li><li>ActiveRoute ve otomatik yönlendirme</li><li>Polygon, güç düzlemi, via dikişi</li><li>Sorguyla yazılan tasarım kuralları</li><li>Panelleme, barkod ve logo</li></ul></div>
+    <div><h3><a href="/belgeler/yuksek-hiz.html">Yüksek hız</a></h3><ul><li>Diferansiyel çiftler</li><li>Empedans için alan çözücü</li><li>Uzunluk ayarı ve xSignals</li><li>Kör, gömülü ve geri delinmiş via</li></ul></div>
+    <div><h3><a href="/belgeler/3d-rigid-flex.html">3D ve özel kartlar</a></h3><ul><li>Kartın içini de gösteren 3D görünüm</li><li>Rigid-flex ve coverlay</li><li>Tel bağlama ve gömülü parça</li><li>Baskılı elektronik ve 3D-MID</li></ul></div>
+    <div><h3><a href="/belgeler/guc-analizi.html">Analiz</a></h3><ul><li>Gerilim düşümü ve akım yoğunluğu</li><li>Empedans, gecikme ve kayıp</li><li>Yansıma ve karışma</li><li>IBIS modelleri</li></ul></div>
+    <div><h3><a href="/belgeler/uretim.html">Üretim</a></h3><ul><li>Gerber, X2, NC Drill, ODB++, IPC-2581</li><li>Üretim ve montaj çizimleri</li><li>Malzeme listesi: Excel, PDF, CSV</li><li>STEP, 3D PDF, VRML, DXF</li></ul></div>
+  </div>
+</div></section>
+
+<section class="light" id="kurulum"><div class="in split">
+  <div><h2>Kurulum</h2>
+    <ol class="big"><li>İndirdiğiniz <b>BersyEDAStudio-Setup.exe</b> dosyasını açın.</li>
+    <li>Windows uyarı gösterirse <b>Ek bilgi</b>, sonra <b>Yine de çalıştır</b> deyin. Dosya henüz bir yayımcı sertifikasıyla imzalı değil.</li>
+    <li>Klasörü seçip <b>Install</b> düğmesine basın. Yönetici izni gerekmez.</li></ol>
+    <p><a class="more" href="/belgeler/kurulum.html">Güncelleme, kaldırma ve dosyayı doğrulama</a></p></div>
+  <div><h2>Gerekenler</h2>
+    <dl><dt>Windows</dt><dd>10 (1903 ve sonrası) ya da 11, 64 bit</dd><dt>Bellek</dt><dd>8 GB, büyük kartlar için 16 GB</dd><dt>Disk</dt><dd>1 GB</dd><dt>Ekran</dt><dd>1366 × 768; rahat çalışmak için 1920 × 1080</dd></dl>
+    <div data-sum hidden><h3>Dosyanın SHA-256 değeri</h3><code></code></div></div>
+</div></section>
+
+<section class="pale" data-news hidden><div class="in">
+  <h2>Yenilikler <span data-version></span></h2>
+  <ul class="news"></ul>
+  <p><a class="more" href="/belgeler/surum-notlari.html">Bütün sürümlerin notları</a></p>
+</div></section>
+
+<section class="light"><div class="in narrow">
+  <h2>Sık sorulanlar</h2>
+  <details><summary>Hesap açmam gerekiyor mu?</summary><p>Hayır. Oturum açmak isteğe bağlıdır; açmasanız da bütün araçlar çalışır.</p></details>
+  <details><summary>İnternet olmadan çalışır mı?</summary><p>Evet. Program interneti yalnız oturum açmak, yeni sürüme bakmak, parça aramak ve dosya yayımlamak için kullanır. Her birini Preferences › System › Network Activity sayfasından kapatabilirsiniz.</p></details>
+  <details><summary>Başka programların dosyalarını açar mı?</summary><p>KiCad sembol ve footprint'leri, EAGLE sembolleri, EasyEDA parçaları, DXF çizimleri, STEP ve IGES modelleri ve IBIS dosyaları alınır. Altium, KiCad ve EAGLE'ın proje, şematik ve kart dosyaları açılmaz. <a href="/belgeler/dosya-turleri.html">Dosya türleri</a></p></details>
+  <details><summary>Güncelleyince eski projelerim açılır mı?</summary><p>Evet. Tersi geçerli değildir: yeni sürümle kaydedilen bir proje eski sürümde açılmaz. Ekipçe çalışıyorsanız birlikte güncelleyin.</p></details>
+  <details><summary>Dosyaları doğrudan üreticiye gönderebilir miyim?</summary><p>Göndermeden önce kontrol edin; bu her program için geçerlidir. ODB++, IPC-2581 ve 3D PDF 0.4.0 ile geldi ve henüz bir üreticinin programında denenmedi. İlk siparişte üreticinizden doğrulamasını isteyin. <a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar</a></p></details>
+</div></section>
 </main>
-<footer>
-  <span data-tr="Dosyalar GitHub’da durur." data-en="The files are kept on GitHub.">Dosyalar GitHub’da durur.</span>
-  <a href="https://github.com/BersyCad/bersy-eda-studio/releases" data-tr="Bütün sürümler" data-en="All versions">Bütün sürümler</a> ·
-  <a href="https://bersyelectronics.com">bersyelectronics.com</a>
+
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
 </footer>
-</div>
-<script>
-// The newest release is looked up when the page is opened, so nothing here changes with a new version. Without it the button still works.
-(function () {
-  var release = null, language = 'tr';
-  function text(tr, en) { return language === 'tr' ? tr : en; }
-  function show() {
-    document.documentElement.lang = language;
-    document.title = 'Bersy EDA Studio – ' + text('İndir', 'Download');
-    document.querySelectorAll('[data-tr]').forEach(function (e) { e.textContent = e.getAttribute('data-' + language); });
-    document.querySelectorAll('[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === language)); });
-    if (!release) return;
-    var version = String(release.tag_name || '').replace(/^v/, '');
-    var setup = (release.assets || []).find(function (a) { return /setup\.exe$/i.test(a.name); });
-    var facts = [text('Sürüm ', 'Version ') + version];
-    if (setup) {
-      facts.push(Math.round(setup.size / 1048576) + ' MB');
-      if (/^https:\/\/github\.com\/BersyCad\//.test(setup.browser_download_url)) document.getElementById('get').href = setup.browser_download_url;
-    }
-    if (release.published_at) facts.push(new Date(release.published_at).toLocaleDateString(language === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }));
-    document.getElementById('facts').textContent = facts.join(' · ');
-    var sum = setup && /^sha256:([0-9a-f]{64})$/.exec(setup.digest || '');
-    document.getElementById('check').hidden = !sum;
-    if (sum) document.getElementById('sum').textContent = sum[1];
-    var list = document.getElementById('notes');
-    list.textContent = '';
-    String(release.body || '').split(/\r?\n/).forEach(function (line) {
-      var item = /^\s*[-*]\s+(.*)$/.exec(line);
-      if (!item || list.children.length >= 12) return;
-      var li = document.createElement('li');
-      li.textContent = item[1].replace(/\*\*|`/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1');
-      list.appendChild(li);
-    });
-    document.getElementById('news').hidden = !list.children.length;
-    document.getElementById('newsTitle').textContent = text('Yenilikler: ', 'New in ') + version;
-  }
-  document.querySelectorAll('[data-lang]').forEach(function (b) {
-    b.addEventListener('click', function () { language = b.dataset.lang; show(); });
-  });
-  if (!/^tr/i.test(navigator.language || 'tr')) language = 'en';
-  show();
-  fetch('https://api.github.com/repos/BersyCad/bersy-eda-studio/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (r) { release = r; show(); })
-    .catch(function () {});
-})();
-</script>
 </body>
 </html>

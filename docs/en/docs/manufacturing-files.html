@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>What is each file for? – Bersy EDA Studio</title>
+<meta name="description" content="Manufacturers usually ask for a Zip with Gerber and drill files. If they also assemble the board, they need two more files.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/manufacturing-files.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/uretim-dosyalari.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/manufacturing-files.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="What is each file for? – Bersy EDA Studio">
+<meta property="og:description" content="Manufacturers usually ask for a Zip with Gerber and drill files. If they also assemble the board, they need two more files.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/manufacturing-files.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/uretim-dosyalari.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html" aria-current="page">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Manufacturing</p><h1>What is each file for?</h1><p class="lead">Manufacturers usually ask for a Zip with Gerber and drill files. If they also assemble the board, they need two more files.</p>
+<h2 id="what-should-i-send"><a class="mark" href="#what-should-i-send">What should I send?</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">What you order</th><th scope="col">Send</th></tr></thead><tbody><tr><td>The bare board</td><td><strong>Gerber X2 Files</strong> or <strong>Gerber Files</strong> with <strong>NC Drill Files</strong>, in one Zip</td></tr><tr><td>Board and assembly</td><td>The above, <strong>Bill of Materials</strong> and <strong>Generates pick and place files</strong></td></tr><tr><td>The manufacturer wants a single file</td><td><strong>ODB++ Files</strong> or <strong>IPC-2581</strong></td></tr><tr><td>A board with controlled impedance</td><td>Also the table of the layer stack and the impedance targets; a <a href="/en/docs/drawings.html">fabrication drawing</a> carries them all</td></tr></tbody></table></div>
+<p>If you are not sure, send Gerber and drill files; every manufacturer reads them.</p>
+<h2 id="gerber-files"><a class="mark" href="#gerber-files">Gerber files</a></h2>
+<p>Every layer is a file of its own. In the older naming the extension tells the layer:</p>
+<div class="scroll"><table><thead><tr><th scope="col">Extension</th><th scope="col">Layer</th></tr></thead><tbody><tr><td><code>.GTL</code>, <code>.GBL</code></td><td>Top and bottom copper</td></tr><tr><td><code>.G1</code>, <code>.G2</code> …</td><td>Inner signal layers</td></tr><tr><td><code>.GP1</code>, <code>.GP2</code> …</td><td>Power planes</td></tr><tr><td><code>.GTS</code>, <code>.GBS</code></td><td>Top and bottom solder mask</td></tr><tr><td><code>.GTO</code>, <code>.GBO</code></td><td>Top and bottom silkscreen</td></tr><tr><td><code>.GTP</code>, <code>.GBP</code></td><td>Solder paste (for the stencil)</td></tr><tr><td><code>.GKO</code>, <code>.GM1</code> …</td><td>Keep-out and mechanical layers</td></tr></tbody></table></div>
+<p><strong>Gerber X2</strong> holds the same, but writes into the file what the layer is. The names are clear as well: <code>…_Copper_Signal_Top.gbr</code>, <code>…_Soldermask_Top.gbr</code>, <code>…_Profile.gbr</code> (the edge of the board). If your manufacturer accepts X2, choose it; there is less room for misunderstanding.</p>
+<div class="note"><b>The edge of the board</b><p>With the older Gerber kind the edge may not go along by itself. Make sure that the mechanical layer with the edge is ticked in the Gerber Setup window.</p></div>
+<h2 id="drill-files"><a class="mark" href="#drill-files">Drill files</a></h2>
+<p><strong>NC Drill Files</strong> give the place and diameter of the holes (<code>.TXT</code>). There are separate files for plated and non-plated holes, blind and buried vias and back drilling. <code>.DRR</code> is a summary for people. Gerber and drill files need the same unit and number format; the default settings do that.</p>
+<h2 id="assembly-files"><a class="mark" href="#assembly-files">Assembly files</a></h2>
+<ul><li><strong>Pick and place</strong> gives the place, angle and side of every part (CSV or text). It counts from the origin of the board.</li><li><strong>Bill of Materials</strong> tells which part belongs to which number. Add a column with the manufacturer's part number.</li><li><strong>Test Point Report</strong> gives the test points, and <strong>IPC-D-356A</strong> the nets to compare with in the electrical test.</li></ul>
+<h2 id="odb-and-ipc-2581"><a class="mark" href="#odb-and-ipc-2581">ODB++ and IPC-2581</a></h2>
+<p>Both carry the whole board with its layer stack and nets in one package. The manufacturer has fewer questions to ask.</p>
+<div class="note"><b>New formats</b><p>ODB++, IPC-2581 and 3D PDF came with version 0.4.0. We compared them with our own Gerber files, but they have not been opened in a manufacturer's program yet. With your first order, ask the manufacturer to confirm the file in their program, and send the Gerber files along.</p></div>
+<h2 id="before-you-send-them"><a class="mark" href="#before-you-send-them">Before you send them</a></h2>
+<ol><li>Check once more with <span class="keys"><kbd>T</kbd> <kbd>D</kbd></span>; no violation should be left.</li><li>Pour the polygons again: <span class="keys"><kbd>T</kbd> <kbd>G</kbd> <kbd>A</kbd></span>.</li><li>Open the Gerber files in a Gerber viewer. Most manufacturers also have a preview on their site.</li><li>Look: is the edge of the board there, are the holes in the middle of the pads, is any text mirrored, does the mask open the pads.</li><li>Print the footprint of an unfamiliar part on paper at 1:1 and put the part on it.</li></ol>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/manufacturing.html"><span>Previous</span>Preparing for manufacture</a><a class="next" href="/en/docs/shortcuts.html"><span>Next</span>Shortcuts</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#what-should-i-send">What should I send?</a></li><li><a href="#gerber-files">Gerber files</a></li><li><a href="#drill-files">Drill files</a></li><li><a href="#assembly-files">Assembly files</a></li><li><a href="#odb-and-ipc-2581">ODB++ and IPC-2581</a></li><li><a href="#before-you-send-them">Before you send them</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

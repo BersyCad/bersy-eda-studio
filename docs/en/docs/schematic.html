@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Schematic – Bersy EDA Studio</title>
+<meta name="description" content="The logic of the circuit is made here: parts, wires, net names, sheets. The board takes all of it from the schematic.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/schematic.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/sematik.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/schematic.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Schematic – Bersy EDA Studio">
+<meta property="og:description" content="The logic of the circuit is made here: parts, wires, net names, sheets. The board takes all of it from the schematic.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/schematic.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/sematik.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html" aria-current="page">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Design</p><h1>Schematic</h1><p class="lead">The logic of the circuit is made here: parts, wires, net names, sheets. The board takes all of it from the schematic.</p>
+<figure><a class="zoom" href="/img/schematic.png"><img src="/img/schematic.png" width="1600" height="812" alt="A step-down regulator and its parts" loading="lazy"></a><figcaption>A step-down regulator and its parts</figcaption></figure>
+<h2 id="placing-parts"><a class="mark" href="#placing-parts">Placing parts</a></h2>
+<p><span class="keys"><kbd>P</kbd> <kbd>P</kbd></span> opens the <strong>Components</strong> panel. Choose the library, search for the part, then double-click it or drag it onto the sheet. While it hangs on the cursor, <span class="keys"><kbd>Space</kbd></span> turns it, <span class="keys"><kbd>X</kbd></span> and <span class="keys"><kbd>Y</kbd></span> mirror it and <span class="keys"><kbd>Tab</kbd></span> opens its settings.</p>
+<p>The value, the footprint and the other data of a part are in the <strong>Properties</strong> panel. Select several parts to change them together. <span class="keys"><kbd>Shift</kbd>+<kbd>F</kbd></span> finds similar objects.</p>
+<h2 id="wires-and-net-names"><a class="mark" href="#wires-and-net-names">Wires and net names</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Shortcut</th><th scope="col">What it draws</th></tr></thead><tbody><tr><td><span class="keys"><kbd>P</kbd> <kbd>W</kbd></span></td><td>Wire</td></tr><tr><td><span class="keys"><kbd>P</kbd> <kbd>N</kbd></span></td><td>Net label: wires with the same name are connected</td></tr><tr><td><span class="keys"><kbd>P</kbd> <kbd>O</kbd></span></td><td>Power port: supplies such as <code>GND</code> and <code>+3V3</code></td></tr><tr><td><span class="keys"><kbd>P</kbd> <kbd>B</kbd></span> and <span class="keys"><kbd>P</kbd> <kbd>U</kbd></span></td><td>Bus and bus entry</td></tr><tr><td><span class="keys"><kbd>P</kbd> <kbd>J</kbd></span></td><td>A junction placed by hand</td></tr><tr><td><span class="keys"><kbd>P</kbd> <kbd>V</kbd> <kbd>N</kbd></span></td><td>No ERC: a pin left open on purpose</td></tr></tbody></table></div>
+<p>While you draw a wire, <span class="keys"><kbd>Shift</kbd>+<kbd>Space</kbd></span> changes the kind of corner. To move a part together with its wires, drag it with <span class="keys"><kbd>Ctrl</kbd></span>; without <span class="keys"><kbd>Ctrl</kbd></span> only the part moves.</p>
+<h2 id="more-than-one-sheet"><a class="mark" href="#more-than-one-sheet">More than one sheet</a></h2>
+<p>A new sheet: <span class="menu">Project › Add New to Project › Schematic</span>. Sheets are connected in two ways:</p>
+<ul><li><strong>Flat:</strong> the sheets use <strong>ports</strong> (<span class="keys"><kbd>P</kbd> <kbd>R</kbd></span>) or off-sheet connectors (<span class="keys"><kbd>P</kbd> <kbd>C</kbd></span>) with the same name.</li><li><strong>Hierarchical:</strong> on the upper sheet, every lower sheet is a <strong>sheet symbol</strong> (<span class="keys"><kbd>P</kbd> <kbd>S</kbd></span>); its sheet entries (<span class="keys"><kbd>P</kbd> <kbd>A</kbd></span>) match the ports of the lower sheet. <span class="menu">Design › Create Sheet Symbol From Sheet</span> makes the symbol for you.</li></ul>
+<p><span class="keys"><kbd>T</kbd> <kbd>H</kbd></span> goes up and down between sheets. To use a sheet several times (a multi-channel design) write <code>REPEAT</code> in the name of the sheet symbol; <span class="menu">File › Open Multi-Channel Example</span> is a finished example.</p>
+<h2 id="buses-and-harnesses"><a class="mark" href="#buses-and-harnesses">Buses and harnesses</a></h2>
+<p>A bus gathers numbered nets in one line: <code>D[0..7]</code>. A <strong>signal harness</strong> (<span class="keys"><kbd>P</kbd> <kbd>H</kbd> <kbd>H</kbd></span>) bundles nets with different names, for example the four wires of an SPI line.</p>
+<h2 id="instructions-for-the-board"><a class="mark" href="#instructions-for-the-board">Instructions for the board</a></h2>
+<p>Directives set rules for the board while you are in the schematic. <span class="keys"><kbd>P</kbd> <kbd>V</kbd> <kbd>F</kbd></span> makes two nets a differential pair; their names have to end in <code>_P</code> and <code>_N</code>. <span class="keys"><kbd>P</kbd> <kbd>V</kbd> <kbd>M</kbd></span> puts a net into a class. A <strong>blanket</strong> (<span class="keys"><kbd>P</kbd> <kbd>V</kbd> <kbd>K</kbd></span>) gives the same instruction to every net inside it.</p>
+<h2 id="numbering"><a class="mark" href="#numbering">Numbering</a></h2>
+<p><span class="keys"><kbd>T</kbd> <kbd>A</kbd> <kbd>A</kbd></span> opens <strong>Annotate</strong>: choose the order, press <strong>Update Changes List</strong>, then <strong>Accept Changes (Create ECO)</strong>. If you renumbered the parts on the board, <span class="keys"><kbd>T</kbd> <kbd>A</kbd> <kbd>B</kbd></span> carries the numbers back to the schematic.</p>
+<h2 id="checking"><a class="mark" href="#checking">Checking</a></h2>
+<p><span class="keys"><kbd>C</kbd> <kbd>C</kbd></span> looks for open ends, outputs driving each other, missing power, duplicate numbers and more. You decide what counts as an error and what as a warning in <strong>Error Reporting</strong> and <strong>Connection Matrix</strong> in <span class="menu">Project › Project Options</span>.</p>
+<h2 id="working-together-with-the-board"><a class="mark" href="#working-together-with-the-board">Working together with the board</a></h2>
+<ul><li><span class="keys"><kbd>D</kbd> <kbd>U</kbd></span> carries the changes of the schematic to the board. You see every change before it is applied.</li><li><span class="keys"><kbd>T</kbd> <kbd>C</kbd></span> shows the part you click on the board.</li><li>With <span class="keys"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd></span> on, a part selected in one is also selected in the other; very handy while you place parts.</li></ul>
+<h2 id="sheet-template"><a class="mark" href="#sheet-template">Sheet template</a></h2>
+<p>Draw your own title block with <span class="menu">File › New › Schematic Template</span> and apply it with <span class="menu">Design › Templates</span>. Fields such as <code>=Title</code> are filled from the data of the project.</p>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/interface.html"><span>Previous</span>The interface</a><a class="next" href="/en/docs/libraries.html"><span>Next</span>Libraries and parts</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#placing-parts">Placing parts</a></li><li><a href="#wires-and-net-names">Wires and net names</a></li><li><a href="#more-than-one-sheet">More than one sheet</a></li><li><a href="#buses-and-harnesses">Buses and harnesses</a></li><li><a href="#instructions-for-the-board">Instructions for the board</a></li><li><a href="#numbering">Numbering</a></li><li><a href="#checking">Checking</a></li><li><a href="#working-together-with-the-board">Working together with the board</a></li><li><a href="#sheet-template">Sheet template</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

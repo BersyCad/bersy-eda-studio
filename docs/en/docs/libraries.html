@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Libraries and parts – Bersy EDA Studio</title>
+<meta name="description" content="A part is three things: its symbol in the schematic, its footprint on the board and its 3D body. You can take a finished one or make your own.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/libraries.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/kutuphaneler.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/libraries.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Libraries and parts – Bersy EDA Studio">
+<meta property="og:description" content="A part is three things: its symbol in the schematic, its footprint on the board and its 3D body. You can take a finished one or make your own.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/libraries.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/kutuphaneler.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html" aria-current="page">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Design</p><h1>Libraries and parts</h1><p class="lead">A part is three things: its symbol in the schematic, its footprint on the board and its 3D body. You can take a finished one or make your own.</p>
+<h2 id="getting-finished-parts"><a class="mark" href="#getting-finished-parts">Getting finished parts</a></h2>
+<h3 id="lcsc-and-easyeda"><a class="mark" href="#lcsc-and-easyeda">LCSC and EasyEDA</a></h3>
+<p>Type the LCSC number, for example <code>C8734</code>, in <span class="menu">Place › Part from LCSC / EasyEDA</span>. The symbol, the footprint and, if there is one, the 3D model come together. Look at the preview, then press <strong>Add to Library</strong> or <strong>Add and Place</strong>.</p>
+<h3 id="snapeda-and-ultra-librarian"><a class="mark" href="#snapeda-and-ultra-librarian">SnapEDA and Ultra Librarian</a></h3>
+<p><span class="menu">Place › Part from SnapEDA / SnapMagic</span> or <span class="menu">Place › Part from Ultra Librarian</span>. The search opens in your own browser; you sign in there and download the part in the <strong>KiCad</strong> format. The program watches the Downloads folder and shows the symbol and footprint as soon as the file arrives. It does not connect to these sites and does not ask for your password.</p>
+<h3 id="kicad-and-eagle"><a class="mark" href="#kicad-and-eagle">KiCad and EAGLE</a></h3>
+<p><span class="menu">File › Library Importer</span> takes <code>.kicad_sym</code>, <code>.lib</code> and <code>.kicad_mod</code> files, and the zip files you downloaded from such sites. From EAGLE <code>.lbr</code> files only the symbols are taken.</p>
+<div class="note"><b>Check every part you take</b><p>Parts on the internet were drawn by other people. Before you order a board, compare the dimensions of the footprint and the order of the pins with the data sheet.</p></div>
+<h2 id="a-library-of-your-own"><a class="mark" href="#a-library-of-your-own">A library of your own</a></h2>
+<p><span class="menu">File › New › Library</span> opens one of these:</p>
+<ul><li><strong>Schematic Library</strong>: symbols</li><li><strong>PCB Library</strong>: footprints</li><li><strong>Integrated Library</strong>: a package that puts both into one file</li></ul>
+<h2 id="making-a-symbol"><a class="mark" href="#making-a-symbol">Making a symbol</a></h2>
+<figure><a class="zoom" href="/img/symbol.png"><img src="/img/symbol.png" width="1600" height="812" alt="The schematic library editor" loading="lazy"></a><figcaption>The schematic library editor</figcaption></figure>
+<ol><li>Press <strong>Add</strong> in the <strong>SCH Library</strong> panel and name the part.</li><li>Draw the body with a rectangle and the pins with <span class="keys"><kbd>P</kbd> <kbd>P</kbd></span>. Before you place a pin, press <span class="keys"><kbd>Tab</kbd></span> and type its number, name and electrical type.</li><li>For a part with many pins <span class="menu">Tools › Symbol Wizard</span> is quicker: paste the list of pins into the table and choose the arrangement.</li><li>For parts such as a quad op-amp, <span class="keys"><kbd>T</kbd> <kbd>W</kbd></span> adds another unit.</li><li>Connect the footprint with <strong>Add Footprint</strong> in the model area below.</li></ol>
+<figure><a class="zoom" href="/img/symbol-wizard.png"><img src="/img/symbol-wizard.png" width="1120" height="640" alt="Symbol Wizard: the pins in the table, the result beside it" loading="lazy"></a><figcaption>Symbol Wizard: the pins in the table, the result beside it</figcaption></figure>
+<h2 id="making-a-footprint"><a class="mark" href="#making-a-footprint">Making a footprint</a></h2>
+<p><span class="menu">Tools › IPC Compliant Footprint Wizard</span> calculates the footprint from the dimensions in the data sheet. Choose the kind of package (SOIC, QFN, BGA, SOT, chip and others) and type the dimensions; pads, silkscreen and 3D body are ready.</p>
+<figure><a class="zoom" href="/img/ipc-wizard.png"><img src="/img/ipc-wizard.png" width="1010" height="650" alt="The IPC wizard: dimensions from the data sheet and the result" loading="lazy"></a><figcaption>The IPC wizard: dimensions from the data sheet and the result</figcaption></figure>
+<p>To make many packages from a table use <span class="menu">Tools › IPC Compliant Footprints Batch Generator</span>. For a part the wizard does not cover, press <strong>Add</strong> and place the pads yourself with <span class="keys"><kbd>P</kbd> <kbd>P</kbd></span>.</p>
+<figure><a class="zoom" href="/img/footprint.png"><img src="/img/footprint.png" width="1600" height="812" alt="The PCB library editor" loading="lazy"></a><figcaption>The PCB library editor</figcaption></figure>
+<h2 id="3d-body"><a class="mark" href="#3d-body">3D body</a></h2>
+<p>Choose the manufacturer's <strong>STEP</strong> file with <span class="menu">Place › 3D Body</span> and set it on the pads. Look at it in 3D with <span class="keys"><kbd>3</kbd></span>. The model is stored inside the library; you do not have to keep the file with it.</p>
+<figure><a class="zoom" href="/img/footprint-3d.png"><img src="/img/footprint-3d.png" width="1500" height="710" alt="The same footprint with its 3D body" loading="lazy"></a><figcaption>The same footprint with its 3D body</figcaption></figure>
+<h2 id="checking-and-compiling"><a class="mark" href="#checking-and-compiling">Checking and compiling</a></h2>
+<ul><li><span class="keys"><kbd>R</kbd> <kbd>R</kbd></span> checks the library: duplicate pin numbers, missing footprints, missing pads.</li><li><span class="menu">Project › Compile Integrated Library</span> joins the symbol and footprint libraries in one file. That is the file to give to others.</li></ul>
+<h2 id="using-the-library"><a class="mark" href="#using-the-library">Using the library</a></h2>
+<p>Add the library with <span class="menu">File-based Libraries Preferences</span> in the <strong>≡</strong> menu of the <strong>Components</strong> panel. <span class="menu">File-based Libraries Search</span> searches every library in a folder.</p>
+<p>A part in a project is a copy of its own. When you change something in the library, carry it to the project with <span class="menu">Tools › Update Schematics</span> and <span class="menu">Tools › Update PCB With Current Footprint</span>.</p>
+<p>You can also make a library from a finished project: <span class="menu">Design › Make Schematic Library</span>, <span class="menu">Design › Make PCB Library</span>.</p>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/schematic.html"><span>Previous</span>Schematic</a><a class="next" href="/en/docs/pcb.html"><span>Next</span>PCB: board, placement, copper</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#getting-finished-parts">Getting finished parts</a></li><li><a href="#a-library-of-your-own">A library of your own</a></li><li><a href="#making-a-symbol">Making a symbol</a></li><li><a href="#making-a-footprint">Making a footprint</a></li><li><a href="#3d-body">3D body</a></li><li><a href="#checking-and-compiling">Checking and compiling</a></li><li><a href="#using-the-library">Using the library</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

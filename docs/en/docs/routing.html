@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Routing – Bersy EDA Studio</title>
+<meta name="description" content="You turn the connection lines between pads into copper tracks. You choose what happens to the tracks around: push them, walk around them or stop.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/routing.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/yonlendirme.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/routing.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Routing – Bersy EDA Studio">
+<meta property="og:description" content="You turn the connection lines between pads into copper tracks. You choose what happens to the tracks around: push them, walk around them or stop.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/routing.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/yonlendirme.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html" aria-current="page">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Design</p><h1>Routing</h1><p class="lead">You turn the connection lines between pads into copper tracks. You choose what happens to the tracks around: push them, walk around them or stop.</p>
+<h2 id="route-one-track"><a class="mark" href="#route-one-track">Route one track</a></h2>
+<ol><li>Press <span class="keys"><kbd>P</kbd> <kbd>T</kbd></span> or <span class="keys"><kbd>Ctrl</kbd>+<kbd>W</kbd></span> and click a pad.</li><li>Move the cursor; the hatched part is not placed yet. A click places a corner.</li><li>The track ends when you click the target pad. <span class="keys"><kbd>Ctrl</kbd></span> + click completes the rest by itself.</li></ol>
+<h2 id="keys-while-routing"><a class="mark" href="#keys-while-routing">Keys while routing</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><td><span class="keys"><kbd>Shift</kbd>+<kbd>R</kbd></span></td><td>Changes the conflict mode</td></tr><tr><td><span class="keys"><kbd>Shift</kbd>+<kbd>Space</kbd></span></td><td>Kind of corner: 45°, 45° with arc, 90°, 90° with arc, any angle</td></tr><tr><td><span class="keys"><kbd>Space</kbd></span></td><td>Direction of the corner</td></tr><tr><td><span class="keys"><kbd>*</kbd></span></td><td>Places a via and goes to the next layer</td></tr><tr><td><span class="keys"><kbd>2</kbd></span></td><td>Places a via and stays on the layer</td></tr><tr><td><span class="keys"><kbd>3</kbd></span> and <span class="keys"><kbd>4</kbd></span></td><td>Track width and via size: smallest, preferred, largest</td></tr><tr><td><span class="keys"><kbd>Shift</kbd>+<kbd>W</kbd></span> and <span class="keys"><kbd>Shift</kbd>+<kbd>V</kbd></span></td><td>Choose the width or the via size from a list</td></tr><tr><td><kbd>,</kbd> and <span class="keys"><kbd>.</kbd></span></td><td>Radius of the arc</td></tr><tr><td><span class="keys"><kbd>Backspace</kbd></span></td><td>Takes back the last step</td></tr><tr><td><span class="keys"><kbd>Tab</kbd></span></td><td>Pauses and opens the settings</td></tr><tr><td><span class="keys"><kbd>Esc</kbd></span></td><td>Ends</td></tr></tbody></table></div>
+<p><span class="keys"><kbd>Shift</kbd>+<kbd>F1</kbd></span> shows all keys that work at the moment.</p>
+<h2 id="conflict-modes"><a class="mark" href="#conflict-modes">Conflict modes</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Mode</th><th scope="col">When something is in the way</th></tr></thead><tbody><tr><td>Walkaround</td><td>Goes around it</td></tr><tr><td>Push, AutoShove</td><td>Pushes other tracks aside</td></tr><tr><td>HugNPush</td><td>Follows the obstacle first and pushes when there is no room</td></tr><tr><td>Stop At First Obstacle</td><td>Stops there</td></tr><tr><td>Ignore</td><td>Crosses it; the violation is marked</td></tr></tbody></table></div>
+<p>Widths and distances come from the <a href="/en/docs/design-rules.html">design rules</a>. A track that breaks a rule turns green at once.</p>
+<h2 id="several-tracks"><a class="mark" href="#several-tracks">Several tracks</a></h2>
+<ul><li><strong>A bundle:</strong> select the pads and use <span class="menu">Route › Interactive Multi-Routing</span>. The tracks run side by side; <kbd>,</kbd> and <span class="keys"><kbd>.</kbd></span> change the distance between them.</li><li><strong>A differential pair:</strong> <span class="keys"><kbd>P</kbd> <kbd>I</kbd></span>. Both tracks go together; see <a href="/en/docs/high-speed.html">high speed</a>.</li></ul>
+<h2 id="correcting-a-track"><a class="mark" href="#correcting-a-track">Correcting a track</a></h2>
+<ul><li>Drag a piece; it stays connected and pushes its neighbours if it has to.</li><li>Draw the same connection again; the old track is removed by itself.</li><li><span class="menu">Route › Gloss Selected</span> cleans up needless corners. <span class="menu">Route › Retrace Selected</span> brings the selected track to the width the rule asks for today.</li><li><span class="keys"><kbd>U</kbd> <kbd>U</kbd> <kbd>N</kbd></span> removes the tracks of one net, <span class="keys"><kbd>U</kbd> <kbd>U</kbd> <kbd>A</kbd></span> those of the whole board.</li></ul>
+<h2 id="automatic-routing"><a class="mark" href="#automatic-routing">Automatic routing</a></h2>
+<p><strong>ActiveRoute</strong> routes the connections you select; if you like, you show it the way with a line. Select the connections, tick the layers in the <strong>PCB ActiveRoute</strong> panel and press <strong>ActiveRoute</strong>.</p>
+<p><span class="menu">Route › Auto Route › All</span> routes the whole board. The result is better if you first route the power and the fast signals by hand and lock them. <span class="menu">Route › Fanout › Component</span> brings vias out of the pads of parts such as BGAs.</p>
+<div class="note"><b>A piece of advice</b><p>Improve the placement first. If the connection lines hardly cross, routing becomes easy too.</p></div>
+<h2 id="what-is-still-missing"><a class="mark" href="#what-is-still-missing">What is still missing?</a></h2>
+<p>The column <strong>Unrouted</strong> in the <strong>Nets</strong> view of the <strong>PCB</strong> panel shows how much of every net is still to be routed. When all are zero, everything is routed. The design rule check lists what is left under <strong>Un-Routed Net</strong>.</p>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/pcb.html"><span>Previous</span>PCB: board, placement, copper</a><a class="next" href="/en/docs/design-rules.html"><span>Next</span>Design rules and checking</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#route-one-track">Route one track</a></li><li><a href="#keys-while-routing">Keys while routing</a></li><li><a href="#conflict-modes">Conflict modes</a></li><li><a href="#several-tracks">Several tracks</a></li><li><a href="#correcting-a-track">Correcting a track</a></li><li><a href="#automatic-routing">Automatic routing</a></li><li><a href="#what-is-still-missing">What is still missing?</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

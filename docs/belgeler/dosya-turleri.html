@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Dosya türleri – Bersy EDA Studio</title>
+<meta name="description" content="Programın kendi dosyaları ve öbür programlarla alıp verdiği biçimler.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/dosya-turleri.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/dosya-turleri.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/file-types.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Dosya türleri – Bersy EDA Studio">
+<meta property="og:description" content="Programın kendi dosyaları ve öbür programlarla alıp verdiği biçimler.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/dosya-turleri.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/file-types.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html" aria-current="page">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Başvuru</p><h1>Dosya türleri</h1><p class="lead">Programın kendi dosyaları ve öbür programlarla alıp verdiği biçimler.</p>
+<h2 id="programin-kendi-dosyalari"><a class="mark" href="#programin-kendi-dosyalari">Programın kendi dosyaları</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Uzantı</th><th scope="col">Ne tutar</th></tr></thead><tbody><tr><td><code>.bersyproj</code></td><td>Proje: belge listesi, ayarlar, kullanılan parçaların kopyası</td></tr><tr><td><code>.bersysch</code></td><td>Bir şematik sayfası</td></tr><tr><td><code>.bersypcb</code></td><td>Kart: şekil, katmanlar, kurallar, parçalar, yollar</td></tr><tr><td><code>.bersypcb3d</code></td><td>Plastik gövde üstündeki kart (3D-MID)</td></tr><tr><td><code>.bersyoutjob</code></td><td>Üretim çıktılarının ayarları</td></tr><tr><td><code>.bersydwf</code></td><td>Üretim ya da montaj çizimi</td></tr><tr><td><code>.bersypdn</code></td><td>Power Analyzer belgesi</td></tr><tr><td><code>.bersysi</code></td><td>SI Analyzer belgesi</td></tr><tr><td><code>.bersygroup</code></td><td>Birlikte açılan projelerin listesi</td></tr><tr><td><code>.bersyschlib</code></td><td>Sembol kütüphanesi</td></tr><tr><td><code>.bersypcblib</code></td><td>Footprint kütüphanesi</td></tr><tr><td><code>.bersylibpkg</code></td><td>Kütüphane paketi</td></tr><tr><td><code>.bersyintlib</code></td><td>Derlenmiş kütüphane</td></tr><tr><td><code>.bersydot</code>, <code>.bersydwfdot</code>, <code>.bersydwsdot</code></td><td>Şematik, çizim ve çizim sayfası şablonları</td></tr><tr><td><code>.bersyrules</code></td><td>Dışa verilmiş tasarım kuralları</td></tr></tbody></table></div>
+<p>Dosyalar metin biçimindedir (JSON). Bir proje klasörünün tamamını taşıyın; tek başına bir kart dosyası parçalarını proje dosyasından alır.</p>
+<h2 id="alinanlar"><a class="mark" href="#alinanlar">Alınanlar</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Biçim</th><th scope="col">Nereden</th><th scope="col">Ne gelir</th></tr></thead><tbody><tr><td><code>.kicad_sym</code>, <code>.lib</code></td><td>KiCad</td><td>Semboller</td></tr><tr><td><code>.kicad_mod</code></td><td>KiCad</td><td>Footprint'ler</td></tr><tr><td><code>.lbr</code></td><td>EAGLE</td><td>Yalnız semboller</td></tr><tr><td>LCSC numarası, <code>.json</code></td><td>EasyEDA</td><td>Sembol, footprint, 3D model</td></tr><tr><td><code>.zip</code></td><td>SnapEDA, Ultra Librarian</td><td>KiCad ya da EAGLE biçimindeki parça</td></tr><tr><td><code>.step</code>, <code>.stp</code>, <code>.iges</code></td><td>Mekanik programlar</td><td>3D gövde, kart şekli</td></tr><tr><td><code>.dxf</code></td><td>AutoCAD ve benzerleri</td><td>Kart şekli, mekanik çizim</td></tr><tr><td><code>.ibs</code></td><td>Yonga üreticileri</td><td>Pin modelleri (IBIS)</td></tr><tr><td><code>.xlsx</code>, <code>.csv</code></td><td>Excel</td><td>Pin listeleri, BOM şablonu, yerleşim listesi</td></tr><tr><td><code>.png</code>, <code>.jpg</code>, <code>.svg</code></td><td></td><td>Logo ve resimler</td></tr></tbody></table></div>
+<h2 id="verilenler"><a class="mark" href="#verilenler">Verilenler</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Amaç</th><th scope="col">Biçimler</th></tr></thead><tbody><tr><td>Kart üretimi</td><td>Gerber (RS-274X), Gerber X2, NC Drill, ODB++, IPC-2581, IPC-D-356A</td></tr><tr><td>Dizgi</td><td>Pick and place (CSV, metin), BOM (XLSX, PDF, CSV), etkileşimli HTML BOM</td></tr><tr><td>Mekanik</td><td>STEP, VRML, IDF, DXF</td></tr><tr><td>Belge</td><td>PDF, Smart PDF, 3D PDF, resim, 4K video</td></tr><tr><td>Netlist</td><td>PADS, Protel, OrCad/PCB2, Tango, Telesis ve diğerleri (14 biçim)</td></tr></tbody></table></div>
+<h2 id="acilmayanlar"><a class="mark" href="#acilmayanlar">Açılmayanlar</a></h2>
+<ul><li>Altium, KiCad ve EAGLE'ın <strong>proje, şematik ve kart</strong> dosyaları açılmaz. KiCad ve EAGLE'dan yalnız yukarıdaki kütüphane dosyaları alınır.</li><li><strong>DWG</strong> okunmaz; çizimi DXF olarak kaydedin.</li><li>Devre benzetimi (SPICE) programda yoktur.</li></ul>
+<h2 id="surumler-arasinda"><a class="mark" href="#surumler-arasinda">Sürümler arasında</a></h2>
+<p>Yeni sürüm eski projeleri açar. Yeni sürümle kaydedilen bir proje eski sürümde açılmaz; program bunu söyler ve dosyaya dokunmaz.</p>
+<h2 id="nerede-dururlar"><a class="mark" href="#nerede-dururlar">Nerede dururlar?</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Ne</th><th scope="col">Klasör</th></tr></thead><tbody><tr><td>Projeleriniz</td><td>Sizin seçtiğiniz yer</td></tr><tr><td>Üretilen dosyalar</td><td>Projenin yanında, "Project Outputs for …"</td></tr><tr><td>İnternetten alınan parçalar</td><td><code>%APPDATA%\Bersy Electronics\Bersy EDA Studio\libraries</code></td></tr><tr><td>Program</td><td><code>%LOCALAPPDATA%\Programs\Bersy EDA Studio</code></td></tr></tbody></table></div>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/kisayollar.html"><span>Önceki</span>Kısayollar</a><a class="next" href="/belgeler/surum-notlari.html"><span>Sonraki</span>Yenilikler</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#programin-kendi-dosyalari">Programın kendi dosyaları</a></li><li><a href="#alinanlar">Alınanlar</a></li><li><a href="#verilenler">Verilenler</a></li><li><a href="#acilmayanlar">Açılmayanlar</a></li><li><a href="#surumler-arasinda">Sürümler arasında</a></li><li><a href="#nerede-dururlar">Nerede dururlar?</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

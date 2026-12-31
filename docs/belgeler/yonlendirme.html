@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Yol çizme – Bersy EDA Studio</title>
+<meta name="description" content="Pedler arasındaki bağlantı çizgilerini bakır yola çevirirsiniz. Çevredeki yollara ne olacağını siz seçersiniz: it, dolaş ya da dur.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/yonlendirme.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/yonlendirme.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/routing.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Yol çizme – Bersy EDA Studio">
+<meta property="og:description" content="Pedler arasındaki bağlantı çizgilerini bakır yola çevirirsiniz. Çevredeki yollara ne olacağını siz seçersiniz: it, dolaş ya da dur.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/yonlendirme.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/routing.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html" aria-current="page">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Tasarım</p><h1>Yol çizme</h1><p class="lead">Pedler arasındaki bağlantı çizgilerini bakır yola çevirirsiniz. Çevredeki yollara ne olacağını siz seçersiniz: it, dolaş ya da dur.</p>
+<h2 id="bir-yol-cekin"><a class="mark" href="#bir-yol-cekin">Bir yol çekin</a></h2>
+<ol><li><span class="keys"><kbd>P</kbd> <kbd>T</kbd></span> ya da <span class="keys"><kbd>Ctrl</kbd>+<kbd>W</kbd></span>. Bir pede tıklayın.</li><li>İmleci götürün; taralı parça henüz konmamıştır. Tıklama köşe koyar.</li><li>Hedef pede tıklayınca yol biter. <span class="keys"><kbd>Ctrl</kbd></span> + tıklama kalan yolu kendisi tamamlar.</li></ol>
+<h2 id="yol-cizerken-tuslar"><a class="mark" href="#yol-cizerken-tuslar">Yol çizerken tuşlar</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Tuş</th><th scope="col">Ne yapar</th></tr></thead><tbody><tr><td><span class="keys"><kbd>Shift</kbd>+<kbd>R</kbd></span></td><td>Çakışma kipini değiştirir</td></tr><tr><td><span class="keys"><kbd>Shift</kbd>+<kbd>Space</kbd></span></td><td>Köşe biçimi: 45°, 45° yaylı, 90°, 90° yaylı, serbest açı</td></tr><tr><td><span class="keys"><kbd>Space</kbd></span></td><td>Köşenin yönü</td></tr><tr><td><span class="keys"><kbd>*</kbd></span></td><td>Via koyar ve sonraki katmana geçer</td></tr><tr><td><span class="keys"><kbd>2</kbd></span></td><td>Via koyar, katman değişmez</td></tr><tr><td><span class="keys"><kbd>3</kbd></span> ve <span class="keys"><kbd>4</kbd></span></td><td>Yol genişliği ve via boyutu: en küçük, tercih edilen, en büyük</td></tr><tr><td><span class="keys"><kbd>Shift</kbd>+<kbd>W</kbd></span> ve <span class="keys"><kbd>Shift</kbd>+<kbd>V</kbd></span></td><td>Genişliği ve via boyutunu listeden seçme</td></tr><tr><td><kbd>,</kbd> ve <span class="keys"><kbd>.</kbd></span></td><td>Yayın yarıçapı</td></tr><tr><td><span class="keys"><kbd>Backspace</kbd></span></td><td>Son adımı geri alır</td></tr><tr><td><span class="keys"><kbd>Tab</kbd></span></td><td>Duraklatır, ayarları açar</td></tr><tr><td><span class="keys"><kbd>Esc</kbd></span></td><td>Bitirir</td></tr></tbody></table></div>
+<p><span class="keys"><kbd>Shift</kbd>+<kbd>F1</kbd></span> o an geçerli bütün tuşları gösterir.</p>
+<h2 id="cakisma-kipleri"><a class="mark" href="#cakisma-kipleri">Çakışma kipleri</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Kip</th><th scope="col">Önünde bir engel varsa</th></tr></thead><tbody><tr><td>Walkaround</td><td>Engelin çevresinden dolaşır</td></tr><tr><td>Push, AutoShove</td><td>Öteki yolları kenara iter</td></tr><tr><td>HugNPush</td><td>Önce engele yaslanır, yer kalmazsa iter</td></tr><tr><td>Stop At First Obstacle</td><td>Engelde durur</td></tr><tr><td>Ignore</td><td>Üstünden geçer; ihlal işaretlenir</td></tr></tbody></table></div>
+<p>Genişlik ve boşluk değerleri <a href="/belgeler/kurallar.html">tasarım kurallarından</a> gelir. Yol kuralın dışına çıkarsa hemen yeşil görünür.</p>
+<h2 id="birden-cok-yol"><a class="mark" href="#birden-cok-yol">Birden çok yol</a></h2>
+<ul><li><strong>Bir demet:</strong> pedleri seçip <span class="menu">Route › Interactive Multi-Routing</span>. Yollar yan yana ilerler; <kbd>,</kbd> ve <span class="keys"><kbd>.</kbd></span> aralarını değiştirir.</li><li><strong>Diferansiyel çift:</strong> <span class="keys"><kbd>P</kbd> <kbd>I</kbd></span>. İki yol birlikte gider; <a href="/belgeler/yuksek-hiz.html">yüksek hız</a> sayfasına bakın.</li></ul>
+<h2 id="yolu-duzeltme"><a class="mark" href="#yolu-duzeltme">Yolu düzeltme</a></h2>
+<ul><li>Bir parçayı sürükleyin; bağlı kalarak kayar, komşuları gerekirse iter.</li><li>Aynı bağlantıyı yeniden çizin; eski yol kendiliğinden silinir.</li><li><span class="menu">Route › Gloss Selected</span> gereksiz köşeleri temizler. <span class="menu">Route › Retrace Selected</span> seçili yolu kuralın bugünkü genişliğine getirir.</li><li><span class="keys"><kbd>U</kbd> <kbd>U</kbd> <kbd>N</kbd></span> bir netin, <span class="keys"><kbd>U</kbd> <kbd>U</kbd> <kbd>A</kbd></span> bütün kartın yollarını siler.</li></ul>
+<h2 id="otomatik-yonlendirme"><a class="mark" href="#otomatik-yonlendirme">Otomatik yönlendirme</a></h2>
+<p><strong>ActiveRoute</strong> seçtiğiniz bağlantıları çeker; nereden geçeceğini isterseniz bir çizgiyle gösterirsiniz. Bağlantıları seçin, <strong>PCB ActiveRoute</strong> panelinde katmanları işaretleyin, <strong>ActiveRoute</strong> düğmesine basın.</p>
+<p><span class="menu">Route › Auto Route › All</span> bütün kartı yönlendirir. Önce güç hatlarını ve hızlı sinyalleri elle çekip kilitlemek daha iyi sonuç verir. <span class="menu">Route › Fanout › Component</span> BGA gibi parçaların pedlerinden via çıkarır.</p>
+<div class="note"><b>Bir öneri</b><p>Önce parçaların yerini iyileştirin. Bağlantı çizgileri birbirini az kesiyorsa yol çizmek de kolaylaşır.</p></div>
+<h2 id="neleri-cekmediniz"><a class="mark" href="#neleri-cekmediniz">Neleri çekmediniz?</a></h2>
+<p><strong>PCB</strong> panelinin <strong>Nets</strong> görünümündeki <strong>Unrouted</strong> sütunu her nette çekilmemiş kalan uzunluğu gösterir. Hepsi sıfırsa bütün yollar çekilmiştir. Tasarım kuralı denetimi eksik kalanları <strong>Un-Routed Net</strong> başlığında listeler.</p>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/pcb.html"><span>Önceki</span>PCB: kart, yerleşim, bakır</a><a class="next" href="/belgeler/kurallar.html"><span>Sonraki</span>Tasarım kuralları ve denetim</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#bir-yol-cekin">Bir yol çekin</a></li><li><a href="#yol-cizerken-tuslar">Yol çizerken tuşlar</a></li><li><a href="#cakisma-kipleri">Çakışma kipleri</a></li><li><a href="#birden-cok-yol">Birden çok yol</a></li><li><a href="#yolu-duzeltme">Yolu düzeltme</a></li><li><a href="#otomatik-yonlendirme">Otomatik yönlendirme</a></li><li><a href="#neleri-cekmediniz">Neleri çekmediniz?</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

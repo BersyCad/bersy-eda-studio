@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Arayüz – Bersy EDA Studio</title>
+<meta name="description" content="Paneller, araç çubuğu, katmanlar ve fare. Bir kez bakın; şematik ve kart aynı düzeni kullanır.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/arayuz.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/arayuz.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/interface.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Arayüz – Bersy EDA Studio">
+<meta property="og:description" content="Paneller, araç çubuğu, katmanlar ve fare. Bir kez bakın; şematik ve kart aynı düzeni kullanır.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/arayuz.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/interface.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html" aria-current="page">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Başlangıç</p><h1>Arayüz</h1><p class="lead">Paneller, araç çubuğu, katmanlar ve fare. Bir kez bakın; şematik ve kart aynı düzeni kullanır.</p>
+<figure><a class="zoom" href="/img/pcb.png"><img src="/img/pcb.png" width="1600" height="812" alt="PCB düzenleyicisi: solda Projects, ortada kart, sağda Properties, altta katman sekmeleri" loading="lazy"></a><figcaption>PCB düzenleyicisi: solda Projects, ortada kart, sağda Properties, altta katman sekmeleri</figcaption></figure>
+<h2 id="paneller"><a class="mark" href="#paneller">Paneller</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Panel</th><th scope="col">Ne işe yarar</th></tr></thead><tbody><tr><td>Projects</td><td>Açık projeler ve belgeleri. Bir belgeye çift tıklayınca açılır.</td></tr><tr><td>Properties</td><td>Seçili nesnenin bütün ayarları. Hiçbir şey seçili değilse belgenin ayarları.</td></tr><tr><td>Components</td><td>Kütüphanelerdeki parçalar. Arayın, sürükleyip bırakın.</td></tr><tr><td>Navigator</td><td>Sayfalar, parçalar ve netler arasında gezinme.</td></tr><tr><td>PCB</td><td>Karttaki netler, sınıflar, polygonlar, delikler ve kurallar; seçtiğinizi kartta gösterir.</td></tr><tr><td>Messages</td><td>Denetimlerin sonuçları. Çift tıklayınca yerine gider.</td></tr><tr><td>View Configuration</td><td>Katmanların görünürlüğü ve renkleri. PCB'de <span class="keys"><kbd>L</kbd></span> ile açılır.</td></tr></tbody></table></div>
+<p>Kapalı bir paneli sağ alttaki <strong>Panels</strong> düğmesinden ya da <span class="menu">View › Panels</span> menüsünden açarsınız. Panelleri başlıklarından tutup kenarlara ya da birbirinin üstüne yerleştirebilirsiniz. <span class="keys"><kbd>F4</kbd></span> yüzen panelleri gizler ve geri getirir.</p>
+<h2 id="active-bar"><a class="mark" href="#active-bar">Active Bar</a></h2>
+<p>Çizim alanının üstünde duran küçük araç çubuğudur. Köşesinde ok olan düğmelerin altında benzer araçlar vardır: sağ tıklayın ya da basılı tutun. Huni düğmesi <strong>seçim filtresidir</strong>; örneğin yalnız yolların seçilmesini sağlar.</p>
+<h2 id="fare"><a class="mark" href="#fare">Fare</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Hareket</th><th scope="col">Ne yapar</th></tr></thead><tbody><tr><td><span class="keys"><kbd>Ctrl</kbd></span> + tekerlek</td><td>İmlecin olduğu yere yakınlaşır, uzaklaşır</td></tr><tr><td>Sağ tuşla sürükleme</td><td>Kaydırır</td></tr><tr><td>Tekerlek</td><td>Yukarı, aşağı; <span class="keys"><kbd>Shift</kbd></span> ile sağa, sola</td></tr><tr><td>Boş yerden sürükleme</td><td>Alan içinde seçer</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd></span> + tıklama (PCB)</td><td>O neti vurgular</td></tr></tbody></table></div>
+<p>Tekerleğin ne yapacağını <span class="menu">Preferences › System › Mouse Wheel Configuration</span> sayfasından değiştirebilirsiniz.</p>
+<h2 id="katmanlar"><a class="mark" href="#katmanlar">Katmanlar</a></h2>
+<p>PCB'nin altındaki sekmeler katmanlardır. Renkli sekme geçerli katmandır; çizdiğiniz her şey oraya gider. <kbd>+</kbd> ve <span class="keys"><kbd>-</kbd></span> sekmeler arasında gezer, <span class="keys"><kbd>Shift</kbd>+<kbd>S</kbd></span> yalnız geçerli katmanı gösterir.</p>
+<h2 id="bir-komutu-bulma"><a class="mark" href="#bir-komutu-bulma">Bir komutu bulma</a></h2>
+<p><span class="keys"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd></span> komut paletini açar. Komutun adından birkaç harf yazın; kısayolunu da orada görürsünüz. Bir komut çalışırken <span class="keys"><kbd>Shift</kbd>+<kbd>F1</kbd></span> o an geçerli tuşları listeler, <span class="keys"><kbd>F1</kbd></span> yardımını açar.</p>
+<h2 id="tab-komutun-ortasinda-ayar"><a class="mark" href="#tab-komutun-ortasinda-ayar">Tab: komutun ortasında ayar</a></h2>
+<p>Bir nesneyi yerleştirirken ya da yol çizerken <span class="keys"><kbd>Tab</kbd></span> işi duraklatır ve ayarlarını <strong>Properties</strong> panelinde açar. Değiştirin, sonra <span class="keys"><kbd>Esc</kbd></span> ya da yeniden <span class="keys"><kbd>Tab</kbd></span> ile kaldığınız yerden sürdürün.</p>
+<h2 id="acik-ve-koyu-gorunum"><a class="mark" href="#acik-ve-koyu-gorunum">Açık ve koyu görünüm</a></h2>
+<figure><a class="zoom" href="/img/light-theme.png"><img src="/img/light-theme.png" width="1600" height="812" alt="Aynı kart açık görünümde" loading="lazy"></a><figcaption>Aynı kart açık görünümde</figcaption></figure>
+<p><span class="menu">View › Theme › Dark Gray</span> ve <span class="menu">View › Theme › Light Gray</span> pencerenin rengini değiştirir. Şematik sayfasının rengi ayrıdır: <span class="menu">View › Schematic Colors › Classic Sheet</span> açık, <span class="menu">View › Schematic Colors › Dark Sheet</span> koyu bir sayfa verir.</p>
+<h2 id="ayarlar"><a class="mark" href="#ayarlar">Ayarlar</a></h2>
+<p><span class="keys"><kbd>T</kbd> <kbd>P</kbd></span> <strong>Preferences</strong> penceresini açar. Ayarlar System, Data Management, Schematic, PCB Editor ve Draftsman başlıkları altındadır. Pencerenin altındaki <strong>Save</strong> ayarları bir dosyaya yazar, <strong>Load</strong> başka bir bilgisayarda geri okur.</p>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/ilk-proje.html"><span>Önceki</span>İlk proje</a><a class="next" href="/belgeler/sematik.html"><span>Sonraki</span>Şematik</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#paneller">Paneller</a></li><li><a href="#active-bar">Active Bar</a></li><li><a href="#fare">Fare</a></li><li><a href="#katmanlar">Katmanlar</a></li><li><a href="#bir-komutu-bulma">Bir komutu bulma</a></li><li><a href="#tab-komutun-ortasinda-ayar">Tab: komutun ortasında ayar</a></li><li><a href="#acik-ve-koyu-gorunum">Açık ve koyu görünüm</a></li><li><a href="#ayarlar">Ayarlar</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Bersy EDA Studio – Schematic and PCB design program</title>
+<meta name="description" content="Schematic, PCB, 3D, power and signal analysis and manufacturing outputs for Windows. Download it and read the documentation.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Bersy EDA Studio – Schematic and PCB design program">
+<meta property="og:description" content="Schematic, PCB, 3D, power and signal analysis and manufacturing outputs for Windows. Download it and read the documentation.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero"><div class="in">
+  <div class="words">
+    <p class="tag">Schematic and PCB design for Windows</p>
+    <h1>From schematic to manufacturing files in one program</h1>
+    <p>Draw the circuit, place the board, route it. Calculate how power and signals behave, then get the files for your manufacturer with one button.</p>
+    <p class="go"><a class="button" data-get href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download for Windows</a>
+    <a class="more" href="/en/docs/first-project.html">Make your first project step by step</a></p>
+    <p class="facts" data-facts>Windows 10 and 11, 64-bit</p>
+  </div>
+  <a class="zoom peek" href="/img/hero.png"><img src="/img/hero.png" width="1116" height="712" alt="A routed board in Bersy EDA Studio"></a>
+</div></section>
+
+<section class="light"><div class="in">
+  <h2>The path of a board</h2>
+  <p class="lead">Four stops, one project. What you change in the schematic is carried to the board, and the other way round.</p>
+  <div class="route" data-tabs>
+    <div class="stops" role="tablist" aria-label="The path of a board">
+      <button type="button" role="tab" id="t1" aria-controls="s1" aria-selected="true">Schematic</button>
+      <button type="button" role="tab" id="t2" aria-controls="s2" aria-selected="false">Board</button>
+      <button type="button" role="tab" id="t3" aria-controls="s3" aria-selected="false">Analysis</button>
+      <button type="button" role="tab" id="t4" aria-controls="s4" aria-selected="false">Manufacturing</button>
+    </div>
+    <div class="stop" id="s1" role="tabpanel" aria-labelledby="t1">
+      <div><h3>Draw the circuit</h3><p>Take parts from the Components panel, draw the wires, name the nets. Validate PCB Project lists open ends, outputs driving each other and missing power; click a line and it shows you the place.</p><p><a class="more" href="/en/docs/schematic.html">About schematics</a></p></div>
+      <figure><a class="zoom" href="/img/home-schematic.png"><img src="/img/home-schematic.png" width="1300" height="610" alt="A small supply that turns 5 V into 3.3 V" loading="lazy"></a><figcaption>A small supply that turns 5 V into 3.3 V</figcaption></figure>
+    </div>
+    <div class="stop" id="s2" role="tabpanel" aria-labelledby="t2">
+      <div><h3>Lay out the board</h3><p>Update PCB Document carries the parts and nets to the board. While you route, the tracks around are pushed or walked around, and a broken rule is marked at once where it happens.</p><p><a class="more" href="/en/docs/pcb.html">About boards</a></p></div>
+      <figure><a class="zoom" href="/img/home-board.png"><img src="/img/home-board.png" width="800" height="470" alt="The lines between a controller and its memory; the meander matches the length" loading="lazy"></a><figcaption>The lines between a controller and its memory; the meander matches the length</figcaption></figure>
+    </div>
+    <div class="stop" id="s3" role="tabpanel" aria-labelledby="t3">
+      <div><h3>Calculate how it behaves</h3><p>How much voltage is lost in the copper, where does the current crowd, what is the impedance of the tracks? The program works it out with solvers of its own and shows it in colour on the board.</p><p><a class="more" href="/en/docs/power-analysis.html">Power analysis</a></p></div>
+      <figure><a class="zoom" href="/img/home-power.png"><img src="/img/home-power.png" width="920" height="640" alt="The voltage along the 5 V line: red at the input, blue at the farthest load" loading="lazy"></a><figcaption>The voltage along the 5 V line: red at the input, blue at the farthest load</figcaption></figure>
+    </div>
+    <div class="stop" id="s4" role="tabpanel" aria-labelledby="t4">
+      <div><h3>Get the files</h3><p>Gerber, drill, ODB++, IPC-2581, assembly drawings and the bill of materials live in one Output Job document. Generate content makes them all, and the settings stay for the next board.</p><p><a class="more" href="/en/docs/manufacturing.html">About manufacturing</a></p></div>
+      <figure><a class="zoom" href="/img/output-job.png"><img src="/img/output-job.png" width="1214" height="626" alt="Outputs and where they go, in one document" loading="lazy"></a><figcaption>Outputs and where they go, in one document</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="light rows" id="features"><div class="in">
+  <div class="row"><div><h2>Make the part that is missing</h2>
+    <p>Type the dimensions from the data sheet into the IPC wizard and the footprint is ready. Add a STEP model and see it in 3D. You can also take parts from LCSC, SnapEDA and Ultra Librarian, and open KiCad libraries.</p>
+    <p><a class="more" href="/en/docs/libraries.html">Libraries</a></p></div>
+    <figure><a class="zoom" href="/img/home-footprint.png"><img src="/img/home-footprint.png" width="804" height="600" alt="An SOIC-8 with its 3D body in the library" loading="lazy"></a><figcaption>An SOIC-8 with its 3D body in the library</figcaption></figure></div>
+  <div class="row"><div><h2>Fold a flexible board on screen</h2>
+    <p>You define the rigid and flexible regions and the bending lines; the 3D view folds the board and you see whether parts touch. You can save the movement as a 4K video.</p>
+    <p><a class="more" href="/en/docs/3d-rigid-flex.html">3D and rigid-flex</a></p></div>
+    <figure><a class="zoom" href="/img/rigid-flex.jpg"><img src="/img/rigid-flex.jpg" width="915" height="600" alt="A folded rigid-flex board" loading="lazy"></a><figcaption>A folded rigid-flex board</figcaption></figure></div>
+  <div class="row"><div><h2>Check fast signals before you order</h2>
+    <p>SI Analyzer calculates the impedance, delay and loss of every net and compares them with your limits. Where a limit is missed, the track is red on the board.</p>
+    <p><a class="more" href="/en/docs/signal-integrity.html">Signal integrity</a></p></div>
+    <figure><a class="zoom" href="/img/si-results.png"><img src="/img/si-results.png" width="915" height="690" alt="Lines A6 and A7 have 62 Ω where 50 Ω is wanted" loading="lazy"></a><figcaption>Lines A6 and A7 have 62 Ω where 50 Ω is wanted</figcaption></figure></div>
+</div></section>
+
+<section class="dark"><div class="in">
+  <h2>What is in the program</h2>
+  <div class="spec">
+    <div><h3><a href="/en/docs/schematic.html">Schematic</a></h3><ul><li>Projects of many sheets and levels</li><li>Buses, harnesses and directives</li><li>Automatic numbering</li><li>Electrical checks</li><li>Variants</li></ul></div>
+    <div><h3><a href="/en/docs/pcb.html">PCB</a></h3><ul><li>Routing that pushes and walks around</li><li>ActiveRoute and autorouter</li><li>Polygons, power planes, via stitching</li><li>Design rules with queries</li><li>Panelization, barcodes and logos</li></ul></div>
+    <div><h3><a href="/en/docs/high-speed.html">High speed</a></h3><ul><li>Differential pairs</li><li>Field solver for impedance</li><li>Length tuning and xSignals</li><li>Blind, buried and back-drilled vias</li></ul></div>
+    <div><h3><a href="/en/docs/3d-rigid-flex.html">3D and special boards</a></h3><ul><li>3D view, also of the inside</li><li>Rigid-flex and coverlay</li><li>Wire bonding, embedded parts</li><li>Printed electronics and 3D-MID</li></ul></div>
+    <div><h3><a href="/en/docs/power-analysis.html">Analysis</a></h3><ul><li>Voltage drop and current density</li><li>Impedance, delay and loss</li><li>Reflections and crosstalk</li><li>IBIS models</li></ul></div>
+    <div><h3><a href="/en/docs/manufacturing.html">Manufacturing</a></h3><ul><li>Gerber, X2, NC Drill, ODB++, IPC-2581</li><li>Fabrication and assembly drawings</li><li>Bill of materials: Excel, PDF, CSV</li><li>STEP, 3D PDF, VRML, DXF</li></ul></div>
+  </div>
+</div></section>
+
+<section class="light" id="installation"><div class="in split">
+  <div><h2>Installation</h2>
+    <ol class="big"><li>Open the <b>BersyEDAStudio-Setup.exe</b> you downloaded.</li>
+    <li>If Windows warns you, choose <b>More info</b>, then <b>Run anyway</b>. The file is not signed with a publisher certificate yet.</li>
+    <li>Choose the folder and press <b>Install</b>. No administrator rights are needed.</li></ol>
+    <p><a class="more" href="/en/docs/installation.html">Updating, removing and checking the file</a></p></div>
+  <div><h2>Requirements</h2>
+    <dl><dt>Windows</dt><dd>10 (1903 or later) or 11, 64-bit</dd><dt>Memory</dt><dd>8 GB, 16 GB for large boards</dd><dt>Disk</dt><dd>1 GB</dd><dt>Screen</dt><dd>1366 × 768; 1920 × 1080 is comfortable</dd></dl>
+    <div data-sum hidden><h3>SHA-256 of the file</h3><code></code></div></div>
+</div></section>
+
+<section class="pale" data-news hidden><div class="in">
+  <h2>What's new <span data-version></span></h2>
+  <ul class="news"></ul>
+  <p><a class="more" href="/en/docs/release-notes.html">Notes of all versions</a></p>
+</div></section>
+
+<section class="light"><div class="in narrow">
+  <h2>Common questions</h2>
+  <details><summary>Do I need an account?</summary><p>No. Signing in is optional; every tool works without it.</p></details>
+  <details><summary>Does it work without the internet?</summary><p>Yes. The program uses the internet only to sign in, to look for a new version, to search for parts and to publish files. You can switch off each of them in Preferences › System › Network Activity.</p></details>
+  <details><summary>Does it open files of other programs?</summary><p>It takes KiCad symbols and footprints, EAGLE symbols, EasyEDA parts, DXF drawings, STEP and IGES models and IBIS files. Project, schematic and board files of Altium, KiCad and EAGLE are not opened. <a href="/en/docs/file-types.html">File types</a></p></details>
+  <details><summary>Will my old projects open after an update?</summary><p>Yes. Not the other way round: a project saved by a new version does not open in an older one. If you work in a team, update together.</p></details>
+  <details><summary>Can I send the files straight to the manufacturer?</summary><p>Check them first; that holds for every program. ODB++, IPC-2581 and 3D PDF came with 0.4.0 and have not been tried in a manufacturer's program yet. Ask your manufacturer to confirm them with your first order. <a href="/en/docs/manufacturing-files.html">What each file is for</a></p></details>
+</div></section>
+</main>
+
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

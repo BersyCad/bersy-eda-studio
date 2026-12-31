@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Sorun giderme – Bersy EDA Studio</title>
+<meta name="description" content="En sık takılınan yerler ve çözümleri. Burada yoksa bize yazın.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/sorun-giderme.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/sorun-giderme.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/troubleshooting.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Sorun giderme – Bersy EDA Studio">
+<meta property="og:description" content="En sık takılınan yerler ve çözümleri. Burada yoksa bize yazın.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/sorun-giderme.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/troubleshooting.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html" aria-current="page">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Başvuru</p><h1>Sorun giderme</h1><p class="lead">En sık takılınan yerler ve çözümleri. Burada yoksa bize yazın.</p>
+<h2 id="kurulum-ve-guncelleme"><a class="mark" href="#kurulum-ve-guncelleme">Kurulum ve güncelleme</a></h2>
+<h3 id="windows-bilgisayarinizi-korudu-diyor"><a class="mark" href="#windows-bilgisayarinizi-korudu-diyor">Windows "bilgisayarınızı korudu" diyor</a></h3>
+<p><strong>Ek bilgi</strong>, sonra <strong>Yine de çalıştır</strong>. Nedeni ve dosyayı doğrulama yolu <a href="/belgeler/kurulum.html">kurulum</a> sayfasındadır.</p>
+<h3 id="guncelleme-karti-download-yaziyor"><a class="mark" href="#guncelleme-karti-download-yaziyor">Güncelleme kartı "Download" yazıyor</a></h3>
+<p>Program kendini değiştiremeyeceği bir klasörde duruyor, örneğin <code>C:\Program Files</code>. Kurulum dosyasını indirip kurun; bundan sonra kendisi güncellenir.</p>
+<h3 id="guncelleme-bulunamiyor"><a class="mark" href="#guncelleme-bulunamiyor">Güncelleme bulunamıyor</a></h3>
+<p><span class="menu">Help › Extensions and Updates</span> sayfasında <strong>Updates</strong> bölümünü açın. Yine olmuyorsa <span class="menu">Preferences › System › Network Activity</span> sayfasında güncellemenin açık olduğuna bakın. Şirket ağındaki vekil sunucular (proxy) desteklenmez; o durumda kurulum dosyasını elle indirin.</p>
+<h2 id="paneller-ve-gorunum"><a class="mark" href="#paneller-ve-gorunum">Paneller ve görünüm</a></h2>
+<h3 id="bir-panel-kayboldu"><a class="mark" href="#bir-panel-kayboldu">Bir panel kayboldu</a></h3>
+<p><span class="menu">View › Panels</span> menüsünden açın. Bütün yüzen paneller birden kaybolduysa <span class="keys"><kbd>F4</kbd></span> tuşuna basın.</p>
+<h3 id="yollar-silik-tek-bir-net-parlak"><a class="mark" href="#yollar-silik-tek-bir-net-parlak">Yollar silik, tek bir net parlak</a></h3>
+<p>Bir net vurgulanmış ya da süzülmüş. <span class="keys"><kbd>Shift</kbd>+<kbd>C</kbd></span> ya da katman çubuğundaki <strong>Clear</strong> hepsini geri getirir.</p>
+<h3 id="nesneyi-istedigim-yere-koyamiyorum"><a class="mark" href="#nesneyi-istedigim-yere-koyamiyorum">Nesneyi istediğim yere koyamıyorum</a></h3>
+<p>Izgara kaba kalmış. <span class="keys"><kbd>G</kbd></span> ile küçültün. Birim yanlışsa <span class="keys"><kbd>Q</kbd></span>.</p>
+<h2 id="sematikten-karta"><a class="mark" href="#sematikten-karta">Şematikten karta</a></h2>
+<h3 id="footprint-not-found"><a class="mark" href="#footprint-not-found">"Footprint Not Found"</a></h3>
+<p>Parçanın footprint'i yok ya da kütüphanesi ekli değil. Şematikte parçayı seçip <strong>Properties</strong> panelinden bir footprint verin, sonra yeniden <span class="keys"><kbd>D</kbd> <kbd>U</kbd></span>.</p>
+<h3 id="parcalar-kartin-disinda-duruyor"><a class="mark" href="#parcalar-kartin-disinda-duruyor">Parçalar kartın dışında duruyor</a></h3>
+<p>Doğrusu bu. Yeni gelen parçalar kartın sağına dizilir; oradan yerlerine sürüklersiniz.</p>
+<h3 id="bagli-olmasi-gereken-iki-uc-bagli-gorunmuyor"><a class="mark" href="#bagli-olmasi-gereken-iki-uc-bagli-gorunmuyor">Bağlı olması gereken iki uç bağlı görünmüyor</a></h3>
+<p>Tel ucu pinin ucuna tam oturmamış olabilir; teli silip pinden başlayarak çizin. Net label'ların adları harfi harfine aynı olmalı.</p>
+<h3 id="pin-yanlis-nete-bagli"><a class="mark" href="#pin-yanlis-nete-bagli">Pin yanlış nete bağlı</a></h3>
+<p>Sembolün pin numaralarını footprint'in ped numaralarıyla karşılaştırın. Pin numaraları parçanın <strong>Properties</strong> panelindeki <strong>Pins</strong> sekmesindedir.</p>
+<h2 id="kart"><a class="mark" href="#kart">Kart</a></h2>
+<h3 id="kartin-her-yeri-yesil"><a class="mark" href="#kartin-her-yeri-yesil">Kartın her yeri yeşil</a></h3>
+<p>Yeşil, kural ihlalidir. Yeni bir kartta çoğunlukla <strong>Clearance</strong> değeri parçanın ped aralığından büyüktür. İhlale sağ tıklayıp <strong>Violations</strong> deyin; hangi kuralın istediğini orada görürsünüz. Kuralı üreticinizin gerçekten yapabildiği değere getirin.</p>
+<h3 id="room-definition-ihlali"><a class="mark" href="#room-definition-ihlali">"Room Definition" ihlali</a></h3>
+<p>Parça, sayfasının kırmızı alanının (room) dışına taşınmış. Room'u parçaların üstüne sürükleyip boyutunu ayarlayın ya da gerek yoksa boş bir yerine tıklayıp <span class="keys"><kbd>Delete</kbd></span> ile silin; parçalar kalır.</p>
+<h3 id="yol-belli-bir-yerden-gecmiyor"><a class="mark" href="#yol-belli-bir-yerden-gecmiyor">Yol belli bir yerden geçmiyor</a></h3>
+<p>Kural gereği yer yok. <span class="keys"><kbd>Shift</kbd>+<kbd>R</kbd></span> ile <strong>Push</strong> kipini deneyin, <span class="keys"><kbd>3</kbd></span> ile daha ince bir genişlik seçin ya da parçaları biraz ayırın.</p>
+<h3 id="polygon-dolmuyor"><a class="mark" href="#polygon-dolmuyor">Polygon dolmuyor</a></h3>
+<p>Neti seçilmemiş olabilir; <strong>Properties</strong> panelinde bakın. Nete bağlı bir ped ya da via içinde değilse bakır "ölü" sayılıp kaldırılır. Değişiklikten sonra <span class="keys"><kbd>T</kbd> <kbd>G</kbd> <kbd>A</kbd></span> ile yeniden dökün.</p>
+<h3 id="3d-de-parca-gorunmuyor"><a class="mark" href="#3d-de-parca-gorunmuyor">3D'de parça görünmüyor</a></h3>
+<p>Footprint'inde 3D gövde yok. <a href="/belgeler/kutuphaneler.html">Kütüphaneler</a> sayfasındaki gibi bir STEP modeli ekleyin, sonra <span class="menu">Tools › Update From PCB Libraries</span> ile karta alın.</p>
+<h2 id="cikti"><a class="mark" href="#cikti">Çıktı</a></h2>
+<h3 id="urettigim-dosyalar-nerede"><a class="mark" href="#urettigim-dosyalar-nerede">Ürettiğim dosyalar nerede?</a></h3>
+<p>Projenin yanında, adı "Project Outputs for" ile başlayan klasörde. <strong>Projects</strong> panelinde <strong>Generated</strong> altındadır; <span class="menu">Project › Explore</span> klasörü açar.</p>
+<h3 id="uretici-dosyalari-kabul-etmiyor"><a class="mark" href="#uretici-dosyalari-kabul-etmiyor">Üretici dosyaları kabul etmiyor</a></h3>
+<p>Gerber ve delik dosyalarının ikisi de Zip'te mi, kart kenarı var mı, bakın. <a href="/belgeler/uretim-dosyalari.html">Üretim dosyaları</a> sayfasındaki listeyi izleyin. ODB++ ya da IPC-2581 gönderdiyseniz yerine Gerber gönderin.</p>
+<h3 id="proje-eski-surumde-acilmiyor"><a class="mark" href="#proje-eski-surumde-acilmiyor">Proje eski sürümde açılmıyor</a></h3>
+<p>Yeni sürümle kaydedilmiş. Öbür bilgisayarı da güncelleyin.</p>
+<h2 id="bize-yazin"><a class="mark" href="#bize-yazin">Bize yazın</a></h2>
+<p>Sorunuzu <a href="https://bersyelectronics.com/contact/" rel="noopener">iletişim sayfamızdan</a> gönderebilirsiniz. Şunları yazarsanız daha çabuk çözeriz: program sürümü (<span class="menu">Help › About Bersy EDA Studio</span>), ne yaptığınız, ne beklediğiniz ve ne olduğu. Bir ekran resmi çok işe yarar.</p>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/surum-notlari.html"><span>Önceki</span>Yenilikler</a><span></span></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#kurulum-ve-guncelleme">Kurulum ve güncelleme</a></li><li><a href="#paneller-ve-gorunum">Paneller ve görünüm</a></li><li><a href="#sematikten-karta">Şematikten karta</a></li><li><a href="#kart">Kart</a></li><li><a href="#cikti">Çıktı</a></li><li><a href="#bize-yazin">Bize yazın</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

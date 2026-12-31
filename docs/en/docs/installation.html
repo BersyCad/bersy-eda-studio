@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Installation and updates – Bersy EDA Studio</title>
+<meta name="description" content="Download the setup file and open it. No administrator rights are needed, and the program finds later versions by itself.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/installation.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/kurulum.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/installation.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Installation and updates – Bersy EDA Studio">
+<meta property="og:description" content="Download the setup file and open it. No administrator rights are needed, and the program finds later versions by itself.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/installation.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/kurulum.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html" aria-current="page">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Getting started</p><h1>Installation and updates</h1><p class="lead">Download the setup file and open it. No administrator rights are needed, and the program finds later versions by itself.</p>
+<h2 id="requirements"><a class="mark" href="#requirements">Requirements</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col"></th><th scope="col"></th></tr></thead><tbody><tr><td>Windows</td><td>Windows 10 (1903 or later) or Windows 11, 64-bit</td></tr><tr><td>Memory</td><td>8 GB; 16 GB for large boards and 4K video</td></tr><tr><td>Disk</td><td>1 GB free</td></tr><tr><td>Screen</td><td>At least 1366 × 768</td></tr></tbody></table></div>
+<h2 id="installing"><a class="mark" href="#installing">Installing</a></h2>
+<ol><li>Download <strong>BersyEDAStudio-Setup.exe</strong> from the <a href="/en/">home page</a>. It is about 110 MB.</li><li>Open the file. If Windows shows a blue warning, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li><li>Choose the folder and the shortcuts and press <strong>Install</strong>. The program is ready within a minute.</li></ol>
+<div class="note"><b>Why Windows warns you</b><p>The setup file does not carry a publisher certificate yet. Windows calls such files "unrecognised" until enough people have downloaded them. You can check that the file comes from us with its SHA-256 value, as described below.</p></div>
+<p>The program is installed in <code>%LOCALAPPDATA%\Programs\Bersy EDA Studio</code>, for your Windows user only.</p>
+<h2 id="checking-the-file"><a class="mark" href="#checking-the-file">Checking the file</a></h2>
+<p>In PowerShell, in the folder of the download, type:</p>
+<p><code>Get-FileHash .\BersyEDAStudio-Setup.exe</code></p>
+<p>The value has to be the same as the <strong>SHA-256</strong> value on the home page. If it is not, do not open the file; download it again.</p>
+<h2 id="updating"><a class="mark" href="#updating">Updating</a></h2>
+<figure><a class="zoom" href="/img/update-notice.png"><img src="/img/update-notice.png" width="388" height="214" alt="The card that appears at the start when there is a new version" loading="lazy"></a><figcaption>The card that appears at the start when there is a new version</figcaption></figure>
+<p>The program looks for a new version when it starts. If there is one, a card appears at the bottom right and a button at the right end of the menu bar.</p>
+<ul><li><strong>Update Now</strong> downloads the package, checks its signature and contents, renews the program and opens it again. It asks first if you have unsaved work.</li><li><strong>Release Notes</strong> shows what has changed.</li><li><strong>Later</strong> closes the card; the button in the menu bar stays.</li><li><strong>Skip this version</strong> does not offer that version again.</li></ul>
+<p>To look for yourself: <span class="menu">Help › Extensions and Updates</span>, then <strong>Updates</strong>.</p>
+<div class="note"><b>If you work in a team</b><p>A project saved by a new version does not open in an older one. Everyone who works on the same project should update together.</p></div>
+<h2 id="going-back-to-an-older-version"><a class="mark" href="#going-back-to-an-older-version">Going back to an older version</a></h2>
+<p>Until the new version has started properly once, the old files stay in the folder <code>update-backup</code> inside the program folder. If the new version does not start at all, copy the contents of that folder into the program folder. All older versions stay on the <a href="https://github.com/BersyCad/bersy-eda-studio/releases" rel="noopener">GitHub page</a>.</p>
+<h2 id="using-it-without-installing"><a class="mark" href="#using-it-without-installing">Using it without installing</a></h2>
+<p>You can unpack the <strong>zip</strong> file from the same page into an empty folder and start <code>BersyEDAStudio.exe</code>. Do not choose a folder under <code>C:\Program Files</code>; the program cannot update itself there.</p>
+<h2 id="signing-in"><a class="mark" href="#signing-in">Signing in</a></h2>
+<p>Signing in is optional. Every tool works without it. If you do sign in, you type your password in the browser, at bersyelectronics.com; the program never sees it.</p>
+<h2 id="what-the-program-uses-the-internet-for"><a class="mark" href="#what-the-program-uses-the-internet-for">What the program uses the internet for</a></h2>
+<p>Only for signing in, looking for a new version, searching for parts, publishing files and opening web links. Your projects, file names and computer name are not sent. You can switch off each of them in <span class="menu">Preferences › System › Network Activity</span>.</p>
+<figure><a class="zoom" href="/img/network.png"><img src="/img/network.png" width="920" height="560" alt="The network activity settings" loading="lazy"></a><figcaption>The network activity settings</figcaption></figure>
+<h2 id="removing"><a class="mark" href="#removing">Removing</a></h2>
+<p>In Windows open <strong>Settings › Apps</strong>, find Bersy EDA Studio and remove it. Your projects and your own libraries stay where they are.</p>
+<nav class="steps" aria-label="Previous and next topic"><span></span><a class="next" href="/en/docs/first-project.html"><span>Next</span>Your first project</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#requirements">Requirements</a></li><li><a href="#installing">Installing</a></li><li><a href="#checking-the-file">Checking the file</a></li><li><a href="#updating">Updating</a></li><li><a href="#going-back-to-an-older-version">Going back to an older version</a></li><li><a href="#using-it-without-installing">Using it without installing</a></li><li><a href="#signing-in">Signing in</a></li><li><a href="#what-the-program-uses-the-internet-for">What the program uses the internet for</a></li><li><a href="#removing">Removing</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

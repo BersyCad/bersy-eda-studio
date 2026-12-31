@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Fabrication and assembly drawings – Bersy EDA Studio</title>
+<meta name="description" content="You make the dimensioned drawing, the assembly plan and the notes from the board itself. When the board changes, one command renews the drawing.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/drawings.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/cizimler.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/drawings.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Fabrication and assembly drawings – Bersy EDA Studio">
+<meta property="og:description" content="You make the dimensioned drawing, the assembly plan and the notes from the board itself. When the board changes, one command renews the drawing.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/drawings.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/cizimler.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html" aria-current="page">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Manufacturing</p><h1>Fabrication and assembly drawings</h1><p class="lead">You make the dimensioned drawing, the assembly plan and the notes from the board itself. When the board changes, one command renews the drawing.</p>
+<figure><a class="zoom" href="/img/drawing.png"><img src="/img/drawing.png" width="1600" height="697" alt="An assembly drawing: view, bill of materials and title block" loading="lazy"></a><figcaption>An assembly drawing: view, bill of materials and title block</figcaption></figure>
+<h2 id="a-new-drawing"><a class="mark" href="#a-new-drawing">A new drawing</a></h2>
+<ol><li>Save the board, then choose <span class="menu">File › New › Draftsman Document</span>.</li><li>Choose a template: <strong>Assembly Drawing</strong>, <strong>Fabrication Drawing</strong> or <strong>Complete Documentation</strong> with both. You can also start with an empty sheet.</li><li>Views, tables and title block come filled with the data of the board.</li></ol>
+<h2 id="adding-views"><a class="mark" href="#adding-views">Adding views</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Command</th><th scope="col">What it shows</th></tr></thead><tbody><tr><td><span class="menu">Place › Board Assembly View</span></td><td>Place and number of the parts</td></tr><tr><td><span class="menu">Place › Board Fabrication View</span></td><td>Copper and holes, one layer</td></tr><tr><td><span class="menu">Place › Additional Views › Board Section View</span></td><td>A section along a line you choose</td></tr><tr><td><span class="menu">Place › Additional Views › Board Detail View</span></td><td>An enlarged region</td></tr><tr><td><span class="menu">Place › Additional Views › Board Isometric View</span></td><td>A view at an angle</td></tr><tr><td><span class="menu">Place › Additional Views › Board Realistic View</span></td><td>A realistic picture of the board</td></tr></tbody></table></div>
+<p>Choose the command and click the sheet. You change the scale, the side and the variant it shows in the <strong>Properties</strong> panel.</p>
+<h2 id="dimensions-marks-notes"><a class="mark" href="#dimensions-marks-notes">Dimensions, marks, notes</a></h2>
+<ul><li><span class="menu">Place › Linear Dimension</span>: click an edge, the opposite edge and then the place for the dimension. Radius, diameter and angle are in the same menu.</li><li><span class="menu">Place › Annotations › Callout</span>: an arrow to a part or hole; its text can come from the data of the part.</li><li><span class="menu">Place › Annotations › Note</span>: numbered notes for manufacturing. A callout can refer to a note by its number.</li><li><span class="menu">Place › Annotations › Feature Control Frame</span>: geometric tolerances.</li></ul>
+<p>Dimensions are tied to the edges, holes and parts of the board and follow when the board changes.</p>
+<h2 id="tables"><a class="mark" href="#tables">Tables</a></h2>
+<p><span class="menu">Place › Bill Of Materials</span>, <span class="menu">Place › Drill Table</span>, <span class="menu">Place › Layer Stack Legend</span> and <span class="menu">Place › Transmission Line Table</span> fill themselves. <span class="menu">Place › Table</span> makes a table of your own.</p>
+<h2 id="when-the-board-has-changed"><a class="mark" href="#when-the-board-has-changed">When the board has changed</a></h2>
+<p>The drawing keeps a copy of the board. When the board changes, the status bar says "The PCB is newer"; <span class="menu">Tools › Import Changes From</span> renews the drawing.</p>
+<h2 id="output"><a class="mark" href="#output">Output</a></h2>
+<p><span class="menu">File › Export to PDF</span>, <span class="menu">File › Export to Dxf</span> or <span class="menu">File › Print</span>. You can also add the drawing to an <a href="/en/docs/manufacturing.html">Output Job</a>; then it comes out together with all manufacturing files.</p>
+<h2 id="a-template-of-your-own"><a class="mark" href="#a-template-of-your-own">A template of your own</a></h2>
+<p>Draw the title block of your company once and save it as a template with <span class="menu">File › Save As</span>. A template keeps the arrangement, not the board; it is in the list when you start a drawing in the next project.</p>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/signal-integrity.html"><span>Previous</span>Signal integrity</a><a class="next" href="/en/docs/manufacturing.html"><span>Next</span>Preparing for manufacture</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#a-new-drawing">A new drawing</a></li><li><a href="#adding-views">Adding views</a></li><li><a href="#dimensions-marks-notes">Dimensions, marks, notes</a></li><li><a href="#tables">Tables</a></li><li><a href="#when-the-board-has-changed">When the board has changed</a></li><li><a href="#output">Output</a></li><li><a href="#a-template-of-your-own">A template of your own</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Troubleshooting – Bersy EDA Studio</title>
+<meta name="description" content="Where people get stuck most often, and what helps. If it is not here, write to us.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/troubleshooting.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/sorun-giderme.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/troubleshooting.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Troubleshooting – Bersy EDA Studio">
+<meta property="og:description" content="Where people get stuck most often, and what helps. If it is not here, write to us.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/troubleshooting.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/sorun-giderme.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html" aria-current="page">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Reference</p><h1>Troubleshooting</h1><p class="lead">Where people get stuck most often, and what helps. If it is not here, write to us.</p>
+<h2 id="installation-and-updates"><a class="mark" href="#installation-and-updates">Installation and updates</a></h2>
+<h3 id="windows-says-it-protected-your-pc"><a class="mark" href="#windows-says-it-protected-your-pc">Windows says it "protected your PC"</a></h3>
+<p><strong>More info</strong>, then <strong>Run anyway</strong>. The reason, and how to check the file, is on the <a href="/en/docs/installation.html">installation</a> page.</p>
+<h3 id="the-update-card-says-download"><a class="mark" href="#the-update-card-says-download">The update card says "Download"</a></h3>
+<p>The program is in a folder where it cannot change itself, for example <code>C:\Program Files</code>. Download and run the setup file; from then on it updates itself.</p>
+<h3 id="no-update-is-found"><a class="mark" href="#no-update-is-found">No update is found</a></h3>
+<p>Open <strong>Updates</strong> in <span class="menu">Help › Extensions and Updates</span>. If that does not help, make sure updates are switched on in <span class="menu">Preferences › System › Network Activity</span>. Proxy servers in company networks are not supported; download the setup file by hand in that case.</p>
+<h2 id="panels-and-display"><a class="mark" href="#panels-and-display">Panels and display</a></h2>
+<h3 id="a-panel-has-disappeared"><a class="mark" href="#a-panel-has-disappeared">A panel has disappeared</a></h3>
+<p>Open it with <span class="menu">View › Panels</span>. If all floating panels disappeared at once, press <span class="keys"><kbd>F4</kbd></span>.</p>
+<h3 id="the-tracks-are-faint-and-only-one-net-is-bright"><a class="mark" href="#the-tracks-are-faint-and-only-one-net-is-bright">The tracks are faint and only one net is bright</a></h3>
+<p>A net is highlighted or filtered. <span class="keys"><kbd>Shift</kbd>+<kbd>C</kbd></span>, or <strong>Clear</strong> in the layer bar, brings everything back.</p>
+<h3 id="i-cannot-put-an-object-where-i-want-it"><a class="mark" href="#i-cannot-put-an-object-where-i-want-it">I cannot put an object where I want it</a></h3>
+<p>The grid is too coarse. Make it finer with <span class="keys"><kbd>G</kbd></span>. If the unit is wrong, press <span class="keys"><kbd>Q</kbd></span>.</p>
+<h2 id="from-the-schematic-to-the-board"><a class="mark" href="#from-the-schematic-to-the-board">From the schematic to the board</a></h2>
+<h3 id="footprint-not-found"><a class="mark" href="#footprint-not-found">"Footprint Not Found"</a></h3>
+<p>The part has no footprint, or its library is not added. Select the part in the schematic, give it a footprint in the <strong>Properties</strong> panel and press <span class="keys"><kbd>D</kbd> <kbd>U</kbd></span> again.</p>
+<h3 id="the-parts-are-outside-the-board"><a class="mark" href="#the-parts-are-outside-the-board">The parts are outside the board</a></h3>
+<p>That is how it should be. New parts line up to the right of the board; you drag them to their places from there.</p>
+<h3 id="two-ends-that-should-be-connected-are-not"><a class="mark" href="#two-ends-that-should-be-connected-are-not">Two ends that should be connected are not</a></h3>
+<p>The end of the wire may not sit exactly on the pin; delete the wire and draw it starting from the pin. Net labels have to be spelled exactly alike.</p>
+<h3 id="a-pin-is-on-the-wrong-net"><a class="mark" href="#a-pin-is-on-the-wrong-net">A pin is on the wrong net</a></h3>
+<p>Compare the pin numbers of the symbol with the pad numbers of the footprint. The pin numbers are in the <strong>Pins</strong> tab of the part's <strong>Properties</strong> panel.</p>
+<h2 id="board"><a class="mark" href="#board">Board</a></h2>
+<h3 id="everything-on-the-board-is-green"><a class="mark" href="#everything-on-the-board-is-green">Everything on the board is green</a></h3>
+<p>Green means a broken rule. On a new board the <strong>Clearance</strong> is usually larger than the gap between the pads of a part. Right-click the violation and choose <strong>Violations</strong> to see which rule it is. Set the rule to what your manufacturer can really make.</p>
+<h3 id="a-room-definition-violation"><a class="mark" href="#a-room-definition-violation">A "Room Definition" violation</a></h3>
+<p>A part was moved out of the red area (room) of its sheet. Move the room over the parts and set its size or, if you do not need it, click an empty place in it and press <span class="keys"><kbd>Delete</kbd></span>; the parts stay.</p>
+<h3 id="a-track-does-not-go-through-at-one-place"><a class="mark" href="#a-track-does-not-go-through-at-one-place">A track does not go through at one place</a></h3>
+<p>There is no room under the present rules. Try the mode <strong>Push</strong> with <span class="keys"><kbd>Shift</kbd>+<kbd>R</kbd></span>, choose a thinner width with <span class="keys"><kbd>3</kbd></span> or move the parts apart a little.</p>
+<h3 id="a-polygon-stays-empty"><a class="mark" href="#a-polygon-stays-empty">A polygon stays empty</a></h3>
+<p>Its net may not be chosen; look in the <strong>Properties</strong> panel. If no pad or via of the net is inside, the copper counts as "dead" and is removed. After a change pour again with <span class="keys"><kbd>T</kbd> <kbd>G</kbd> <kbd>A</kbd></span>.</p>
+<h3 id="a-part-is-missing-in-3d"><a class="mark" href="#a-part-is-missing-in-3d">A part is missing in 3D</a></h3>
+<p>Its footprint has no 3D body. Add a STEP model as described in <a href="/en/docs/libraries.html">libraries</a>, then take it to the board with <span class="menu">Tools › Update From PCB Libraries</span>.</p>
+<h2 id="outputs"><a class="mark" href="#outputs">Outputs</a></h2>
+<h3 id="where-are-the-files-i-made"><a class="mark" href="#where-are-the-files-i-made">Where are the files I made?</a></h3>
+<p>Beside the project, in the folder that begins with "Project Outputs for". They are under <strong>Generated</strong> in the <strong>Projects</strong> panel; <span class="menu">Project › Explore</span> opens the folder.</p>
+<h3 id="the-manufacturer-does-not-accept-the-files"><a class="mark" href="#the-manufacturer-does-not-accept-the-files">The manufacturer does not accept the files</a></h3>
+<p>Check that both Gerber and drill files are in the Zip and that the edge of the board is there. Follow the list in <a href="/en/docs/manufacturing-files.html">manufacturing files</a>. If you sent ODB++ or IPC-2581, send Gerber instead.</p>
+<h3 id="the-project-does-not-open-in-an-older-version"><a class="mark" href="#the-project-does-not-open-in-an-older-version">The project does not open in an older version</a></h3>
+<p>It was saved by a newer one. Update the other computer too.</p>
+<h2 id="write-to-us"><a class="mark" href="#write-to-us">Write to us</a></h2>
+<p>Send your question through our <a href="https://bersyelectronics.com/en/contact/" rel="noopener">contact page</a>. We can help faster if you tell us: the version (<span class="menu">Help › About Bersy EDA Studio</span>), what you did, what you expected and what happened. A screenshot helps a lot.</p>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/release-notes.html"><span>Previous</span>What's new</a><span></span></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#installation-and-updates">Installation and updates</a></li><li><a href="#panels-and-display">Panels and display</a></li><li><a href="#from-the-schematic-to-the-board">From the schematic to the board</a></li><li><a href="#board">Board</a></li><li><a href="#outputs">Outputs</a></li><li><a href="#write-to-us">Write to us</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

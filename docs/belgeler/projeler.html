@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Projeler, gruplar, varyantlar – Bersy EDA Studio</title>
+<meta name="description" content="Bir proje şematiği, kartı, kütüphaneleri ve çıktı ayarlarını bir arada tutar. Aynı anda birden çok proje açabilirsiniz.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/projeler.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/projeler.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/projects.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Projeler, gruplar, varyantlar – Bersy EDA Studio">
+<meta property="og:description" content="Bir proje şematiği, kartı, kütüphaneleri ve çıktı ayarlarını bir arada tutar. Aynı anda birden çok proje açabilirsiniz.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/projeler.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/projects.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html" aria-current="page">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Tasarım</p><h1>Projeler, gruplar, varyantlar</h1><p class="lead">Bir proje şematiği, kartı, kütüphaneleri ve çıktı ayarlarını bir arada tutar. Aynı anda birden çok proje açabilirsiniz.</p>
+<h2 id="proje-klasoru"><a class="mark" href="#proje-klasoru">Proje klasörü</a></h2>
+<p>Bir proje, içinde ayrı dosyalar olan bir klasördür: proje dosyası (<code>.bersyproj</code>), her şematik sayfası (<code>.bersysch</code>), kart (<code>.bersypcb</code>) ve diğer belgeler. Hepsinin listesi <a href="/belgeler/dosya-turleri.html">dosya türleri</a> sayfasındadır. Projeyi birine verirken <strong>bütün klasörü</strong> verin.</p>
+<p><span class="keys"><kbd>Ctrl</kbd>+<kbd>S</kbd></span> projenin bütün belgelerini kaydeder. Program kendiliğinden kaydetmez; uzun işlerde sık kaydedin. Denemeden önce bir kopya almak için <span class="menu">Project › Make a copy</span>.</p>
+<h2 id="birden-cok-proje"><a class="mark" href="#birden-cok-proje">Birden çok proje</a></h2>
+<figure><a class="zoom" href="/img/projects.png"><img src="/img/projects.png" width="330" height="420" alt="Projects panelinde bir grup içinde üç proje" loading="lazy"></a><figcaption>Projects panelinde bir grup içinde üç proje</figcaption></figure>
+<p><span class="menu">File › Open Project</span> yeni projeyi açık olanların yanına ekler. Önde duran belgenin projesi etkindir; adı koyu yazılır. Doğrulama, çıktı ve <span class="keys"><kbd>D</kbd> <kbd>U</kbd></span> o projeyle çalışır. Bir belgeyi panelde öbür projeye sürükleyebilirsiniz.</p>
+<p>Birlikte kullandığınız projeleri <span class="menu">File › Save Project Group As</span> ile bir gruba kaydedin. Program yeniden açıldığında son grup geri gelir.</p>
+<h2 id="varyant-ayni-kart-farkli-donanim"><a class="mark" href="#varyant-ayni-kart-farkli-donanim">Varyant: aynı kart, farklı donanım</a></h2>
+<p>Aynı karttan ucuz ve pahalı iki model çıkarıyorsanız ikinci bir proje açmayın, varyant tanımlayın.</p>
+<figure><a class="zoom" href="/img/variants.png"><img src="/img/variants.png" width="980" height="640" alt="Variant Management: her sütun bir varyant" loading="lazy"></a><figcaption>Variant Management: her sütun bir varyant</figcaption></figure>
+<ol><li><span class="menu">Project › Variants</span>, sonra <strong>Add Variant</strong>; adını yazın.</li><li>O modelde takılmayacak parçanın hücresine çift tıklayıp <strong>Not Fitted</strong> seçin. Takılacak ama değeri farklı olacak parçada değeri değiştirin.</li><li><strong>Current Variant</strong> listesinden görmek istediğiniz varyantı seçin.</li></ol>
+<p>Malzeme listesi, montaj çizimi ve pick and place dosyası seçilen varyanta göre çıkar. Bir <strong>Output Job</strong> içinde her çıktı için ayrı varyant seçebilirsiniz.</p>
+<h2 id="tasarimi-yeniden-kullanma"><a class="mark" href="#tasarimi-yeniden-kullanma">Tasarımı yeniden kullanma</a></h2>
+<ul><li><strong>Snippet:</strong> seçtiğiniz devreyi ya da yerleşimi <span class="menu">Tools › Convert › Create Snippet from selected objects</span> ile saklayın, <strong>Design Reuse</strong> panelinden başka bir projeye koyun.</li><li><strong>Reuse Block:</strong> şematiği ve yerleşimi birlikte saklar: <span class="menu">File › New › Reuse Block</span>.</li></ul>
+<h2 id="not-ve-gorev-birakma"><a class="mark" href="#not-ve-gorev-birakma">Not ve görev bırakma</a></h2>
+<p><strong>Comments and Tasks</strong> paneliyle kartın ya da sayfanın bir yerine not iliştirin, resim yapıştırın, üzerine çizin. Bir notu göreve çevirip kişi, öncelik ve durum verebilirsiniz. Notlar proje klasöründe durur; klasörü alan herkes görür.</p>
+<h2 id="neyi-degistirdim"><a class="mark" href="#neyi-degistirdim">Neyi değiştirdim?</a></h2>
+<p><span class="menu">Project › Show Differences</span> şematikle kart arasındaki farkları listeler. Dosyalar metin biçimindedir; Git gibi bir sürüm denetim aracında tutabilirsiniz.</p>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/3d-rigid-flex.html"><span>Önceki</span>3D görünüm ve özel kartlar</a><a class="next" href="/belgeler/guc-analizi.html"><span>Sonraki</span>Güç analizi</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#proje-klasoru">Proje klasörü</a></li><li><a href="#birden-cok-proje">Birden çok proje</a></li><li><a href="#varyant-ayni-kart-farkli-donanim">Varyant: aynı kart, farklı donanım</a></li><li><a href="#tasarimi-yeniden-kullanma">Tasarımı yeniden kullanma</a></li><li><a href="#not-ve-gorev-birakma">Not ve görev bırakma</a></li><li><a href="#neyi-degistirdim">Neyi değiştirdim?</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

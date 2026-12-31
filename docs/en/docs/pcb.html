@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>PCB: board, placement, copper – Bersy EDA Studio</title>
+<meta name="description" content="The shape of the board, its layers, where the parts go and the copper areas. Routing has a page of its own.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/pcb.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/pcb.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/pcb.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="PCB: board, placement, copper – Bersy EDA Studio">
+<meta property="og:description" content="The shape of the board, its layers, where the parts go and the copper areas. Routing has a page of its own.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/pcb.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/pcb.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html" aria-current="page">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Design</p><h1>PCB: board, placement, copper</h1><p class="lead">The shape of the board, its layers, where the parts go and the copper areas. Routing has a page of its own.</p>
+<figure><a class="zoom" href="/img/pcb-memory.png"><img src="/img/pcb-memory.png" width="1600" height="812" alt="A controller and memory board" loading="lazy"></a><figcaption>A controller and memory board</figcaption></figure>
+<h2 id="the-shape-of-the-board"><a class="mark" href="#the-shape-of-the-board">The shape of the board</a></h2>
+<p>Press <span class="keys"><kbd>1</kbd></span> for <strong>Board Planning Mode</strong>.</p>
+<ul><li><span class="keys"><kbd>D</kbd> <kbd>S</kbd> <kbd>R</kbd></span> draws the shape again, <span class="keys"><kbd>D</kbd> <kbd>S</kbd> <kbd>E</kbd></span> lets you drag its corners.</li><li><span class="keys"><kbd>D</kbd> <kbd>S</kbd> <kbd>D</kbd></span> makes the board from the lines you selected. You can take a mechanical drawing with <span class="menu">File › Import › DXF/DWG</span>; DWG files are not read, save them as DXF first.</li><li><span class="keys"><kbd>D</kbd> <kbd>S</kbd> <kbd>C</kbd></span> cuts an opening into the board.</li></ul>
+<p>The edge can also come from a mechanical model: place the STEP body and, in the 3D view, use <span class="menu">Design › Board Shape › Define Board Shape from 3D body</span>.</p>
+<h2 id="layers"><a class="mark" href="#layers">Layers</a></h2>
+<p><span class="keys"><kbd>D</kbd> <kbd>K</kbd></span> opens the <strong>Layer Stack Manager</strong>. Here you add layers, choose thickness and material and decide whether an inner layer carries signals or is a power plane. Blind and buried vias are in the <strong>Via Types</strong> tab, back drilling in <strong>Back Drills</strong>. Enter the stack your manufacturer gives you as it is; the <a href="/en/docs/high-speed.html">impedance calculation</a> uses these values.</p>
+<h2 id="placing-parts"><a class="mark" href="#placing-parts">Placing parts</a></h2>
+<p>Drag the part. When it comes in line with the edge or centre of a neighbour, a guide line appears and the part settles there.</p>
+<div class="scroll"><table><thead><tr><th scope="col">Key</th><th scope="col">While dragging</th></tr></thead><tbody><tr><td><span class="keys"><kbd>Space</kbd></span></td><td>Turns it; the step is set in Preferences, any angle is possible</td></tr><tr><td><span class="keys"><kbd>L</kbd></span></td><td>Puts it on the other side</td></tr><tr><td><span class="keys"><kbd>R</kbd></span></td><td>Pushes the neighbours, stops in front of them or ignores them</td></tr><tr><td><span class="keys"><kbd>Esc</kbd></span></td><td>Lets go and returns to the old place</td></tr></tbody></table></div>
+<p>With <span class="keys"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd></span> on, select a group of parts in the schematic; on the board <span class="menu">Tools › Component Placement › Arrange Within Rectangle</span> lines them up in the area you draw. If a circuit exists several times, <span class="menu">Tools › PCB Layout Replication</span> applies the layout of one to the others.</p>
+<h2 id="polygons-and-power-planes"><a class="mark" href="#polygons-and-power-planes">Polygons and power planes</a></h2>
+<p>Press <span class="keys"><kbd>P</kbd> <kbd>G</kbd></span>, click the corners of the area, close it with a right click and choose the net. The copper keeps the distance from tracks and pads that the rules ask for.</p>
+<ul><li><span class="keys"><kbd>T</kbd> <kbd>G</kbd> <kbd>M</kbd></span> lists all polygons and their order.</li><li><span class="keys"><kbd>T</kbd> <kbd>G</kbd> <kbd>A</kbd></span> pours all of them again.</li><li><span class="keys"><kbd>P</kbd> <kbd>Y</kbd></span> leaves an area empty.</li></ul>
+<p>A power plane works the other way round: the layer is full and the lines you draw cut the copper. To divide a plane between supplies, draw the dividing line and give each part a net.</p>
+<h2 id="via-stitching-and-teardrops"><a class="mark" href="#via-stitching-and-teardrops">Via stitching and teardrops</a></h2>
+<p><span class="menu">Tools › Via Stitching/Shielding › Add Stitching to Net</span> joins two ground areas with regular vias. <strong>Add Shielding to Net</strong> puts a row of vias on both sides of a line. <span class="keys"><kbd>T</kbd> <kbd>E</kbd></span> widens the place where a track meets a pad.</p>
+<h2 id="text-logo-barcode-dimensions"><a class="mark" href="#text-logo-barcode-dimensions">Text, logo, barcode, dimensions</a></h2>
+<ul><li><span class="keys"><kbd>P</kbd> <kbd>S</kbd></span> places text; TrueType fonts can be used. The same object can be a barcode: choose the kind in the <strong>Properties</strong> panel.</li><li><span class="menu">Place › Graphics</span> turns a picture into silkscreen or copper.</li><li><span class="menu">Tools › Silkscreen Preparation</span> moves part names off the pads and trims silkscreen that touches the mask.</li><li><span class="keys"><kbd>P</kbd> <kbd>D</kbd> <kbd>L</kbd></span> places a dimension, <span class="keys"><kbd>Ctrl</kbd>+<kbd>M</kbd></span> measures between two points.</li></ul>
+<h2 id="panel"><a class="mark" href="#panel">Panel</a></h2>
+<p><span class="menu">Place › Embedded Board Array/Panelize</span> lines up copies of your board in a manufacturing panel. When the board changes, the panel changes too. Do this in a new PCB document.</p>
+<h2 id="keeping-up-with-the-schematic"><a class="mark" href="#keeping-up-with-the-schematic">Keeping up with the schematic</a></h2>
+<p>New parts arrive beside the board in a <strong>room</strong> named after their sheet. If you drag the room, the parts come along; if you do not need it, delete it. While it is there, a part moved out of it counts as a violation.</p>
+<p>When the schematic has changed, press <span class="keys"><kbd>D</kbd> <kbd>I</kbd></span> in the PCB. Numbers and values you changed on the board go back to the schematic with <span class="keys"><kbd>D</kbd> <kbd>U</kbd></span>. <span class="menu">Project › Show Differences</span> lists the differences between the two; you choose the direction for each line.</p>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/libraries.html"><span>Previous</span>Libraries and parts</a><a class="next" href="/en/docs/routing.html"><span>Next</span>Routing</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#the-shape-of-the-board">The shape of the board</a></li><li><a href="#layers">Layers</a></li><li><a href="#placing-parts">Placing parts</a></li><li><a href="#polygons-and-power-planes">Polygons and power planes</a></li><li><a href="#via-stitching-and-teardrops">Via stitching and teardrops</a></li><li><a href="#text-logo-barcode-dimensions">Text, logo, barcode, dimensions</a></li><li><a href="#panel">Panel</a></li><li><a href="#keeping-up-with-the-schematic">Keeping up with the schematic</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

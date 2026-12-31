@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Preparing for manufacture – Bersy EDA Studio</title>
+<meta name="description" content="You set up once which files come out, with which settings and where. After that one button makes them all, for the next version too.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/manufacturing.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/uretim.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/manufacturing.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Preparing for manufacture – Bersy EDA Studio">
+<meta property="og:description" content="You set up once which files come out, with which settings and where. After that one button makes them all, for the next version too.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/manufacturing.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/uretim.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html" aria-current="page">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Manufacturing</p><h1>Preparing for manufacture</h1><p class="lead">You set up once which files come out, with which settings and where. After that one button makes them all, for the next version too.</p>
+<h2 id="output-job-all-outputs-in-one-document"><a class="mark" href="#output-job-all-outputs-in-one-document">Output Job: all outputs in one document</a></h2>
+<figure><a class="zoom" href="/img/output-job.png"><img src="/img/output-job.png" width="1214" height="626" alt="The outputs on the left, where they go on the right" loading="lazy"></a><figcaption>The outputs on the left, where they go on the right</figcaption></figure>
+<ol><li><span class="menu">File › New › Output Job File</span>. You get an empty document.</li><li>On the left, click the line <strong>Add New … Output</strong> under a heading and add the output, for example <strong>Gerber Files</strong>, <strong>NC Drill Files</strong>, <strong>Bill of Materials</strong>.</li><li>On the right, choose a <strong>container</strong>: <strong>PDF</strong> (one PDF), <strong>Folder Structure</strong> (files) or <strong>Video</strong>.</li><li>With the container selected, click the circle in the <strong>Enabled</strong> column of the output. A thin line connects the two.</li><li>Press <strong>Generate content</strong> in the container.</li></ol>
+<p>A double click on a line opens the settings of that output. <strong>Change</strong> in the container sets folders and file names. <span class="keys"><kbd>F9</kbd></span> runs all containers.</p>
+<p>The files go to the folder "Project Outputs for …" beside the project and appear under <strong>Generated</strong> in the <strong>Projects</strong> panel. You can change the folder in <strong>Options</strong> in <span class="menu">Project › Project Options</span>.</p>
+<h2 id="project-releaser-when-you-go-to-production"><a class="mark" href="#project-releaser-when-you-go-to-production">Project Releaser: when you go to production</a></h2>
+<figure><a class="zoom" href="/img/releaser.png"><img src="/img/releaser.png" width="1600" height="686" alt="The steps run one after the other" loading="lazy"></a><figcaption>The steps run one after the other</figcaption></figure>
+<p><span class="menu">Project › Project Releaser</span> is the last step before you send the files:</p>
+<ol><li><strong>Prepare</strong>: checks the schematic and the board. If there is an error it stops and shows where.</li><li>It makes the fabrication and assembly files.</li><li><strong>Review Data</strong>: you look at what came out.</li><li><strong>Release</strong>: puts everything, with the source files, into a dated folder or a single Zip.</li></ol>
+<p>So it is clear later which design the files at the manufacturer came from.</p>
+<h2 id="if-you-need-just-one-file"><a class="mark" href="#if-you-need-just-one-file">If you need just one file</a></h2>
+<p>Use the menus <span class="menu">File › Fabrication Outputs</span>, <span class="menu">File › Assembly Outputs</span> and <span class="menu">File › Export</span>. The settings windows are the same. The page about <a href="/en/docs/manufacturing-files.html">manufacturing files</a> tells you what each file is.</p>
+<h2 id="bill-of-materials"><a class="mark" href="#bill-of-materials">Bill of materials</a></h2>
+<figure><a class="zoom" href="/img/bom.png"><img src="/img/bom.png" width="1240" height="720" alt="Bill of Materials" loading="lazy"></a><figcaption>Bill of Materials</figcaption></figure>
+<p><span class="menu">Reports › Bill of Materials</span>. Switch on the columns you want on the right, drag a column up to group equal parts, filter with the column headings. <strong>Export</strong> writes the list as Excel, PDF or CSV. You can use an Excel template of your own.</p>
+<p>If you place parts by hand, <span class="menu">Reports › Interactive HTML BOM</span> makes a page for the browser: point at a part in the list and its place lights up on the board; tick off what you have placed.</p>
+<h2 id="smart-pdf"><a class="mark" href="#smart-pdf">Smart PDF</a></h2>
+<p><span class="menu">File › Smart PDF</span> makes one PDF of the schematic and the board. You move with bookmarks and click nets and parts. It is the quickest way to show a project to someone who does not have the program.</p>
+<h2 id="printing"><a class="mark" href="#printing">Printing</a></h2>
+<p><span class="keys"><kbd>Ctrl</kbd>+<kbd>P</kbd></span> opens the print window with a live preview. You choose which layers are printed in which colour; there are ready-made sets of pages for assembly and fabrication.</p>
+<h2 id="sending-the-files-somewhere"><a class="mark" href="#sending-the-files-somewhere">Sending the files somewhere</a></h2>
+<p>You can send the files to a folder in the network, an FTP server or Amazon S3. Define the destination in <span class="menu">Preferences › Data Management › Publishing Destinations</span>.</p>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/drawings.html"><span>Previous</span>Fabrication and assembly drawings</a><a class="next" href="/en/docs/manufacturing-files.html"><span>Next</span>What is each file for?</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#output-job-all-outputs-in-one-document">Output Job: all outputs in one document</a></li><li><a href="#project-releaser-when-you-go-to-production">Project Releaser: when you go to production</a></li><li><a href="#if-you-need-just-one-file">If you need just one file</a></li><li><a href="#bill-of-materials">Bill of materials</a></li><li><a href="#smart-pdf">Smart PDF</a></li><li><a href="#printing">Printing</a></li><li><a href="#sending-the-files-somewhere">Sending the files somewhere</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

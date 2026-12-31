@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Projects, groups, variants – Bersy EDA Studio</title>
+<meta name="description" content="A project keeps the schematic, the board, the libraries and the output settings together. You can have several projects open at once.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/projects.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/projeler.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/projects.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Projects, groups, variants – Bersy EDA Studio">
+<meta property="og:description" content="A project keeps the schematic, the board, the libraries and the output settings together. You can have several projects open at once.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/projects.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/projeler.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html" aria-current="page">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Design</p><h1>Projects, groups, variants</h1><p class="lead">A project keeps the schematic, the board, the libraries and the output settings together. You can have several projects open at once.</p>
+<h2 id="the-project-folder"><a class="mark" href="#the-project-folder">The project folder</a></h2>
+<p>A project is a folder with separate files: the project file (<code>.bersyproj</code>), every schematic sheet (<code>.bersysch</code>), the board (<code>.bersypcb</code>) and the other documents. The page about <a href="/en/docs/file-types.html">file types</a> lists them all. When you give a project to someone, give them <strong>the whole folder</strong>.</p>
+<p><span class="keys"><kbd>Ctrl</kbd>+<kbd>S</kbd></span> saves all documents of the project. The program does not save by itself; save often during long work. <span class="menu">Project › Make a copy</span> makes a copy before you try something.</p>
+<h2 id="several-projects"><a class="mark" href="#several-projects">Several projects</a></h2>
+<figure><a class="zoom" href="/img/projects.png"><img src="/img/projects.png" width="330" height="420" alt="Three projects of a group in the Projects panel" loading="lazy"></a><figcaption>Three projects of a group in the Projects panel</figcaption></figure>
+<p><span class="menu">File › Open Project</span> adds a project to the ones that are open. The project of the document in front is the active one; its name is bold. Validation, outputs and <span class="keys"><kbd>D</kbd> <kbd>U</kbd></span> work on that project. You can drag a document to another project in the panel.</p>
+<p>Save projects you use together as a group with <span class="menu">File › Save Project Group As</span>. When the program starts again, the last group comes back.</p>
+<h2 id="variants-one-board-different-equipment"><a class="mark" href="#variants-one-board-different-equipment">Variants: one board, different equipment</a></h2>
+<p>If you make a cheap and an expensive model of the same board, do not start a second project; define a variant.</p>
+<figure><a class="zoom" href="/img/variants.png"><img src="/img/variants.png" width="980" height="640" alt="Variant Management: each column is a variant" loading="lazy"></a><figcaption>Variant Management: each column is a variant</figcaption></figure>
+<ol><li><span class="menu">Project › Variants</span>, then <strong>Add Variant</strong>; type its name.</li><li>Double-click the cell of a part that is not placed in that model and choose <strong>Not Fitted</strong>. For a part with a different value, change the value.</li><li>Choose the variant you want to see in the list <strong>Current Variant</strong>.</li></ol>
+<p>The bill of materials, the assembly drawing and the pick and place file follow the chosen variant. In an <strong>Output Job</strong> you can choose a variant for each output.</p>
+<h2 id="using-a-design-again"><a class="mark" href="#using-a-design-again">Using a design again</a></h2>
+<ul><li><strong>Snippet:</strong> store the circuit or layout you selected with <span class="menu">Tools › Convert › Create Snippet from selected objects</span> and place it in another project from the <strong>Design Reuse</strong> panel.</li><li><strong>Reuse block:</strong> stores the schematic and the layout together: <span class="menu">File › New › Reuse Block</span>.</li></ul>
+<h2 id="leaving-notes-and-tasks"><a class="mark" href="#leaving-notes-and-tasks">Leaving notes and tasks</a></h2>
+<p>With the <strong>Comments and Tasks</strong> panel you attach a note to a place on the board or sheet, paste a picture or draw on it. A note can become a task with a person, a priority and a state. The notes are in the project folder; everyone who has the folder sees them.</p>
+<h2 id="what-have-i-changed"><a class="mark" href="#what-have-i-changed">What have I changed?</a></h2>
+<p><span class="menu">Project › Show Differences</span> lists the differences between schematic and board. The files are text, so you can keep them in a version control tool such as Git.</p>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/3d-rigid-flex.html"><span>Previous</span>3D view and special boards</a><a class="next" href="/en/docs/power-analysis.html"><span>Next</span>Power analysis</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#the-project-folder">The project folder</a></li><li><a href="#several-projects">Several projects</a></li><li><a href="#variants-one-board-different-equipment">Variants: one board, different equipment</a></li><li><a href="#using-a-design-again">Using a design again</a></li><li><a href="#leaving-notes-and-tasks">Leaving notes and tasks</a></li><li><a href="#what-have-i-changed">What have I changed?</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

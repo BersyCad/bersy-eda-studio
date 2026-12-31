@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Signal integrity – Bersy EDA Studio</title>
+<meta name="description" content="You can test a fast line before you order the board: does the impedance hold, how large is the loss, does the signal reflect?">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/signal-integrity.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/sinyal-butunlugu.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/signal-integrity.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Signal integrity – Bersy EDA Studio">
+<meta property="og:description" content="You can test a fast line before you order the board: does the impedance hold, how large is the loss, does the signal reflect?">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/signal-integrity.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/sinyal-butunlugu.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html" aria-current="page">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Analysis</p><h1>Signal integrity</h1><p class="lead">You can test a fast line before you order the board: does the impedance hold, how large is the loss, does the signal reflect?</p>
+<h2 id="two-tools-two-questions"><a class="mark" href="#two-tools-two-questions">Two tools, two questions</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Tool</th><th scope="col">The question you ask</th></tr></thead><tbody><tr><td><span class="menu">Tools › SI Analyzer</span></td><td>Are the lines of the finished board within the limits? Impedance, delay and loss of every net.</td></tr><tr><td><span class="menu">Tools › Signal Integrity</span> (<span class="keys"><kbd>T</kbd> <kbd>I</kbd></span>)</td><td>What will this signal look like? The wave over time, reflections, crosstalk from the neighbour.</td></tr></tbody></table></div>
+<h2 id="si-analyzer-four-steps"><a class="mark" href="#si-analyzer-four-steps">SI Analyzer: four steps</a></h2>
+<figure><a class="zoom" href="/img/si-results.png"><img src="/img/si-results.png" width="915" height="690" alt="Results for every net; those outside the limits are red" loading="lazy"></a><figcaption>Results for every net; those outside the limits are red</figcaption></figure>
+<ol><li><strong>Manage Nets</strong>: choose the nets or classes to look at.</li><li><strong>Assign Specification</strong>: choose the limits (for example 90 Ω USB) or write your own with <strong>Manage Specifications</strong>.</li><li><strong>Analyze All</strong>.</li><li><strong>Show on PCB</strong>: the lines are coloured on the board. A piece outside the limits is red.</li></ol>
+<figure><a class="zoom" href="/img/si-board.png"><img src="/img/si-board.png" width="1600" height="745" alt="The impedance on the board; where the colour changes, the line changes" loading="lazy"></a><figcaption>The impedance on the board; where the colour changes, the line changes</figcaption></figure>
+<p><strong>Full Report</strong> in the row of a net gives insertion loss (IL) and return loss (RL) as curves over frequency. <strong>Add Probe</strong> measures the delay between two points.</p>
+<p>When you have changed the board, the document says "PCB data is outdated": press <strong>Refresh</strong>, then <strong>Analyze All</strong>.</p>
+<h3 id="when-something-is-outside-the-limits"><a class="mark" href="#when-something-is-outside-the-limits">When something is outside the limits</a></h3>
+<ul><li>If the impedance rises over a short piece, the track is thinner there; widen it.</li><li>If it is wrong all along a layer, the width is wrong for that layer; see the <a href="/en/docs/high-speed.html">impedance profile</a>.</li><li>If it gets worse after a via, place a ground via beside it or drill the stub away.</li></ul>
+<h2 id="signal-integrity-the-wave"><a class="mark" href="#signal-integrity-the-wave">Signal Integrity: the wave</a></h2>
+<figure><a class="zoom" href="/img/reflections.png"><img src="/img/reflections.png" width="1600" height="750" alt="The wave at both ends of the line SPI_SCK and its measured values" loading="lazy"></a><figcaption>The wave at both ends of the line SPI_SCK and its measured values</figcaption></figure>
+<ol><li>Press <span class="keys"><kbd>T</kbd> <kbd>I</kbd></span>. The first time it asks for average values; go on with <strong>Analyze Design</strong>.</li><li>The list shows every net as <strong>Passed</strong>, <strong>Failed</strong> or <strong>Not analyzed</strong>. Double-click one that failed to move it to the list on the right.</li><li><strong>Reflection Waveforms</strong> draws the wave at the ends of that net. <strong>Crosstalk Waveforms</strong> calculates two lines that run side by side.</li><li>Choose a termination on the right, for example <strong>Serial Res</strong>, and draw again. If the overshoot is smaller, <strong>Place on Schematic</strong> puts the resistor into the schematic.</li></ol>
+<p>It also works before you have routed: the program takes the lengths from the placement or, without one, from an average value.</p>
+<h2 id="the-model-of-the-chip-ibis"><a class="mark" href="#the-model-of-the-chip-ibis">The model of the chip: IBIS</a></h2>
+<p>For a more realistic result use the manufacturer's <strong>IBIS</strong> file (<code>.ibs</code>): <strong>Model Assignments</strong>, right-click the part, <strong>Advanced</strong>, then <strong>Import IBIS</strong>. Without a model the program uses approximate values for the kind of part.</p>
+<div class="note"><b>What the result is based on</b><p>The solvers are Bersy's own and treat the track as a transmission line. Connectors and packages are not included unless you give a model. For a final decision compare the ready-made PCIe and USB limits with the official specification.</p></div>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/power-analysis.html"><span>Previous</span>Power analysis</a><a class="next" href="/en/docs/drawings.html"><span>Next</span>Fabrication and assembly drawings</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#two-tools-two-questions">Two tools, two questions</a></li><li><a href="#si-analyzer-four-steps">SI Analyzer: four steps</a></li><li><a href="#signal-integrity-the-wave">Signal Integrity: the wave</a></li><li><a href="#the-model-of-the-chip-ibis">The model of the chip: IBIS</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

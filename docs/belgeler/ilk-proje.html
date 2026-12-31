@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>İlk proje – Bersy EDA Studio</title>
+<meta name="description" content="Programla gelen parçalarla küçük bir kart: iki uçlu bir konnektör, bir direnç ve bir LED. Devreyi çizip kartı yerleştirecek, denetleyecek ve üretim dosyalarını alacaksınız.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/ilk-proje.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/ilk-proje.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/first-project.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="İlk proje – Bersy EDA Studio">
+<meta property="og:description" content="Programla gelen parçalarla küçük bir kart: iki uçlu bir konnektör, bir direnç ve bir LED. Devreyi çizip kartı yerleştirecek, denetleyecek ve üretim dosyalarını alacaksınız.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/ilk-proje.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/first-project.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html" aria-current="page">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Başlangıç</p><h1>İlk proje</h1><p class="lead">Programla gelen parçalarla küçük bir kart: iki uçlu bir konnektör, bir direnç ve bir LED. Devreyi çizip kartı yerleştirecek, denetleyecek ve üretim dosyalarını alacaksınız.</p>
+<p>Kısayollar art arda basılan harflerdir: <span class="keys"><kbd>P</kbd> <kbd>W</kbd></span> önce P, sonra W demektir.</p>
+<h2 id="1-projeyi-acin"><a class="mark" href="#1-projeyi-acin">1. Projeyi açın</a></h2>
+<ol><li><span class="menu">File › New › Project</span> komutunu seçin, projeye bir ad ve yer verin. Proje boş bir şematik sayfasıyla açılır.</li><li>Soldaki <strong>Projects</strong> panelinde projeyi ve <strong>Sheet1</strong> sayfasını görürsünüz.</li></ol>
+<p>Hazır bir örneğe bakmak isterseniz <span class="menu">File › Open Reference Design</span> iki sayfalık bir şematiği ve kartını açar.</p>
+<h2 id="2-parcalari-koyun"><a class="mark" href="#2-parcalari-koyun">2. Parçaları koyun</a></h2>
+<ol><li><span class="keys"><kbd>P</kbd> <kbd>P</kbd></span> tuşlarına basın. <strong>Components</strong> paneli açılır; kütüphane <strong>Bersy Built-in</strong> olsun.</li><li><strong>Header 1x02</strong>, <strong>Resistor</strong> ve <strong>LED</strong> parçalarını sayfaya koyun. Parça imleçteyken <span class="keys"><kbd>Space</kbd></span> döndürür, tıklama bırakır, <span class="keys"><kbd>Esc</kbd></span> bitirir.</li><li>Dirence çift tıklayıp değerini <code>330</code> yapın.</li></ol>
+<h2 id="3-telleri-cekin"><a class="mark" href="#3-telleri-cekin">3. Telleri çekin</a></h2>
+<ol><li><span class="keys"><kbd>P</kbd> <kbd>W</kbd></span> ile tel çizin: konnektörün 1. ucundan dirence, dirençten LED'in anoduna, LED'in katodundan konnektörün 2. ucuna.</li><li><span class="keys"><kbd>P</kbd> <kbd>N</kbd></span> ile konnektörün 1. ucundaki tele <code>VCC</code>, 2. ucundakine <code>GND</code> adını verin. Adı yazmak için etiket imleçteyken <span class="keys"><kbd>Tab</kbd></span> tuşuna basın.</li><li><span class="keys"><kbd>T</kbd> <kbd>A</kbd> <kbd>A</kbd></span> ile <strong>Annotate</strong> penceresini açıp parçaları numaralandırın: R1, D1, J1.</li></ol>
+<figure><a class="zoom" href="/img/first-schematic.png"><img src="/img/first-schematic.png" width="1040" height="500" alt="Bitmiş şematik" loading="lazy"></a><figcaption>Bitmiş şematik</figcaption></figure>
+<h2 id="4-sematigi-denetleyin"><a class="mark" href="#4-sematigi-denetleyin">4. Şematiği denetleyin</a></h2>
+<p><span class="keys"><kbd>C</kbd> <kbd>C</kbd></span> projeyi doğrular. Sonuçlar <strong>Messages</strong> panelinde durur. Bir satıra çift tıklayınca program sizi hatanın yerine götürür. Boşta kalan bir uç varsa teli düzeltip yeniden doğrulayın.</p>
+<h2 id="5-karta-gecin"><a class="mark" href="#5-karta-gecin">5. Karta geçin</a></h2>
+<ol><li><span class="keys"><kbd>D</kbd> <kbd>U</kbd></span> tuşlarına basın. Projede kart yoksa eklenir ve <strong>Engineering Change Order</strong> penceresi açılır. Karta ne ekleneceğini burada görürsünüz: üç parça, üç net ve bir room.</li><li><strong>Validate Changes</strong> satırları denetler, <strong>Execute Changes</strong> uygular, <strong>Close</strong> pencereyi kapatır.</li></ol>
+<figure><a class="zoom" href="/img/first-eco.png"><img src="/img/first-eco.png" width="1000" height="400" alt="Karta gidecek değişiklikler" loading="lazy"></a><figcaption>Karta gidecek değişiklikler</figcaption></figure>
+<h2 id="6-parcalari-yerlestirin"><a class="mark" href="#6-parcalari-yerlestirin">6. Parçaları yerleştirin</a></h2>
+<ol><li><span class="keys"><kbd>V</kbd> <kbd>F</kbd></span> her şeyi ekrana sığdırır. Parçalar kartın sağ üst köşesinin yanında, <strong>Sheet1</strong> adlı kırmızı bir alanın içindedir. Bu alana room denir; büyük projelerde bir sayfanın parçalarını bir arada tutar.</li><li>Bu kart için room gerekmez. Boş bir yerine tıklayıp <span class="keys"><kbd>Delete</kbd></span> tuşuna basın; parçalar yerinde kalır. Silmezseniz, room dışına taşıdığınız her parça kural ihlali sayılır.</li><li><span class="keys"><kbd>1</kbd></span> ile kart planlama görünümüne geçin. <span class="keys"><kbd>D</kbd> <kbd>S</kbd> <kbd>R</kbd></span> ile parçaların soluna 30 × 20 mm bir dikdörtgen çizin, <span class="keys"><kbd>2</kbd></span> ile geri dönün. <span class="keys"><kbd>Q</kbd></span> birimi mm ile mil arasında değiştirir, <span class="keys"><kbd>G</kbd></span> ızgarayı.</li><li>Parçaları sürükleyip kartın içine bırakın. Sürüklerken <span class="keys"><kbd>Space</kbd></span> döndürür, <span class="keys"><kbd>L</kbd></span> kartın öbür yüzüne geçirir.</li></ol>
+<figure><a class="zoom" href="/img/first-parts.png"><img src="/img/first-parts.png" width="1084" height="590" alt="Kart 30 × 20 mm, parçalar yanında. İnce çizgiler henüz çekilmemiş bağlantılar" loading="lazy"></a><figcaption>Kart 30 × 20 mm, parçalar yanında. İnce çizgiler henüz çekilmemiş bağlantılar</figcaption></figure>
+<h2 id="7-yollari-cekin"><a class="mark" href="#7-yollari-cekin">7. Yolları çekin</a></h2>
+<ol><li><span class="keys"><kbd>P</kbd> <kbd>T</kbd></span> tuşlarına basın, J1'in 1. pedine tıklayıp R1'e ilerleyin, sonra R1'den D1'e. Her tıklama bir köşe koyar, <span class="keys"><kbd>Backspace</kbd></span> son adımı geri alır.</li><li>D1'in <code>GND</code> pedinden kısa bir yol çekin, <span class="keys"><kbd>2</kbd></span> ile via koyun, <span class="keys"><kbd>Esc</kbd></span> ile bitirin.</li><li>Alttaki <strong>Bottom Layer</strong> sekmesine tıklayın. <span class="keys"><kbd>P</kbd> <kbd>G</kbd></span> ile kartın içine bir polygon çizin, neti <strong>GND</strong> seçin. Alt yüz toprakla dolar; via ile J1'in 2. pedi birbirine bağlanır.</li></ol>
+<figure><a class="zoom" href="/img/first-board.png"><img src="/img/first-board.png" width="1084" height="668" alt="Kırmızı üst yüzdeki yollar, mavi alt yüzdeki toprak" loading="lazy"></a><figcaption>Kırmızı üst yüzdeki yollar, mavi alt yüzdeki toprak</figcaption></figure>
+<h2 id="8-karti-denetleyin"><a class="mark" href="#8-karti-denetleyin">8. Kartı denetleyin</a></h2>
+<p><span class="keys"><kbd>T</kbd> <kbd>D</kbd></span>, sonra <strong>Run Design Rule Check</strong>. Temiz bir kartta rapor 0 ihlal yazar. İhlal varsa kartın üzerinde yeşil görünür; <a href="/belgeler/kurallar.html">kurallar sayfası</a> ne yapacağınızı anlatır. <span class="keys"><kbd>3</kbd></span> kartı üç boyutlu gösterir, <span class="keys"><kbd>2</kbd></span> geri döner.</p>
+<figure><a class="zoom" href="/img/first-3d.jpg"><img src="/img/first-3d.jpg" width="1200" height="750" alt="Aynı kart üç boyutlu" loading="lazy"></a><figcaption>Aynı kart üç boyutlu</figcaption></figure>
+<h2 id="9-uretim-dosyalarini-alin"><a class="mark" href="#9-uretim-dosyalarini-alin">9. Üretim dosyalarını alın</a></h2>
+<ol><li><span class="menu">File › New › Output Job File</span> ile bir Output Job açın.</li><li>Sağda <strong>Folder Structure</strong> kabına tıklayın. Solda <strong>Gerber Files</strong>, <strong>NC Drill Files</strong> ve <strong>Bill of Materials</strong> satırlarının <strong>Enabled</strong> dairesine tıklayın; her biri kaba bir çizgiyle bağlanır.</li><li>Kaptaki <strong>Generate content</strong> düğmesine basın. Dosyalar projenin yanındaki çıktı klasöründedir ve <strong>Projects</strong> panelinde <strong>Generated</strong> altında görünür.</li></ol>
+<p>Buradan sonra: <a href="/belgeler/kutuphaneler.html">kendi parçalarınızı yapın</a>, <a href="/belgeler/yonlendirme.html">yol çizmeyi öğrenin</a> ya da <a href="/belgeler/uretim-dosyalari.html">üretim dosyalarının ne olduğuna bakın</a>.</p>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/kurulum.html"><span>Önceki</span>Kurulum ve güncelleme</a><a class="next" href="/belgeler/arayuz.html"><span>Sonraki</span>Arayüz</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#1-projeyi-acin">1. Projeyi açın</a></li><li><a href="#2-parcalari-koyun">2. Parçaları koyun</a></li><li><a href="#3-telleri-cekin">3. Telleri çekin</a></li><li><a href="#4-sematigi-denetleyin">4. Şematiği denetleyin</a></li><li><a href="#5-karta-gecin">5. Karta geçin</a></li><li><a href="#6-parcalari-yerlestirin">6. Parçaları yerleştirin</a></li><li><a href="#7-yollari-cekin">7. Yolları çekin</a></li><li><a href="#8-karti-denetleyin">8. Kartı denetleyin</a></li><li><a href="#9-uretim-dosyalarini-alin">9. Üretim dosyalarını alın</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

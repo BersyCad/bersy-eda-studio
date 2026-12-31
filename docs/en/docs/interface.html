@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>The interface – Bersy EDA Studio</title>
+<meta name="description" content="Panels, the tool bar, layers and the mouse. Look once; the schematic and the board use the same arrangement.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/interface.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/arayuz.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/interface.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="The interface – Bersy EDA Studio">
+<meta property="og:description" content="Panels, the tool bar, layers and the mouse. Look once; the schematic and the board use the same arrangement.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/interface.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/arayuz.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html" aria-current="page">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Getting started</p><h1>The interface</h1><p class="lead">Panels, the tool bar, layers and the mouse. Look once; the schematic and the board use the same arrangement.</p>
+<figure><a class="zoom" href="/img/pcb.png"><img src="/img/pcb.png" width="1600" height="812" alt="The PCB editor: Projects on the left, the board in the middle, Properties on the right, layer tabs below" loading="lazy"></a><figcaption>The PCB editor: Projects on the left, the board in the middle, Properties on the right, layer tabs below</figcaption></figure>
+<h2 id="panels"><a class="mark" href="#panels">Panels</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Panel</th><th scope="col">What it is for</th></tr></thead><tbody><tr><td>Projects</td><td>The open projects and their documents. Double-click a document to open it.</td></tr><tr><td>Properties</td><td>Every setting of the selected object, or of the document when nothing is selected.</td></tr><tr><td>Components</td><td>The parts in the libraries. Search, then drag them into the drawing.</td></tr><tr><td>Navigator</td><td>Moving between sheets, parts and nets.</td></tr><tr><td>PCB</td><td>The nets, classes, polygons, holes and rules of the board; what you choose is shown on the board.</td></tr><tr><td>Messages</td><td>The results of checks. Double-click to go to the place.</td></tr><tr><td>View Configuration</td><td>Visibility and colours of the layers. <span class="keys"><kbd>L</kbd></span> opens it on the board.</td></tr></tbody></table></div>
+<p>Open a closed panel with the <strong>Panels</strong> button at the bottom right or with <span class="menu">View › Panels</span>. Take a panel by its title to dock it at an edge or on top of another one. <span class="keys"><kbd>F4</kbd></span> hides the floating panels and brings them back.</p>
+<h2 id="active-bar"><a class="mark" href="#active-bar">Active Bar</a></h2>
+<p>The small tool bar at the top of the drawing area. Buttons with an arrow in the corner hold more tools of the same kind: right-click them or keep them pressed. The funnel is the <strong>selection filter</strong>; with it you can, for example, select nothing but tracks.</p>
+<h2 id="mouse"><a class="mark" href="#mouse">Mouse</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Movement</th><th scope="col">What it does</th></tr></thead><tbody><tr><td><span class="keys"><kbd>Ctrl</kbd></span> + wheel</td><td>Zooms in and out where the cursor is</td></tr><tr><td>Dragging with the right button</td><td>Moves the view</td></tr><tr><td>Wheel</td><td>Up and down; with <span class="keys"><kbd>Shift</kbd></span> left and right</td></tr><tr><td>Dragging from an empty place</td><td>Selects inside an area</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd></span> + click (PCB)</td><td>Highlights that net</td></tr></tbody></table></div>
+<p>You can change what the wheel does in <span class="menu">Preferences › System › Mouse Wheel Configuration</span>.</p>
+<h2 id="layers"><a class="mark" href="#layers">Layers</a></h2>
+<p>The tabs below the board are the layers. The marked tab is the current layer; everything you draw goes there. <kbd>+</kbd> and <span class="keys"><kbd>-</kbd></span> step through the tabs, <span class="keys"><kbd>Shift</kbd>+<kbd>S</kbd></span> shows only the current layer.</p>
+<h2 id="finding-a-command"><a class="mark" href="#finding-a-command">Finding a command</a></h2>
+<p><span class="keys"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd></span> opens the command palette. Type a few letters of the name; you see the shortcut there too. While a command is running, <span class="keys"><kbd>Shift</kbd>+<kbd>F1</kbd></span> lists the keys that work at that moment and <span class="keys"><kbd>F1</kbd></span> opens the help.</p>
+<h2 id="tab-settings-in-the-middle-of-a-command"><a class="mark" href="#tab-settings-in-the-middle-of-a-command">Tab: settings in the middle of a command</a></h2>
+<p>While you place an object or route, <span class="keys"><kbd>Tab</kbd></span> pauses and opens the settings in the <strong>Properties</strong> panel. Change them, then go on with <span class="keys"><kbd>Esc</kbd></span> or <span class="keys"><kbd>Tab</kbd></span>.</p>
+<h2 id="light-and-dark"><a class="mark" href="#light-and-dark">Light and dark</a></h2>
+<figure><a class="zoom" href="/img/light-theme.png"><img src="/img/light-theme.png" width="1600" height="812" alt="The same board in the light theme" loading="lazy"></a><figcaption>The same board in the light theme</figcaption></figure>
+<p><span class="menu">View › Theme › Dark Gray</span> and <span class="menu">View › Theme › Light Gray</span> change the colour of the window. The colour of the schematic sheet is separate: <span class="menu">View › Schematic Colors › Classic Sheet</span> gives a light one, <span class="menu">View › Schematic Colors › Dark Sheet</span> a dark one.</p>
+<h2 id="settings"><a class="mark" href="#settings">Settings</a></h2>
+<p><span class="keys"><kbd>T</kbd> <kbd>P</kbd></span> opens <strong>Preferences</strong>, with the groups System, Data Management, Schematic, PCB Editor and Draftsman. <strong>Save</strong> at the bottom of the window writes the settings to a file, <strong>Load</strong> reads them on another computer.</p>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/first-project.html"><span>Previous</span>Your first project</a><a class="next" href="/en/docs/schematic.html"><span>Next</span>Schematic</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#panels">Panels</a></li><li><a href="#active-bar">Active Bar</a></li><li><a href="#mouse">Mouse</a></li><li><a href="#layers">Layers</a></li><li><a href="#finding-a-command">Finding a command</a></li><li><a href="#tab-settings-in-the-middle-of-a-command">Tab: settings in the middle of a command</a></li><li><a href="#light-and-dark">Light and dark</a></li><li><a href="#settings">Settings</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Power analysis – Bersy EDA Studio</title>
+<meta name="description" content="How much of the 3.3 V from the supply reaches the processor, where does the current crowd, which via is overloaded? Two tools work it out from the copper of your board.">
+<link rel="canonical" href="https://download.bersyelectronics.com/en/docs/power-analysis.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/guc-analizi.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/power-analysis.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Power analysis – Bersy EDA Studio">
+<meta property="og:description" content="How much of the 3.3 V from the supply reaches the processor, where does the current crowd, which via is overloaded? Two tools work it out from the copper of your board.">
+<meta property="og:url" content="https://download.bersyelectronics.com/en/docs/power-analysis.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/en/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main menu">
+    <a href="/en/#features">Features</a>
+    <a href="/en/docs/" aria-current="true">Documentation</a>
+    <a href="/en/docs/release-notes.html">What's new</a>
+    <a href="https://bersyelectronics.com/en/">Bersy Electronics</a>
+    <a href="/belgeler/guc-analizi.html" hreflang="tr" lang="tr" data-language="tr">Türkçe</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Documentation"><div class="search"><label for="q">Search the documentation</label>
+<input id="q" type="search" autocomplete="off" placeholder="for example: polygon" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>All topics</summary><h2>Getting started</h2><ul><li><a href="/en/docs/installation.html">Installation and updates</a></li><li><a href="/en/docs/first-project.html">Your first project</a></li><li><a href="/en/docs/interface.html">The interface</a></li></ul><h2>Design</h2><ul><li><a href="/en/docs/schematic.html">Schematic</a></li><li><a href="/en/docs/libraries.html">Libraries and parts</a></li><li><a href="/en/docs/pcb.html">PCB: board, placement, copper</a></li><li><a href="/en/docs/routing.html">Routing</a></li><li><a href="/en/docs/design-rules.html">Design rules and checking</a></li><li><a href="/en/docs/high-speed.html">High-speed design</a></li><li><a href="/en/docs/3d-rigid-flex.html">3D view and special boards</a></li><li><a href="/en/docs/projects.html">Projects, groups, variants</a></li></ul><h2>Analysis</h2><ul><li><a href="/en/docs/power-analysis.html" aria-current="page">Power analysis</a></li><li><a href="/en/docs/signal-integrity.html">Signal integrity</a></li></ul><h2>Manufacturing</h2><ul><li><a href="/en/docs/drawings.html">Fabrication and assembly drawings</a></li><li><a href="/en/docs/manufacturing.html">Preparing for manufacture</a></li><li><a href="/en/docs/manufacturing-files.html">What is each file for?</a></li></ul><h2>Reference</h2><ul><li><a href="/en/docs/shortcuts.html">Shortcuts</a></li><li><a href="/en/docs/file-types.html">File types</a></li><li><a href="/en/docs/release-notes.html">What's new</a></li><li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/en/docs/">Documentation</a> / Analysis</p><h1>Power analysis</h1><p class="lead">How much of the 3.3 V from the supply reaches the processor, where does the current crowd, which via is overloaded? Two tools work it out from the copper of your board.</p>
+<h2 id="which-one-should-i-use"><a class="mark" href="#which-one-should-i-use">Which one should I use?</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col"></th><th scope="col">Power Analyzer</th><th scope="col">PDN Analyzer</th></tr></thead><tbody><tr><td>When</td><td>A quick look at all supplies</td><td>Setting up one supply in detail</td></tr><tr><td>Setup</td><td>Finds sources and loads by itself</td><td>You draw the network</td></tr><tr><td>Chain of regulators</td><td>Yes</td><td>Yes, with SMPS and remote sense</td></tr><tr><td>Result</td><td>Heat map, list of violations, report</td><td>Maps of voltage and current in 2D and 3D, contour lines, tables, report</td></tr></tbody></table></div>
+<p>Both calculate direct current (DC). The effect of capacitors and switching, that is the AC impedance, is not included.</p>
+<h2 id="a-first-calculation-with-power-analyzer"><a class="mark" href="#a-first-calculation-with-power-analyzer">A first calculation with Power Analyzer</a></h2>
+<figure><a class="zoom" href="/img/power-analyzer.png"><img src="/img/power-analyzer.png" width="1600" height="745" alt="Power networks and their results" loading="lazy"></a><figcaption>Power networks and their results</figcaption></figure>
+<ol><li>Open the board and choose <span class="menu">Tools › Power Analyzer</span>.</li><li><strong>Define Automatically</strong> finds the power networks, connectors, regulators and loads. Check the current of the loads and correct it.</li><li><strong>Analyze All Nets</strong>. Each network is <strong>Passed</strong> or <strong>Failed</strong>.</li><li>For one that failed press <strong>Show on PCB</strong>. The heat map appears on the board; click a line in <strong>Violations</strong> and the program goes there.</li></ol>
+<p>To avoid typing the load currents every time, add a parameter <strong>Current Consumption</strong> to the part, for example <code>0.35</code> (ampere).</p>
+<h2 id="a-detailed-calculation-with-pdn-analyzer"><a class="mark" href="#a-detailed-calculation-with-pdn-analyzer">A detailed calculation with PDN Analyzer</a></h2>
+<ol><li><span class="menu">Tools › PDN Analyzer</span> opens the panel. Start with <span class="menu">File › New Simulation</span> (in the panel's own menu).</li><li>Double-click the bars <code>&lt;Power Net&gt;</code> and <code>&lt;Ground Net&gt;</code> and choose the nets.</li><li>Right-click an empty place: <strong>Add Source</strong> for the supply, <strong>Add Load</strong> for the load. Type the current of the load and the lowest voltage you accept.</li><li>When all four conditions are green, <strong>Analyze</strong> is enabled.</li></ol>
+<figure><a class="zoom" href="/img/pdn-voltage.png"><img src="/img/pdn-voltage.png" width="1600" height="745" alt="Voltage drop: from red to blue" loading="lazy"></a><figcaption>Voltage drop: from red to blue</figcaption></figure>
+<figure><a class="zoom" href="/img/pdn-density.png"><img src="/img/pdn-density.png" width="1600" height="745" alt="Current density: narrow places show at once" loading="lazy"></a><figcaption>Current density: narrow places show at once</figcaption></figure>
+<ul><li>The buttons <strong>2D</strong> and <strong>3D</strong> show the map on the board. <strong>Overlay</strong> keeps the tracks on top of it.</li><li><strong>Probe</strong> measures the difference in voltage between two points.</li><li>The <strong>Vias</strong> tab lists the current of every via; a double click shows where it is.</li><li><strong>Report</strong> writes an HTML report with the sections you choose.</li></ul>
+<figure><a class="zoom" href="/img/pdn-3d.png"><img src="/img/pdn-3d.png" width="1600" height="745" alt="The same result in 3D, layer by layer" loading="lazy"></a><figcaption>The same result in 3D, layer by layer</figcaption></figure>
+<h2 id="reading-and-improving-the-result"><a class="mark" href="#reading-and-improving-the-result">Reading and improving the result</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">What you see</th><th scope="col">What to do</th></tr></thead><tbody><tr><td>The load gets less voltage than it needs</td><td>Widen the track or use a polygon; shorten the way from the source</td></tr><tr><td>High current density in a narrow place</td><td>Widen that neck, open a parallel way on another layer</td></tr><tr><td>High current in a single via</td><td>Add vias beside it</td></tr><tr><td>Voltage drop in the ground as well</td><td>The return path is narrow; find where the ground area is cut</td></tr></tbody></table></div>
+<p>After changing the board press <strong>Analyze</strong> again. Temperature, copper conductivity and limits are in <strong>Settings</strong>.</p>
+<div class="note"><b>What the result is based on</b><p>The solver takes the resistance of the copper from the geometry and layer thickness of your board. The load currents are the values you typed; if they are wrong, the result is wrong. For critical boards, confirm it by measuring the first sample.</p></div>
+<nav class="steps" aria-label="Previous and next topic"><a class="prev" href="/en/docs/projects.html"><span>Previous</span>Projects, groups, variants</a><a class="next" href="/en/docs/signal-integrity.html"><span>Next</span>Signal integrity</a></nav></main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#which-one-should-i-use">Which one should I use?</a></li><li><a href="#a-first-calculation-with-power-analyzer">A first calculation with Power Analyzer</a></li><li><a href="#a-detailed-calculation-with-pdn-analyzer">A detailed calculation with PDN Analyzer</a></li><li><a href="#reading-and-improving-the-result">Reading and improving the result</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/en/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>The schematic and PCB design program of Bersy Electronics. For Windows 10 and 11.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Download the setup file</a></li>
+      <li><a href="/en/docs/release-notes.html">What's new</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">All versions</a></li></ul></div>
+    <div><h2>Documentation</h2><ul>
+      <li><a href="/en/docs/installation.html">Installation</a></li>
+      <li><a href="/en/docs/first-project.html">First project</a></li>
+      <li><a href="/en/docs/shortcuts.html">Shortcuts</a></li>
+      <li><a href="/en/docs/troubleshooting.html">Troubleshooting</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/en/">Main site</a></li>
+      <li><a href="https://bersyelectronics.com/en/contact/">Contact</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

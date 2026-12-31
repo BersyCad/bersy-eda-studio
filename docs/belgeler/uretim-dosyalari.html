@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Hangi dosya ne işe yarar? – Bersy EDA Studio</title>
+<meta name="description" content="Üreticiler genellikle bir Zip içinde Gerber ve delik dosyalarını ister. Dizgi de yaptıracaksanız iki dosya daha gerekir.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/uretim-dosyalari.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/uretim-dosyalari.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/manufacturing-files.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Hangi dosya ne işe yarar? – Bersy EDA Studio">
+<meta property="og:description" content="Üreticiler genellikle bir Zip içinde Gerber ve delik dosyalarını ister. Dizgi de yaptıracaksanız iki dosya daha gerekir.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/uretim-dosyalari.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/manufacturing-files.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html" aria-current="page">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Üretim</p><h1>Hangi dosya ne işe yarar?</h1><p class="lead">Üreticiler genellikle bir Zip içinde Gerber ve delik dosyalarını ister. Dizgi de yaptıracaksanız iki dosya daha gerekir.</p>
+<h2 id="ne-gondermeliyim"><a class="mark" href="#ne-gondermeliyim">Ne göndermeliyim?</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Ne yaptırıyorsunuz</th><th scope="col">Gönderin</th></tr></thead><tbody><tr><td>Yalnız kart</td><td><strong>Gerber X2 Files</strong> ya da <strong>Gerber Files</strong> ile <strong>NC Drill Files</strong>, tek Zip içinde</td></tr><tr><td>Kart ve dizgi</td><td>Yukarıdakiler, <strong>Bill of Materials</strong> ve <strong>Generates pick and place files</strong></td></tr><tr><td>Üretici tek dosya istiyorsa</td><td><strong>ODB++ Files</strong> ya da <strong>IPC-2581</strong></td></tr><tr><td>Empedans kontrollü kart</td><td>Ayrıca katman yığını tablosu ve empedans hedefleri; bir <a href="/belgeler/cizimler.html">üretim çizimi</a> hepsini taşır</td></tr></tbody></table></div>
+<p>Emin değilseniz Gerber ve delik dosyalarını gönderin; her üretici okur.</p>
+<h2 id="gerber-dosyalari"><a class="mark" href="#gerber-dosyalari">Gerber dosyaları</a></h2>
+<p>Her katman ayrı bir dosyadır. Eski adlandırmada uzantı katmanı söyler:</p>
+<div class="scroll"><table><thead><tr><th scope="col">Uzantı</th><th scope="col">Katman</th></tr></thead><tbody><tr><td><code>.GTL</code>, <code>.GBL</code></td><td>Üst ve alt bakır</td></tr><tr><td><code>.G1</code>, <code>.G2</code> …</td><td>İç sinyal katmanları</td></tr><tr><td><code>.GP1</code>, <code>.GP2</code> …</td><td>Güç düzlemleri</td></tr><tr><td><code>.GTS</code>, <code>.GBS</code></td><td>Üst ve alt lehim maskesi</td></tr><tr><td><code>.GTO</code>, <code>.GBO</code></td><td>Üst ve alt serigrafi</td></tr><tr><td><code>.GTP</code>, <code>.GBP</code></td><td>Lehim pastası (elek için)</td></tr><tr><td><code>.GKO</code>, <code>.GM1</code> …</td><td>Keep-out ve mekanik katmanlar</td></tr></tbody></table></div>
+<p><strong>Gerber X2</strong> aynı bilgiyi verir, ama katmanın ne olduğunu dosyanın içine yazar. Dosya adları da açıktır: <code>…_Copper_Signal_Top.gbr</code>, <code>…_Soldermask_Top.gbr</code>, <code>…_Profile.gbr</code> (kart kenarı). Üreticiniz kabul ediyorsa X2 seçin; yanlış anlaşılma olasılığı daha azdır.</p>
+<div class="note"><b>Kart kenarı</b><p>Eski Gerber türünde kart kenarı kendiliğinden gitmeyebilir. Gerber Setup penceresinde kenarı taşıyan mekanik katmanın işaretli olduğuna bakın.</p></div>
+<h2 id="delik-dosyalari"><a class="mark" href="#delik-dosyalari">Delik dosyaları</a></h2>
+<p><strong>NC Drill Files</strong> delik yerlerini ve çaplarını verir (<code>.TXT</code>). Kaplamalı ve kaplamasız delikler, kör ve gömülü vialar ve geri delme için ayrı dosyalar çıkar. <code>.DRR</code> insanların okuması için bir özettir. Gerber ile delik dosyasının birimi ve sayı biçimi aynı olmalı; varsayılan ayarlar öyledir.</p>
+<h2 id="dizgi-dosyalari"><a class="mark" href="#dizgi-dosyalari">Dizgi dosyaları</a></h2>
+<ul><li><strong>Pick and place</strong> her parçanın yerini, açısını ve yüzünü verir (CSV ya da metin). Sıfır noktası kartın başlangıç noktasıdır.</li><li><strong>Bill of Materials</strong> hangi numarada hangi parçanın olduğunu söyler. Üretici parça numarasını yazdığınız bir sütun ekleyin.</li><li><strong>Test Point Report</strong> test noktalarının yerini, <strong>IPC-D-356A</strong> ise elektriksel testte karşılaştırılacak netleri verir.</li></ul>
+<h2 id="odb-ve-ipc-2581"><a class="mark" href="#odb-ve-ipc-2581">ODB++ ve IPC-2581</a></h2>
+<p>İkisi de bütün kartı, katman yığını ve netleriyle birlikte tek pakette taşır. Üreticinin soru sorma ihtiyacı azalır.</p>
+<div class="note"><b>Yeni biçimler</b><p>ODB++, IPC-2581 ve 3D PDF 0.4.0 sürümüyle geldi. Çıktılarını kendi Gerber dosyalarımızla karşılaştırdık, ama henüz bir üreticinin programında açılmadılar. İlk siparişte üreticinizden dosyayı kendi programında doğrulamasını isteyin ve yanına Gerber dosyalarını da koyun.</p></div>
+<h2 id="gondermeden-once"><a class="mark" href="#gondermeden-once">Göndermeden önce</a></h2>
+<ol><li><span class="keys"><kbd>T</kbd> <kbd>D</kbd></span> ile son bir kez denetleyin; ihlal kalmasın.</li><li>Polygonları yeniden dökün: <span class="keys"><kbd>T</kbd> <kbd>G</kbd> <kbd>A</kbd></span>.</li><li>Üretilen Gerber dosyalarını bir Gerber görüntüleyicide açın. Üreticilerin çoğunun sitesinde de bir önizleme vardır.</li><li>Bakın: kart kenarı var mı, delikler pedlerin ortasında mı, yazılar ters mi, maske pedleri açıyor mu.</li><li>Bilmediğiniz bir parçanın footprint'ini kâğıda 1:1 bastırıp parçayı üstüne koyun.</li></ol>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/uretim.html"><span>Önceki</span>Üretime hazırlama</a><a class="next" href="/belgeler/kisayollar.html"><span>Sonraki</span>Kısayollar</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#ne-gondermeliyim">Ne göndermeliyim?</a></li><li><a href="#gerber-dosyalari">Gerber dosyaları</a></li><li><a href="#delik-dosyalari">Delik dosyaları</a></li><li><a href="#dizgi-dosyalari">Dizgi dosyaları</a></li><li><a href="#odb-ve-ipc-2581">ODB++ ve IPC-2581</a></li><li><a href="#gondermeden-once">Göndermeden önce</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>

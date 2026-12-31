@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Üretim ve montaj çizimleri – Bersy EDA Studio</title>
+<meta name="description" content="Kartın ölçülü resmini, montaj planını ve notlarını kartın kendisinden hazırlarsınız. Kart değişince çizim bir komutla yenilenir.">
+<link rel="canonical" href="https://download.bersyelectronics.com/belgeler/cizimler.html">
+<link rel="alternate" hreflang="tr" href="https://download.bersyelectronics.com/belgeler/cizimler.html">
+<link rel="alternate" hreflang="en" href="https://download.bersyelectronics.com/en/docs/drawings.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bersy EDA Studio">
+<meta property="og:title" content="Üretim ve montaj çizimleri – Bersy EDA Studio">
+<meta property="og:description" content="Kartın ölçülü resmini, montaj planını ve notlarını kartın kendisinden hazırlarsınız. Kart değişince çizim bir komutla yenilenir.">
+<meta property="og:url" content="https://download.bersyelectronics.com/belgeler/cizimler.html">
+<meta property="og:image" content="https://download.bersyelectronics.com/img/pcb.png">
+<meta name="theme-color" content="#001c1f">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="bar">
+  <a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt=""><b>Bersy EDA Studio</b></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="/#ozellikler">Özellikler</a>
+    <a href="/belgeler/" aria-current="true">Belgeler</a>
+    <a href="/belgeler/surum-notlari.html">Yenilikler</a>
+    <a href="https://bersyelectronics.com/">Bersy Electronics</a>
+    <a href="/en/docs/drawings.html" hreflang="en" lang="en" data-language="en">English</a>
+    <a class="pill" href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">İndir</a>
+  </nav>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Belgeler"><div class="search"><label for="q">Belgelerde ara</label>
+<input id="q" type="search" autocomplete="off" placeholder="örneğin: polygon, Gerber" aria-controls="found">
+<div id="found" role="region" aria-live="polite" hidden></div></div><details class="pages" open><summary>Bütün konular</summary><h2>Başlangıç</h2><ul><li><a href="/belgeler/kurulum.html">Kurulum ve güncelleme</a></li><li><a href="/belgeler/ilk-proje.html">İlk proje</a></li><li><a href="/belgeler/arayuz.html">Arayüz</a></li></ul><h2>Tasarım</h2><ul><li><a href="/belgeler/sematik.html">Şematik</a></li><li><a href="/belgeler/kutuphaneler.html">Kütüphaneler ve parçalar</a></li><li><a href="/belgeler/pcb.html">PCB: kart, yerleşim, bakır</a></li><li><a href="/belgeler/yonlendirme.html">Yol çizme</a></li><li><a href="/belgeler/kurallar.html">Tasarım kuralları ve denetim</a></li><li><a href="/belgeler/yuksek-hiz.html">Yüksek hızlı tasarım</a></li><li><a href="/belgeler/3d-rigid-flex.html">3D görünüm ve özel kartlar</a></li><li><a href="/belgeler/projeler.html">Projeler, gruplar, varyantlar</a></li></ul><h2>Analiz</h2><ul><li><a href="/belgeler/guc-analizi.html">Güç analizi</a></li><li><a href="/belgeler/sinyal-butunlugu.html">Sinyal bütünlüğü</a></li></ul><h2>Üretim</h2><ul><li><a href="/belgeler/cizimler.html" aria-current="page">Üretim ve montaj çizimleri</a></li><li><a href="/belgeler/uretim.html">Üretime hazırlama</a></li><li><a href="/belgeler/uretim-dosyalari.html">Hangi dosya ne işe yarar?</a></li></ul><h2>Başvuru</h2><ul><li><a href="/belgeler/kisayollar.html">Kısayollar</a></li><li><a href="/belgeler/dosya-turleri.html">Dosya türleri</a></li><li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li><li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></details></nav>
+<main id="main" class="page"><p class="where"><a href="/belgeler/">Belgeler</a> / Üretim</p><h1>Üretim ve montaj çizimleri</h1><p class="lead">Kartın ölçülü resmini, montaj planını ve notlarını kartın kendisinden hazırlarsınız. Kart değişince çizim bir komutla yenilenir.</p>
+<figure><a class="zoom" href="/img/drawing.png"><img src="/img/drawing.png" width="1600" height="697" alt="Montaj çizimi: görünüm, malzeme listesi ve başlık bloğu" loading="lazy"></a><figcaption>Montaj çizimi: görünüm, malzeme listesi ve başlık bloğu</figcaption></figure>
+<h2 id="yeni-bir-cizim"><a class="mark" href="#yeni-bir-cizim">Yeni bir çizim</a></h2>
+<ol><li>Kartı kaydedin, sonra <span class="menu">File › New › Draftsman Document</span>.</li><li>Bir şablon seçin: <strong>Assembly Drawing</strong>, <strong>Fabrication Drawing</strong> ya da ikisini de içeren <strong>Complete Documentation</strong>. Boş bir sayfayla da başlayabilirsiniz.</li><li>Görünümler, tablolar ve başlık bloğu kartın bilgileriyle dolu gelir.</li></ol>
+<h2 id="gorunum-ekleme"><a class="mark" href="#gorunum-ekleme">Görünüm ekleme</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Komut</th><th scope="col">Ne gösterir</th></tr></thead><tbody><tr><td><span class="menu">Place › Board Assembly View</span></td><td>Parçaların yeri ve numaraları</td></tr><tr><td><span class="menu">Place › Board Fabrication View</span></td><td>Bakır ve delikler, bir katman</td></tr><tr><td><span class="menu">Place › Additional Views › Board Section View</span></td><td>Seçtiğiniz çizgiden kesit</td></tr><tr><td><span class="menu">Place › Additional Views › Board Detail View</span></td><td>Bir bölgenin büyütülmüşü</td></tr><tr><td><span class="menu">Place › Additional Views › Board Isometric View</span></td><td>Eğik bakış</td></tr><tr><td><span class="menu">Place › Additional Views › Board Realistic View</span></td><td>Kartın gerçekçi resmi</td></tr></tbody></table></div>
+<p>Komutu seçip sayfaya tıklayın. Ölçeğini, yüzünü ve hangi varyantı göstereceğini <strong>Properties</strong> panelinde değiştirirsiniz.</p>
+<h2 id="olcu-isaret-not"><a class="mark" href="#olcu-isaret-not">Ölçü, işaret, not</a></h2>
+<ul><li><span class="menu">Place › Linear Dimension</span>: bir kenara, karşı kenara, sonra ölçünün duracağı yere tıklayın. Yarıçap, çap ve açı ölçüleri de aynı menüdedir.</li><li><span class="menu">Place › Annotations › Callout</span>: bir parçaya ya da deliğe ok çeker; metni parçanın bilgisinden dolabilir.</li><li><span class="menu">Place › Annotations › Note</span>: numaralı üretim notları. Bir callout nota numarasıyla bağlanabilir.</li><li><span class="menu">Place › Annotations › Feature Control Frame</span>: geometrik tolerans.</li></ul>
+<p>Ölçüler kartın kenarına, deliğine ve parçasına bağlıdır; kart değişince kendileri güncellenir.</p>
+<h2 id="tablolar"><a class="mark" href="#tablolar">Tablolar</a></h2>
+<p><span class="menu">Place › Bill Of Materials</span>, <span class="menu">Place › Drill Table</span>, <span class="menu">Place › Layer Stack Legend</span> ve <span class="menu">Place › Transmission Line Table</span> kendiliğinden dolar. <span class="menu">Place › Table</span> ile kendi tablonuzu yaparsınız.</p>
+<h2 id="kart-degistiginde"><a class="mark" href="#kart-degistiginde">Kart değiştiğinde</a></h2>
+<p>Çizim kartın bir kopyasını saklar. Kart değişince durum çubuğunda "The PCB is newer" yazar; <span class="menu">Tools › Import Changes From</span> çizimi yeniler.</p>
+<h2 id="cikti"><a class="mark" href="#cikti">Çıktı</a></h2>
+<p><span class="menu">File › Export to PDF</span>, <span class="menu">File › Export to Dxf</span> ya da <span class="menu">File › Print</span>. Bir <a href="/belgeler/uretim.html">Output Job</a> içine de ekleyebilirsiniz; o zaman bütün üretim dosyalarıyla birlikte çıkar.</p>
+<h2 id="kendi-sablonunuz"><a class="mark" href="#kendi-sablonunuz">Kendi şablonunuz</a></h2>
+<p>Firmanızın başlık bloğunu bir kez çizin, <span class="menu">File › Save As</span> ile şablon olarak kaydedin. Şablon kartı değil yalnız düzeni saklar; sonraki projelerde yeni çizim açarken listede görünür.</p>
+<nav class="steps" aria-label="Önceki ve sonraki konu"><a class="prev" href="/belgeler/sinyal-butunlugu.html"><span>Önceki</span>Sinyal bütünlüğü</a><a class="next" href="/belgeler/uretim.html"><span>Sonraki</span>Üretime hazırlama</a></nav></main>
+<nav class="toc" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ul><li><a href="#yeni-bir-cizim">Yeni bir çizim</a></li><li><a href="#gorunum-ekleme">Görünüm ekleme</a></li><li><a href="#olcu-isaret-not">Ölçü, işaret, not</a></li><li><a href="#tablolar">Tablolar</a></li><li><a href="#kart-degistiginde">Kart değiştiğinde</a></li><li><a href="#cikti">Çıktı</a></li><li><a href="#kendi-sablonunuz">Kendi şablonunuz</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <div class="in">
+    <div class="about"><a class="brand" href="/"><img src="/logo.svg" width="44" height="44" alt=""><b>Bersy EDA Studio</b></a>
+      <p>Bersy Electronics'in şematik ve PCB tasarım programı. Windows 10 ve 11 için.</p></div>
+    <div><h2>Program</h2><ul>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases/latest/download/BersyEDAStudio-Setup.exe">Kurulum dosyasını indir</a></li>
+      <li><a href="/belgeler/surum-notlari.html">Yenilikler</a></li>
+      <li><a href="https://github.com/BersyCad/bersy-eda-studio/releases">Bütün sürümler</a></li></ul></div>
+    <div><h2>Belgeler</h2><ul>
+      <li><a href="/belgeler/kurulum.html">Kurulum</a></li>
+      <li><a href="/belgeler/ilk-proje.html">İlk proje</a></li>
+      <li><a href="/belgeler/kisayollar.html">Kısayollar</a></li>
+      <li><a href="/belgeler/sorun-giderme.html">Sorun giderme</a></li></ul></div>
+    <div><h2>Bersy Electronics</h2><ul>
+      <li><a href="https://bersyelectronics.com/">Ana site</a></li>
+      <li><a href="https://bersyelectronics.com/contact/">İletişim</a></li></ul></div>
+  </div>
+  <p class="end">© Bersy Electronics</p>
+</footer>
+</body>
+</html>
